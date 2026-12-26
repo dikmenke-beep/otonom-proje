@@ -170,8 +170,8 @@ Visualization Manager:
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
-    Fixed Frame: odom
-    Frame Rate: 2
+    Fixed Frame: map
+    Frame Rate: 30
   Name: root
   Tools:
   - Class: rviz_default_plugins/MoveCamera

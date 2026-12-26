@@ -156,8 +156,8 @@ global_costmap:
           raytrace_max_range: 5.0
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
-        inflation_radius: 0.30   # 23 Ara: dar gecitler acik kalsin
-        cost_scaling_factor: 6.0
+        inflation_radius: 0.25   # was 0.30: pass closer to obstacles in narrow places
+        cost_scaling_factor: 10.0   # was 6.0: cost drops faster away from obstacles
 
 local_costmap:
   local_costmap:
@@ -190,8 +190,8 @@ local_costmap:
           raytrace_max_range: 3.5
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
-        inflation_radius: 0.30   # 23 Ara
-        cost_scaling_factor: 6.0
+        inflation_radius: 0.25   # was 0.30: pass closer to obstacles in narrow places
+        cost_scaling_factor: 10.0   # was 6.0: cost drops faster away from obstacles
 
 collision_monitor:
   ros__parameters:
