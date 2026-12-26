@@ -11,7 +11,7 @@ ROS 2 Jazzy, Raspberry Pi 5 (Ubuntu 24.04), RPLIDAR C1, MPU-6050, Arduino Uno + 
 | `ros2_ws/src/robot_bridge` | `/cmd_vel` → motor gerilimi köprüsü (Arduino seri protokolü), MPU-6050 sürücüsü, WASD teleop |
 | `arduino/motor_bridge` | Arduino Uno + L298N motor sürücü kodu (v2) |
 | `maps` | Sınıf haritası (5 cm çözünürlük) |
-| `tools` | Yardımcı betikler |
+| `tools` | `robot_baslat.sh` (tek komutla otonom başlatma), `relay.py` (/cmd_vel_nav → /cmd_vel), `wasd.py` |
 | `simulation` | Gazebo + TurtleBot3 simülasyonu, dinamik engel demosu (`simulation/README.md`) |
 
 ## Yazılım zinciri
