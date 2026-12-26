@@ -4,6 +4,11 @@
   ros2 launch robot_bringup robot.launch.py motors:=false                  # sensors only, wheels never move
   ros2 launch robot_bringup robot.launch.py use_ekf:=true use_imu:=true
   ros2 launch robot_bringup robot.launch.py use_relay:=false               # /cmd_vel only through collision_monitor
+  ros2 launch robot_bringup robot.launch.py map:=~/maps/alex1              # start in a saved map
+
+Without map:= a new map is built from zero. With map:= slam_toolbox loads <map>.posegraph and <map>.data
+(saved with /slam_toolbox/serialize_map) and only localizes in it. Put the robot where that mapping run
+started, facing the same way, or correct it in RViz with "2D Pose Estimate".
 
 Each step starts only after the previous one really works (a message or service answer, not a fixed delay).
 If a step does not become ready in time, everything is shut down and the reason is printed.
@@ -12,7 +17,9 @@ No goal is sent. When "ROBOT READY" appears, use another terminal:
 Ctrl+C here stops everything.
 """
 import os
+import tempfile
 
+import yaml
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import (DeclareLaunchArgument, EmitEvent, ExecuteProcess, IncludeLaunchDescription,
@@ -60,6 +67,33 @@ def step(title, command, timeout, then, hint):
             process]
 
 
+def saved_map_params(map_path):
+    """Write a copy of slam.yaml that localizes in a saved pose graph; return its path."""
+    base = os.path.splitext(os.path.expanduser(map_path))[0]
+    missing = [base + ext for ext in ('.posegraph', '.data') if not os.path.isfile(base + ext)]
+    if missing:
+        raise RuntimeError(f'Saved map not found: {", ".join(missing)}')
+    source = os.path.join(get_package_share_directory('robot_bringup'), 'config', 'slam.yaml')
+    with open(source) as f:
+        params = yaml.safe_load(f)
+    params['slam_toolbox']['ros__parameters'].update(
+        mode='localization', map_file_name=base, map_start_at_dock=True)
+    with tempfile.NamedTemporaryFile('w', prefix='slam_saved_map_', suffix='.yaml', delete=False) as f:
+        yaml.safe_dump(params, f)
+    return f.name
+
+
+def slam_actions(map_path):
+    if not map_path:
+        return [include('slam.launch.py')]
+    launch_file = os.path.join(get_package_share_directory('slam_toolbox'), 'launch', 'localization_launch.py')
+    return [LogInfo(msg=f'[robot] Saved map: {map_path}'),
+            IncludeLaunchDescription(
+                PythonLaunchDescriptionSource(launch_file),
+                launch_arguments={'slam_params_file': saved_map_params(map_path),
+                                  'use_sim_time': 'false'}.items())]
+
+
 def setup(context):
     use_relay = LaunchConfiguration('use_relay').perform(context).lower() == 'true'
     relay = os.path.expanduser(LaunchConfiguration('relay_script').perform(context))
@@ -79,7 +113,7 @@ def setup(context):
 
     nav = [include('nav.launch.py'),
            *step('Nav2 active', WAIT_NAV, NAV_TIMEOUT, after_nav, 'Check the Nav2 output above.')]
-    slam = [include('slam.launch.py'),
+    slam = [*slam_actions(LaunchConfiguration('map').perform(context)),
             *step('/map from SLAM', WAIT_MAP, MAP_TIMEOUT, nav,
                   'If slam_toolbox printed "queue is full", start again.')]
     return [include('bringup.launch.py', **{name: LaunchConfiguration(name)
@@ -95,6 +129,8 @@ def generate_launch_description():
         DeclareLaunchArgument('use_imu', default_value='false', description='true: MPU-6050 (with use_ekf:=true)'),
         DeclareLaunchArgument('use_relay', default_value='true',
                               description='true: deactivate collision_monitor and run relay_script'),
+        DeclareLaunchArgument('map', default_value='',
+                              description='saved map without extension, e.g. ~/maps/alex1; empty: build a new map'),
         DeclareLaunchArgument('relay_script', default_value='~/relay.py'),
         OpaqueFunction(function=setup),
     ])
