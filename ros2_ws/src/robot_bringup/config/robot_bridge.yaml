@@ -1,0 +1,16 @@
+# Motor koprusu ayarlari (bringup bunu kullanir). Kalibrasyon sonuclarini BURAYA yaz.
+motor_bridge:
+  ros__parameters:
+    port: /dev/arduino
+    baud: 115200
+    rate_hz: 20.0
+    cmd_timeout: 0.5          # s; komut gelmezse 0 V
+    track_width: 1.1          # m; ETKIN aciklik (skid-steer). 22 Ara rotate testi: sol 0.78, sag 0.92 rad/s @0.7 komut
+    max_wheel_speed: 0.63     # m/s; 6 V hiz. 22 Ara: 4 noktali yer testi (V->hiz dogrusu)
+    deadband_v: 2.13          # V; yerde motorlarin donmeye basladigi gerilim (22 Ara olcum)
+    min_drive_v: 3.3          # V; sifir olmayan her komut en az bu voltaj (22 Ara: 2.74 V kalkmadi, 3.3 V kalkti). En dusuk hiz ~0.19 m/s
+    zero_speed: 0.03          # m/s; bundan kucuk teker hizi -> 0 V (donerken ic tekere 3.3 V gitmesin)
+    kick_v: 0.0               # V; kalkis tekmesi (kapali)
+    kick_time: 0.3            # s
+    v_max: 6.0
+    dry_run: false

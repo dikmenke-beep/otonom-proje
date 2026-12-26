@@ -1,0 +1,26 @@
+# ROBOT OLCULERI - tek kaynak. Olcumleri buraya METRE cinsinden yaz.
+# (cm -> m: 26 cm = 0.26). Degistirdikten sonra: colcon build --packages-select robot_bringup
+#
+# Eksenler (ROS standardi, robotun ortasindan bakarak):
+#   x = ileri (+) / geri (-)
+#   y = sol (+) / sag (-)
+#   z = yukari
+# "Robotun ortasi" = dort tekerin tam ortasi (on-arka ve sol-sag teker eksenlerinin kesistigi nokta).
+
+robot:
+  length: 0.29        # en on noktadan en arka noktaya (tekerler dahil)
+  width: 0.19         # en sol noktadan en sag noktaya (tekerler dahil)
+  wheel_radius: 0.03  # teker yaricapi (cap / 2)
+  wheel_separation: 0.13  # sol ve sag tekerlerin ORTALARI arasi (bilgi; kopru etkin degeri kalibrasyonla bulur)
+
+lidar:
+  x: 0.11     # LiDAR merkezi robotun ortasindan ne kadar ONDE
+  y: 0.0      # sola kayiksa +, saga kayiksa -
+  z: 0.14     # LiDAR'in tarama yuksekligi (yerden, donen kafanin ortasi)
+  yaw: 3.14159    # LiDAR'in oku robotun onune bakiyorsa 0.0; arkaya bakiyorsa 3.14159
+
+imu:          # GY-521, L298N ile Arduino arasinda; X oku one, cip yukari
+  x: -0.02    # robotun ortasinin hemen arkasi (fotograftan tahmin; donus hizi icin onemsiz)
+  y: 0.0
+  z: 0.07
+  yaw: 0.0

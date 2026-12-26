@@ -1,0 +1,10 @@
+# LiDAR'in robotun kendi parcalarini (Pi, kablo, powerbank) gormesini engeller.
+# Yarin RViz/Foxglove'da robotun ustunde nokta gorursen min_range'i buyut ya da o aciyi kapat.
+scan_filter:
+  ros__parameters:
+    min_range: 0.12           # m; bundan yakin olcumler yok sayilir (LiDAR merkezinden)
+    max_range: 10.0           # m
+    # Kapatilacak aci araliklari (derece, LiDAR cercevesinde; 0 = LiDAR'in onu, + = sola).
+    # Ornek: arkadaki bir direk icin [170.0, 190.0]  -> ignore_angles: [170.0, 190.0]
+    # Birden fazla aralik: [a1, b1, a2, b2, ...]
+    ignore_angles: [-25.0, 25.0]   # 23 Ara: robotun kendi arka govdesi (laser 0 = robot arkasi)

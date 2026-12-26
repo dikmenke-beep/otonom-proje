@@ -1,0 +1,11 @@
+motor_bridge:
+  ros__parameters:
+    port: /dev/arduino        # udev kisayolu (99-robot.rules); yoksa /dev/ttyACM0
+    baud: 115200
+    rate_hz: 20.0             # Arduino'ya komut gonderme sikligi
+    cmd_timeout: 0.5          # s; cmd_vel gelmezse bu sureden sonra 0 V
+    track_width: 0.45         # m; ETKIN teker acikligi (skid-steer). 18.12 testinde 0.45 ile donus calisti; kalibrasyonla kesinlesecek
+    max_wheel_speed: 0.6      # m/s; 6 V'ta yaklasik teker hizi - olculecek
+    deadband_v: 2.75          # V; 14.12 olcumu (tekerler havada)
+    v_max: 6.0                # V; Arduino V_MAX ile ayni
+    dry_run: false            # true: Arduino olmadan dene

@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!-- Test robotu (4WD kit). Olculer config/robot_params.yaml dosyasindan okunur. -->
+<robot name="ro2_test_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:property name="p" value="${xacro.load_yaml('$(find robot_bringup)/config/robot_params.yaml')}"/>
+  <xacro:property name="L" value="${p['robot']['length']}"/>
+  <xacro:property name="W" value="${p['robot']['width']}"/>
+  <xacro:property name="R" value="${p['robot']['wheel_radius']}"/>
+
+  <!-- Zemindeki iz: Nav2 ve SLAM bu cerceveyi kullanir -->
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.03"/>
+      <geometry><box size="${L} ${W} 0.06"/></geometry>
+      <material name="gray"><color rgba="0.6 0.6 0.6 1"/></material>
+    </visual>
+  </link>
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${R}"/>
+  </joint>
+
+  <!-- LiDAR: rplidar_ros 'laser' cercevesinde yayin yapar -->
+  <link name="laser">
+    <visual>
+      <geometry><cylinder radius="0.028" length="0.04"/></geometry>
+      <material name="black"><color rgba="0.1 0.1 0.1 1"/></material>
+    </visual>
+  </link>
+  <joint name="laser_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="laser"/>
+    <origin xyz="${p['lidar']['x']} ${p['lidar']['y']} ${p['lidar']['z']}" rpy="0 0 ${p['lidar']['yaw']}"/>
+  </joint>
+
+  <!-- IMU (MPU-6050), pazartesi takilacak -->
+  <link name="imu_link"/>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="imu_link"/>
+    <origin xyz="${p['imu']['x']} ${p['imu']['y']} ${p['imu']['z']}" rpy="0 0 ${p['imu']['yaw']}"/>
+  </joint>
+</robot>

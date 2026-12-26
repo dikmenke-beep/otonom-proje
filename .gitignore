@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+bags/
+*.mcap
+*.db3
+netplan*/
+*.env
