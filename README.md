@@ -12,6 +12,7 @@ ROS 2 Jazzy, Raspberry Pi 5 (Ubuntu 24.04), RPLIDAR C1, MPU-6050, Arduino Uno + 
 | `arduino/motor_bridge` | Arduino Uno + L298N motor sürücü kodu (v2) |
 | `maps` | Sınıf haritası (5 cm çözünürlük) |
 | `tools` | Yardımcı betikler |
+| `simulation` | Gazebo + TurtleBot3 simülasyonu, dinamik engel demosu (`simulation/README.md`) |
 
 ## Yazılım zinciri
 
