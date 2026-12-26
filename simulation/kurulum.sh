@@ -10,7 +10,10 @@ sudo apt install -y \
   ros-jazzy-turtlebot3-gazebo ros-jazzy-turtlebot3-msgs \
   ros-jazzy-ros-gz ros-jazzy-navigation2 ros-jazzy-nav2-bringup \
   ros-jazzy-slam-toolbox ros-jazzy-rviz2 \
-  python3-numpy python3-scipy python3-protobuf python3-gz-transport13 python3-gz-msgs10
+  python3-numpy python3-scipy python3-protobuf
+# Yalnızca phase* analiz betikleri için; demo bunlarsız da çalışır.
+sudo apt install -y python3-gz-transport13 python3-gz-msgs10 \
+  || echo "(gz Python bağları bulunamadı; dynamic_v2 demosu için gerekmiyor)"
 
 echo "== 2/3 Demo betiklerinin beklediği dosyaları ev klasörüne kopyala"
 # dynamic_v2/run.sh  -> \$HOME/slam_config.yaml
