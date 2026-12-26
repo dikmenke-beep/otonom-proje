@@ -2,13 +2,15 @@
 
   ros2 launch robot_bringup robot.launch.py
   ros2 launch robot_bringup robot.launch.py motors:=false                  # sensors only, wheels never move
-  ros2 launch robot_bringup robot.launch.py use_ekf:=true use_imu:=true
+  ros2 launch robot_bringup robot.launch.py use_ekf:=false use_imu:=false  # rf2o only, no EKF and no IMU
   ros2 launch robot_bringup robot.launch.py use_relay:=false               # /cmd_vel only through collision_monitor
   ros2 launch robot_bringup robot.launch.py map:=~/maps/alex1              # start in a saved map
 
 Without map:= a new map is built from zero. With map:= slam_toolbox loads <map>.posegraph and <map>.data
 (saved with /slam_toolbox/serialize_map) and only localizes in it. Put the robot where that mapping run
 started, facing the same way, or correct it in RViz with "2D Pose Estimate".
+
+EKF and IMU are on by default: do not move the robot during the first seconds, the gyro bias is measured then.
 
 Each step starts only after the previous one really works (a message or service answer, not a fixed delay).
 If a step does not become ready in time, everything is shut down and the reason is printed.
@@ -125,8 +127,8 @@ def setup(context):
 def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument('motors', default_value='true', description='false: do not start the motor bridge'),
-        DeclareLaunchArgument('use_ekf', default_value='false', description='true: rf2o -> EKF -> /odom'),
-        DeclareLaunchArgument('use_imu', default_value='false', description='true: MPU-6050 (with use_ekf:=true)'),
+        DeclareLaunchArgument('use_ekf', default_value='true', description='true: rf2o -> EKF -> /odom'),
+        DeclareLaunchArgument('use_imu', default_value='true', description='true: MPU-6050 (with use_ekf:=true)'),
         DeclareLaunchArgument('use_relay', default_value='true',
                               description='true: deactivate collision_monitor and run relay_script'),
         DeclareLaunchArgument('map', default_value='',
