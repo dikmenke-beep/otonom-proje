@@ -1,0 +1,70 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 476.882862132,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "4",
+        "nsec": 418218717
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-begin",
+    "monotonic": 482.187033387,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "8",
+        "nsec": 982095658
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-end",
+    "monotonic": 483.188323804,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "8",
+        "nsec": 982095658
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-0-end",
+    "monotonic": 505.826501123,
+    "stats": {
+      "sim_time": {
+        "sec": "14",
+        "nsec": 584000000
+      },
+      "real_time": {
+        "sec": "30",
+        "nsec": 893419498
+      },
+      "paused": true,
+      "iterations": "14584",
+      "step_size": {}
+    }
+  }
+]

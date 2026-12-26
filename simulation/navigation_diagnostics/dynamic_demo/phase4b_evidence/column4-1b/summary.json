@@ -1,0 +1,147 @@
+{
+  "checks": {
+    "nine_collision_and_visual_cylinders": true,
+    "collision_visual_synchronization": true,
+    "zero_unintended_contacts": true,
+    "all_original_initial_xy": true,
+    "safe_observer": true,
+    "no_simultaneous_or_cross_talk": true,
+    "inactive_columns_fixed": true,
+    "final_poses_and_controller_states": true,
+    "clean_shutdown": true
+  },
+  "movements": [
+    {
+      "column": 4,
+      "action": "outbound",
+      "start_tick": 1700,
+      "success_tick": 12411,
+      "duration_sim_s": 10.711,
+      "hold_sim_s": 5.657,
+      "final_xyz": [
+        0.5724008900160136,
+        1.6779008985678794,
+        0.252
+      ],
+      "target_error_m": 1.2647342560160154e-06,
+      "hold_drift_m": 0.0,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "height_deviation_m": 0.0,
+      "cruise_min_mps": 0.07999999999785365,
+      "cruise_max_mps": 0.07999999999804877,
+      "max_step_m": 7.999999999824898e-05,
+      "physics_bounds_error_m": 7.999999999824898e-05,
+      "lidar": {
+        "rays": 135,
+        "observed_m": 0.9866969585418701,
+        "expected_m": 0.9850126421100407,
+        "matching_fraction": 1.0,
+        "pass_lidar": true
+      },
+      "lidar_before_at_target": {
+        "rays": 25,
+        "observed_m": 2.0000102519989014,
+        "expected_m": 0.9852474810822572,
+        "matching_fraction": 0.0,
+        "pass_lidar": false
+      },
+      "path_gap_m": 4.438459752767137e-05,
+      "checks": {
+        "path_intersection": true,
+        "arrival_error": true,
+        "roll_and_pitch": true,
+        "height": true,
+        "cruise": true,
+        "continuous": true,
+        "physics_bounds_synchronization": true,
+        "hold": true,
+        "hold_drift": true,
+        "pause_resume": true,
+        "lidar_actual_target": true
+      }
+    },
+    {
+      "column": 4,
+      "action": "return",
+      "start_tick": 18068,
+      "success_tick": 28780,
+      "duration_sim_s": 10.712,
+      "hold_sim_s": 5.656,
+      "final_xyz": [
+        1.5484424904005625e-07,
+        1.1000001563320956,
+        0.252
+      ],
+      "target_error_m": 2.2003741850293e-07,
+      "hold_drift_m": 0.0,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "height_deviation_m": 0.0,
+      "cruise_min_mps": 0.07999999999785365,
+      "cruise_max_mps": 0.07999999999804877,
+      "max_step_m": 7.999999999824898e-05,
+      "physics_bounds_error_m": 7.999999999824898e-05,
+      "lidar": {
+        "rays": 135,
+        "observed_m": 0.5621275305747986,
+        "expected_m": 0.5621677040860702,
+        "matching_fraction": 1.0,
+        "pass_lidar": true
+      },
+      "lidar_before_at_target": {
+        "rays": 25,
+        "observed_m": 2.480955123901367,
+        "expected_m": 0.5650698984451646,
+        "matching_fraction": 0.0,
+        "pass_lidar": false
+      },
+      "path_gap_m": 0.7267959088136791,
+      "checks": {
+        "path_intersection": true,
+        "arrival_error": true,
+        "roll_and_pitch": true,
+        "height": true,
+        "cruise": true,
+        "continuous": true,
+        "physics_bounds_synchronization": true,
+        "hold": true,
+        "hold_drift": true,
+        "pause_resume": true,
+        "lidar_actual_target": true
+      }
+    }
+  ],
+  "final_passage_m": 0.8000001548442601,
+  "contacts": [],
+  "inactive_drift_m": {
+    "two_three": 0.0,
+    "one_three": 0.0,
+    "two_one": 0.0,
+    "three_two": 0.0,
+    "three_one": 0.0,
+    "one_one": 0.0,
+    "two_two": 0.0,
+    "one_two": 0.0,
+    "three_three": 0.0
+  },
+  "final_xyz": {
+    "3": [
+      1.1,
+      -1.1,
+      0.25
+    ],
+    "4": [
+      1.5484424904005625e-07,
+      1.1000001563320956,
+      0.252
+    ],
+    "7": [
+      -1.1,
+      1.1,
+      0.25
+    ]
+  },
+  "robot_min_center_separation_m": 0.7338057182127513,
+  "pass": true
+}

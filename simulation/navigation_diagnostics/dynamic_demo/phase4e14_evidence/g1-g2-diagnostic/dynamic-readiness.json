@@ -1,0 +1,82 @@
+{
+  "passed": false,
+  "kind": "Counterfactual replay against retained active-motion guard; no motion happened",
+  "first_association": {
+    "kind": "diagnostic_plan_association",
+    "sim_s": 45.066,
+    "wall_ns": 44317153508343,
+    "reason": "ok",
+    "active": "c54778615b984f12a2a085094a05b043",
+    "plan_sim_s": 45.069
+  },
+  "first_plan_transform_loss": {
+    "kind": "diagnostic_plan_association",
+    "sim_s": 46.04,
+    "wall_ns": 44319180343955,
+    "reason": "plan_transform_invalid",
+    "active": "c54778615b984f12a2a085094a05b043",
+    "plan_sim_s": null
+  },
+  "first_common_frame_loss": {
+    "kind": "frame_rejection",
+    "sim_s": 47.825,
+    "wall_ns": 44322030482209,
+    "reason": "no_fresh_common_tf_stamp",
+    "detail": {
+      "tf_edges": {
+        "odom": [
+          47.72,
+          44321983827714
+        ],
+        "map": [
+          47.8,
+          44321722430510
+        ]
+      },
+      "pose_sim_s": 47.821,
+      "odom_sim_s": 47.82
+    }
+  },
+  "sim_s_after_g2_acceptance": 0.9739999999999966,
+  "required_action": "plan_transform_invalid",
+  "navigation_goals": [
+    {
+      "kind": "accepted",
+      "sim_s": 27.327,
+      "uuid": "a00bab862d3349119e2820b9e8b47e4e",
+      "stage": 1,
+      "target_map": [
+        0.9,
+        -1.1499999999999992
+      ]
+    },
+    {
+      "kind": "result",
+      "sim_s": 45.063,
+      "uuid": "a00bab862d3349119e2820b9e8b47e4e",
+      "stage": 1,
+      "status": "SUCCEEDED",
+      "action_status": 4,
+      "error_code": 0
+    },
+    {
+      "kind": "accepted",
+      "sim_s": 45.066,
+      "uuid": "c54778615b984f12a2a085094a05b043",
+      "stage": 2,
+      "target_map": [
+        2.0,
+        -1.3999999999999984
+      ]
+    },
+    {
+      "kind": "result",
+      "sim_s": 58.374,
+      "uuid": "c54778615b984f12a2a085094a05b043",
+      "stage": 2,
+      "status": "SUCCEEDED",
+      "action_status": 4,
+      "error_code": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "4E.2": {
+    "quiet": {
+      "intervals": 424,
+      "ideal_wheel_forward_m": 6.486397584850571e-15,
+      "native_forward_m": -0.01178439388875052,
+      "native_lateral_m": -1.4259143192726546e-10,
+      "native_path_m": 0.016033508965872318,
+      "wheel_yaw_rad": -9.006605044649005e-15,
+      "native_yaw_rad": -2.0963331988030078e-08
+    },
+    "motion": {
+      "intervals": 719,
+      "ideal_wheel_forward_m": 3.0996870839943274,
+      "native_forward_m": 3.092133180890916,
+      "native_lateral_m": 0.0016094949328892727,
+      "native_path_m": 3.097425388058649,
+      "wheel_yaw_rad": 0.14205109936605526,
+      "native_yaw_rad": 0.14272833634408605
+    }
+  },
+  "4E.3": {
+    "quiet": {
+      "intervals": 406,
+      "ideal_wheel_forward_m": -7.596427804174396e-15,
+      "native_forward_m": -0.011481007536420671,
+      "native_lateral_m": -1.3817413006261436e-10,
+      "native_path_m": 0.015619747736516773,
+      "wheel_yaw_rad": 9.611918236086992e-15,
+      "native_yaw_rad": -2.0120443183492807e-08
+    },
+    "motion": {
+      "intervals": 21,
+      "ideal_wheel_forward_m": 0.0916600641616285,
+      "native_forward_m": 0.09226130676237562,
+      "native_lateral_m": 0.00013361039811333293,
+      "native_path_m": 0.09227576343518601,
+      "wheel_yaw_rad": -0.623747095313573,
+      "native_yaw_rad": -0.6258070914073322
+    }
+  },
+  "4E.4": {
+    "quiet": {
+      "intervals": 395,
+      "ideal_wheel_forward_m": 1.540288432497475e-14,
+      "native_forward_m": -0.010983587554595163,
+      "native_lateral_m": -1.616731954262932e-10,
+      "native_path_m": 0.01506062028234867,
+      "wheel_yaw_rad": -2.0093333598184063e-14,
+      "native_yaw_rad": -1.9590908163927795e-08
+    },
+    "motion": {
+      "intervals": 590,
+      "ideal_wheel_forward_m": 2.6044731238163084,
+      "native_forward_m": 2.602932462817228,
+      "native_lateral_m": 0.0017177528255270843,
+      "native_path_m": 2.6050902690200095,
+      "wheel_yaw_rad": -0.3191063061385791,
+      "native_yaw_rad": -0.32886659615636676
+    }
+  }
+}

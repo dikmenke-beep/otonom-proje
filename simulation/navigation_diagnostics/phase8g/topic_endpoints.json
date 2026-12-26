@@ -1,0 +1,52 @@
+{
+  "/cmd_vel_nav": [
+    {
+      "node": "controller_server",
+      "type": "geometry_msgs/msg/TwistStamped",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/cmd_vel": [
+    {
+      "node": "collision_monitor",
+      "type": "geometry_msgs/msg/TwistStamped",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/odom": [
+    {
+      "node": "_NODE_NAME_UNKNOWN_",
+      "type": "nav_msgs/msg/Odometry",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/tf": [
+    {
+      "node": "_NODE_NAME_UNKNOWN_",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "robot_state_publisher",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ]
+}

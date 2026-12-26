@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "checks": {
+    "required_goals": false,
+    "supervisor_clean": false,
+    "no_unintended_contact": true,
+    "no_outage": false,
+    "within_common_frame_tolerances": false,
+    "clean_process_groups": true,
+    "integrity": true,
+    "collision_monitor_shutdown": true,
+    "no_obstacle_dispatch": true
+  },
+  "metrics": {
+    "moving_valid_fraction": null,
+    "snapshots": 0,
+    "valid": 0,
+    "failure_counts": {},
+    "max_observed_invalid_interval_wall_s": null,
+    "max_age_since_advanced_validation_wall_s": null,
+    "max_common_stamp_age_sim_s": null,
+    "max_native_bracket_sim_s": null,
+    "max_position_disagreement_m": null,
+    "max_yaw_disagreement_rad": null,
+    "max_controller_sample_age_sim_s": null,
+    "max_callback_loop_gap_wall_s": null,
+    "max_tf_callback_insert_wall_s": 0.002767126,
+    "max_sampled_heartbeat_gap_wall_s": null,
+    "heartbeat_samples": 1
+  }
+}

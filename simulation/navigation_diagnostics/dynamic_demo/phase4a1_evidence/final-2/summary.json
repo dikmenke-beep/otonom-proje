@@ -1,0 +1,73 @@
+{
+  "run": "final-2",
+  "final_xy_m": [
+    0.9099998389983371,
+    -2.2200009490624346
+  ],
+  "final_error_m": 9.62621961041059e-07,
+  "terminal_state": "SUCCESS",
+  "event_log": [
+    {
+      "sim_s": "2",
+      "state": "MOVING",
+      "reason": "start"
+    },
+    {
+      "sim_s": "16.745000000000001",
+      "state": "SUCCESS",
+      "reason": "target_settled"
+    }
+  ],
+  "mesh_scene_validation": null,
+  "column_contacts": {},
+  "burger_floor_contact_records": 42836,
+  "clean_shutdown": true,
+  "duration_to_success_sim_s": 14.745000000000001,
+  "hold_sim_s": 7.254999999999999,
+  "hold_drift_m": 0.0,
+  "moved_distance_m": 1.136002723183977,
+  "max_step_m": 8.000000000032138e-05,
+  "max_roll_deg": 0.0,
+  "max_pitch_deg": 0.0,
+  "max_height_deviation_m": 0.0,
+  "cruise_min_mps": 0.07999999999932937,
+  "cruise_max_mps": 0.08000000000050782,
+  "crossing_sim_s": [
+    9.66
+  ],
+  "endpoint_path_clearance_m": 0.4804501238072669,
+  "robot_min_center_separation_m": 0.5059597827705883,
+  "robot_max_drift_m": 0.012763488918620447,
+  "lidar": {
+    "hold_rays": 125,
+    "before_rays": 20,
+    "measured_m": 0.5804610252380371,
+    "expected_m": 0.580163803310293,
+    "before_m": 1.0639162063598633,
+    "median_absolute_error_m": 0.006348042280181043,
+    "pass": true
+  },
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "max_physics_bounds_center_error_m": 8.000000000032138e-05,
+  "pause_wall_s": 3.0011729409998225,
+  "checks": {
+    "recorded_path_crossing_and_endpoint_clearance": true,
+    "zero_obstacle_collisions": true,
+    "target_error_at_most_0.01_m": true,
+    "roll_pitch_at_most_1_deg": true,
+    "height_deviation_at_most_0.005_m": true,
+    "cruise_within_5_percent": true,
+    "continuous_motion_no_position_jumps": true,
+    "collision_visual_synchronized": true,
+    "stable_hold_at_least_5_sim_s": true,
+    "hold_drift_at_most_0.005_m": true,
+    "pause_and_resume": true,
+    "lidar_at_final_position": true,
+    "eight_other_cylinders_stationary": true,
+    "exactly_nine_collision_and_visual_cylinders": true,
+    "robot_safely_separated": true,
+    "clean_shutdown": true
+  },
+  "pass": true
+}

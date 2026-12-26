@@ -1,0 +1,670 @@
+{
+  "ready": false,
+  "eligible_frames": 424,
+  "last_eligible_sim_s": 45.569,
+  "approved_profile_sim_s": 14.745,
+  "hypothetical_target_settled_sim_s": 59.818999999999996,
+  "minimum_robot_to_entire_sweep_center_m": 0.9955907434050538,
+  "g1_g2_frame_count": 26342,
+  "goal": {
+    "kind": "accepted",
+    "sim_s": 45.066,
+    "uuid": "c54778615b984f12a2a085094a05b043",
+    "stage": 2,
+    "target_map": [
+      2.0,
+      -1.3999999999999984
+    ]
+  },
+  "g2_finish": {
+    "kind": "result",
+    "sim_s": 58.374,
+    "uuid": "c54778615b984f12a2a085094a05b043",
+    "stage": 2,
+    "status": "SUCCEEDED",
+    "action_status": 4,
+    "error_code": 0
+  },
+  "first_association": {
+    "sim_s": 45.066,
+    "plan_stamp": 45.069
+  },
+  "first_eligible_trigger": {
+    "sim_s": 45.074,
+    "wall_ns": 44317164433479,
+    "robot_xy": [
+      -1.1562233093384318,
+      -1.6372928549385106
+    ],
+    "plan_stamp": 45.069,
+    "stage_progress_m": 8.15465802785816e-06
+  },
+  "first_original_brake": {
+    "sim_s": 45.573,
+    "wall_ns": 44317997231089,
+    "reason": "stale_plan"
+  },
+  "first_bounded_cache_brake": {
+    "sim_s": 45.573,
+    "wall_ns": 44317997231089,
+    "reason": "stale_plan"
+  },
+  "plan_transform_failures": [
+    {
+      "sim_s": 46.04,
+      "wall_ns": 44319180343955,
+      "plan_stamp_s": 46.048,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44319177334699,
+      "inserted_edges": {
+        "odom": [
+          45.98,
+          44319150449160
+        ],
+        "map": [
+          46.0,
+          44318621259817
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 46.048000 but the latest data is at time 46.000000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 42.430495,
+      "observed_recovery_sim_ms": 24.00000000000091
+    },
+    {
+      "sim_s": 50.674,
+      "wall_ns": 44327399702957,
+      "plan_stamp_s": 50.658,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44327363876225,
+      "inserted_edges": {
+        "odom": [
+          50.58,
+          44327398280933
+        ],
+        "map": [
+          50.6,
+          44327207964163
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 50.658000 but the latest data is at time 50.600000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 39.922829,
+      "observed_recovery_sim_ms": 27.000000000001023
+    },
+    {
+      "sim_s": 51.865,
+      "wall_ns": 44329403006161,
+      "plan_stamp_s": 51.874,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44329399089720,
+      "inserted_edges": {
+        "odom": [
+          51.82,
+          44329366007390
+        ],
+        "map": [
+          51.8,
+          44329087610962
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 51.874000 but the latest data is at time 51.800000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 21.525275,
+      "observed_recovery_sim_ms": 12.999999999998124
+    },
+    {
+      "sim_s": 52.445,
+      "wall_ns": 44330438515368,
+      "plan_stamp_s": 52.443,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44330436905124,
+      "inserted_edges": {
+        "odom": [
+          52.4,
+          44330345760514
+        ],
+        "map": [
+          52.4,
+          44330084830881
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 52.443000 but the latest data is at time 52.400000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 68.281723,
+      "observed_recovery_sim_ms": 31.999999999996476
+    },
+    {
+      "sim_s": 53.478,
+      "wall_ns": 44332596597135,
+      "plan_stamp_s": 53.484,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44332564511626,
+      "inserted_edges": {
+        "odom": [
+          53.44,
+          44332555511896
+        ],
+        "map": [
+          53.4,
+          44332039347963
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 53.484000 but the latest data is at time 53.400000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 146.558438,
+      "observed_recovery_sim_ms": 91.99999999999875
+    },
+    {
+      "sim_s": 57.044,
+      "wall_ns": 44339597901905,
+      "plan_stamp_s": 57.043,
+      "plan_frame": "map",
+      "plan_receipt_wall_ns": 44339596722484,
+      "inserted_edges": {
+        "odom": [
+          57.02,
+          44339595111971
+        ],
+        "map": [
+          57.0,
+          44339165480655
+        ]
+      },
+      "error": "Lookup would require extrapolation into the future.  Requested time 57.043000 but the latest data is at time 57.000000, when looking up transform from frame [map] to frame [odom]",
+      "observed_recovery_wall_ms": 33.494461,
+      "observed_recovery_sim_ms": 20.000000000003126
+    }
+  ],
+  "status_counts": {
+    "goal_not_active": 13,
+    "ok": 9392,
+    "plan_transform_invalid": 97,
+    "no_fresh_common_tf_stamp": 1075,
+    "stale_native_bracket": 3
+  },
+  "g2_transitions": [
+    {
+      "sim_s": 45.054,
+      "wall_ns": 44317140331301,
+      "label": "goal_not_active"
+    },
+    {
+      "sim_s": 45.066,
+      "wall_ns": 44317153377842,
+      "label": "ok"
+    },
+    {
+      "sim_s": 46.04,
+      "wall_ns": 44319179671574,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 46.064,
+      "wall_ns": 44319222417415,
+      "label": "ok"
+    },
+    {
+      "sim_s": 47.825,
+      "wall_ns": 44322030479109,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 47.825,
+      "wall_ns": 44322033101938,
+      "label": "ok"
+    },
+    {
+      "sim_s": 47.907,
+      "wall_ns": 44322196454210,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 47.921,
+      "wall_ns": 44322231449614,
+      "label": "ok"
+    },
+    {
+      "sim_s": 47.943,
+      "wall_ns": 44322275493895,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 47.943,
+      "wall_ns": 44322278148975,
+      "label": "ok"
+    },
+    {
+      "sim_s": 47.975,
+      "wall_ns": 44322335291731,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 48.072,
+      "wall_ns": 44322577389816,
+      "label": "ok"
+    },
+    {
+      "sim_s": 48.08,
+      "wall_ns": 44322583126024,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 48.091,
+      "wall_ns": 44322626026316,
+      "label": "ok"
+    },
+    {
+      "sim_s": 48.101,
+      "wall_ns": 44322633808326,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 48.125,
+      "wall_ns": 44322702143293,
+      "label": "ok"
+    },
+    {
+      "sim_s": 48.141,
+      "wall_ns": 44322736091274,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 48.142,
+      "wall_ns": 44322740471394,
+      "label": "ok"
+    },
+    {
+      "sim_s": 50.181,
+      "wall_ns": 44326464250782,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 50.181,
+      "wall_ns": 44326466301187,
+      "label": "ok"
+    },
+    {
+      "sim_s": 50.221,
+      "wall_ns": 44326536243453,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 50.674,
+      "wall_ns": 44327399629925,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 50.68,
+      "wall_ns": 44327406761623,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 50.685,
+      "wall_ns": 44327414916471,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 50.701,
+      "wall_ns": 44327438356250,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 50.701,
+      "wall_ns": 44327439517170,
+      "label": "ok"
+    },
+    {
+      "sim_s": 51.702,
+      "wall_ns": 44329087472739,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 51.702,
+      "wall_ns": 44329089179295,
+      "label": "ok"
+    },
+    {
+      "sim_s": 51.865,
+      "wall_ns": 44329401960670,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 51.878,
+      "wall_ns": 44329424234692,
+      "label": "ok"
+    },
+    {
+      "sim_s": 52.023,
+      "wall_ns": 44329675394805,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 52.023,
+      "wall_ns": 44329677357857,
+      "label": "ok"
+    },
+    {
+      "sim_s": 52.445,
+      "wall_ns": 44330438328380,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 52.477,
+      "wall_ns": 44330506422903,
+      "label": "ok"
+    },
+    {
+      "sim_s": 53.478,
+      "wall_ns": 44332565103050,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 53.478,
+      "wall_ns": 44332633844055,
+      "label": "stale_native_bracket"
+    },
+    {
+      "sim_s": 53.503,
+      "wall_ns": 44332635441199,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 53.555,
+      "wall_ns": 44332722590019,
+      "label": "stale_native_bracket"
+    },
+    {
+      "sim_s": 53.562,
+      "wall_ns": 44332728215236,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 53.57,
+      "wall_ns": 44332742940198,
+      "label": "ok"
+    },
+    {
+      "sim_s": 53.58,
+      "wall_ns": 44332758291858,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 53.689,
+      "wall_ns": 44332910698382,
+      "label": "ok"
+    },
+    {
+      "sim_s": 53.7,
+      "wall_ns": 44332922118036,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 53.71,
+      "wall_ns": 44332942832547,
+      "label": "ok"
+    },
+    {
+      "sim_s": 54.985,
+      "wall_ns": 44335517456788,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 54.985,
+      "wall_ns": 44335519542895,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.004,
+      "wall_ns": 44335543030809,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.009,
+      "wall_ns": 44335559564998,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.033,
+      "wall_ns": 44335588518500,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.055,
+      "wall_ns": 44335621636247,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.063,
+      "wall_ns": 44335626691629,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.069,
+      "wall_ns": 44335636880720,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.094,
+      "wall_ns": 44335678213027,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.094,
+      "wall_ns": 44335679223992,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.104,
+      "wall_ns": 44335689361524,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.127,
+      "wall_ns": 44335715189930,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.486,
+      "wall_ns": 44336360620534,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.486,
+      "wall_ns": 44336365628411,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.503,
+      "wall_ns": 44336390043388,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.533,
+      "wall_ns": 44336432976168,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.54,
+      "wall_ns": 44336439829274,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.578,
+      "wall_ns": 44336503225580,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.586,
+      "wall_ns": 44336511470701,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.59,
+      "wall_ns": 44336522031224,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.606,
+      "wall_ns": 44336541731948,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.628,
+      "wall_ns": 44336578377051,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.643,
+      "wall_ns": 44336604534107,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.643,
+      "wall_ns": 44336606749711,
+      "label": "ok"
+    },
+    {
+      "sim_s": 55.707,
+      "wall_ns": 44336709475695,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 55.714,
+      "wall_ns": 44336720642737,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.044,
+      "wall_ns": 44339597737509,
+      "label": "plan_transform_invalid"
+    },
+    {
+      "sim_s": 57.064,
+      "wall_ns": 44339630756273,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.308,
+      "wall_ns": 44340063700202,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.359,
+      "wall_ns": 44340164623030,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.369,
+      "wall_ns": 44340173305717,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.372,
+      "wall_ns": 44340190896273,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.385,
+      "wall_ns": 44340220305602,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.385,
+      "wall_ns": 44340221466613,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.41,
+      "wall_ns": 44340272436634,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.476,
+      "wall_ns": 44340380615585,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.482,
+      "wall_ns": 44340385840317,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.493,
+      "wall_ns": 44340400485806,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.507,
+      "wall_ns": 44340414811330,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.526,
+      "wall_ns": 44340445025191,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.541,
+      "wall_ns": 44340461517926,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.548,
+      "wall_ns": 44340475413438,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.567,
+      "wall_ns": 44340495286637,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.77,
+      "wall_ns": 44340769373431,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.783,
+      "wall_ns": 44340785140358,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.783,
+      "wall_ns": 44340786382840,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.909,
+      "wall_ns": 44341004960549,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.909,
+      "wall_ns": 44341008349461,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.923,
+      "wall_ns": 44341028810581,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.923,
+      "wall_ns": 44341029924991,
+      "label": "ok"
+    },
+    {
+      "sim_s": 57.942,
+      "wall_ns": 44341053149361,
+      "label": "no_fresh_common_tf_stamp"
+    },
+    {
+      "sim_s": 57.942,
+      "wall_ns": 44341054513861,
+      "label": "ok"
+    },
+    {
+      "sim_s": 58.359,
+      "wall_ns": 44341775231476,
+      "label": "goal_not_active"
+    }
+  ],
+  "trigger_plan_window_sim_s": 0.55,
+  "limitation": "Replay uses archived callback ordering and same-tick native physics poses; the robot trajectory is obstacle-disabled. G3 and later goals are absent."
+}

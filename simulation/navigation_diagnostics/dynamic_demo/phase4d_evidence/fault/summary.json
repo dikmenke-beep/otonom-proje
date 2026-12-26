@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "physically_stopped": true,
+    "failed_commands_rejected": true,
+    "contact_latched_failure": true,
+    "no_success_or_restart": true,
+    "zero_post_failure_motor_effort": true,
+    "no_downstream_motion": true,
+    "no_robot": true,
+    "clean_shutdown": true
+  },
+  "commands": [
+    {
+      "id": "1",
+      "sim_s": "1.7",
+      "column": "3",
+      "action": "outbound",
+      "result": "accepted"
+    },
+    {
+      "id": "2",
+      "sim_s": "22.100999999999999",
+      "column": "3",
+      "action": "outbound",
+      "result": "failure_latched"
+    },
+    {
+      "id": "3",
+      "sim_s": "23.100999999999999",
+      "column": "4",
+      "action": "outbound",
+      "result": "failure_latched"
+    }
+  ],
+  "events": [
+    {
+      "sim_s": "1.7",
+      "state": "MOVING",
+      "reason": "outbound"
+    },
+    {
+      "sim_s": "6.8460000000000001",
+      "state": "FAILURE",
+      "reason": "contact:world/default/model/test_block/link/link/collision/box"
+    }
+  ],
+  "drift_m": 6.795836596618886e-05,
+  "max_post_failure_joint_speed_mps": 0.0006727929519049742,
+  "pass": true
+}

@@ -1,0 +1,1 @@
+{"planner_server": {"pid": 4484, "libraries": ["/home/rosuser/navigation_diagnostics/phase11c/overlay/lib/libnav2_navfn_planner.so"]}, "controller_serv": {"pid": 4483, "libraries": ["/home/rosuser/navigation_diagnostics/phase14c/overlay/lib/libphase14c_dwb_diagnostic.so", "/opt/ros/jazzy/lib/libdwb_core.so"]}}

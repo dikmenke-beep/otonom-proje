@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "command_gates": true,
+    "stable_temporary_holds": true,
+    "braking_fits_budget": true,
+    "safe_rearm_settles_at_target": true,
+    "repeated_rearm_prevented": true,
+    "complete_fault_coverage": true,
+    "no_contacts": true,
+    "no_robot": true,
+    "clean_shutdown": true
+  },
+  "stops": [
+    {
+      "column": 4,
+      "reason": "robot_proximity",
+      "injection_sim_s": 4.003,
+      "diagnostic": {
+        "sim_s": "4.0030000000000001",
+        "column": "4",
+        "valid": "1",
+        "x": "0.45000000000000001",
+        "y": "0.94999999999999996",
+        "reserve_m": "-0.20572651252011337",
+        "reason": "robot_proximity"
+      },
+      "first_brake_sample_sim_s": 4.004,
+      "latency_sim_s": 0.0009999999999994458,
+      "brake_to_hold_sim_s": 0.5,
+      "distance_m": 0.024948799999487885,
+      "peak_brake_mps2": 0.19999999999513463,
+      "initial_speed_mps": 0.09999999999756097,
+      "held_drift_m": 1.2000000007731354e-06,
+      "hold_s": 0.8010000000000002,
+      "pass_stop": true
+    },
+    {
+      "column": 7,
+      "reason": "stale_pose",
+      "injection_sim_s": 22.305,
+      "diagnostic": {
+        "sim_s": "22.305",
+        "column": "7",
+        "valid": "0",
+        "x": "3",
+        "y": "0",
+        "reserve_m": "-1",
+        "reason": "stale_pose"
+      },
+      "first_brake_sample_sim_s": 22.306,
+      "latency_sim_s": 0.0010000000000012221,
+      "brake_to_hold_sim_s": 0.3999999999999986,
+      "distance_m": 0.015959399999688095,
+      "peak_brake_mps2": 0.19999999999513463,
+      "initial_speed_mps": 0.07999999999804878,
+      "held_drift_m": 6.000000005723649e-07,
+      "hold_s": 0.9010000000000034,
+      "pass_stop": true
+    },
+    {
+      "column": 7,
+      "reason": "invalid_transform",
+      "injection_sim_s": 25.106,
+      "diagnostic": {
+        "sim_s": "25.106000000000002",
+        "column": "7",
+        "valid": "0",
+        "x": "3",
+        "y": "0",
+        "reserve_m": "-1",
+        "reason": "invalid_transform"
+      },
+      "first_brake_sample_sim_s": 25.107,
+      "latency_sim_s": 0.0009999999999976694,
+      "brake_to_hold_sim_s": 0.3999999999999986,
+      "distance_m": 0.015959399999688095,
+      "peak_brake_mps2": 0.19999999999513463,
+      "initial_speed_mps": 0.07999999999804878,
+      "held_drift_m": 6.000000005723649e-07,
+      "hold_s": 2.8999999999999986,
+      "pass_stop": true
+    }
+  ],
+  "commands": [
+    {
+      "id": "1",
+      "sim_s": "1.7",
+      "column": "4",
+      "action": "outbound",
+      "result": "safety_not_clear"
+    },
+    {
+      "id": "2",
+      "sim_s": "1.7010000000000001",
+      "column": "4",
+      "action": "outbound",
+      "result": "safety_not_clear"
+    },
+    {
+      "id": "3",
+      "sim_s": "1.702",
+      "column": "4",
+      "action": "outbound",
+      "result": "safety_not_clear"
+    },
+    {
+      "id": "4",
+      "sim_s": "2.0030000000000001",
+      "column": "4",
+      "action": "outbound",
+      "result": "accepted"
+    },
+    {
+      "id": "5",
+      "sim_s": "5.0030000000000001",
+      "column": "4",
+      "action": "rearm",
+      "result": "safety_not_clear"
+    },
+    {
+      "id": "6",
+      "sim_s": "5.3040000000000003",
+      "column": "4",
+      "action": "rearm",
+      "result": "accepted"
+    },
+    {
+      "id": "7",
+      "sim_s": "20.303999999999998",
+      "column": "4",
+      "action": "outbound",
+      "result": "invalid_state"
+    },
+    {
+      "id": "8",
+      "sim_s": "20.305",
+      "column": "7",
+      "action": "outbound",
+      "result": "accepted"
+    },
+    {
+      "id": "9",
+      "sim_s": "23.305",
+      "column": "7",
+      "action": "rearm",
+      "result": "safety_not_clear"
+    },
+    {
+      "id": "10",
+      "sim_s": "23.606000000000002",
+      "column": "7",
+      "action": "rearm",
+      "result": "accepted"
+    },
+    {
+      "id": "11",
+      "sim_s": "26.405999999999999",
+      "column": "7",
+      "action": "rearm",
+      "result": "rearm_limit"
+    }
+  ],
+  "pass": true
+}

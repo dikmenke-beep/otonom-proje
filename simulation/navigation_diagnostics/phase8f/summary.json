@@ -1,0 +1,70 @@
+{
+  "A": {
+    "wall_seconds": 90.004889617,
+    "overall_rtf": 0.4121223400570189,
+    "rtf_10_second_bins": [
+      0.41424496285365425,
+      0.4091245665749433,
+      0.41539616130553997,
+      0.4427869307168248,
+      0.4267859384483682,
+      0.403853564289575,
+      0.4052900584566789,
+      0.4114950749366582,
+      0.3801238029326057
+    ],
+    "rtf_30_second_means": [
+      0.41292189691137915,
+      0.424475477818256,
+      0.39896964544198094
+    ],
+    "scan_messages": 186,
+    "scan_wall_mean_s": 0.48373219781081084,
+    "scan_wall_median_s": 0.474726503,
+    "scan_wall_max_s": 1.328530801,
+    "scan_max_s_including_partial_boundaries": 1.328530801,
+    "scan_wall_gaps_above_3s": 0,
+    "scan_sim_median_s": 0.2,
+    "scan_sim_max_s": 0.2,
+    "guest_cpu_avg_pct": 73.74818167124616,
+    "guest_cpu_peak_pct": 87.3900293255132,
+    "probe_cpu_pct_of_one_vcpu": 2.188769975034677,
+    "recorder_cpu_pct_of_one_vcpu": null,
+    "stats_samples": 176,
+    "paused_stats": 0
+  },
+  "B": {
+    "wall_seconds": 90.00509436,
+    "overall_rtf": 0.39363254670506503,
+    "rtf_10_second_bins": [
+      0.3949394245931462,
+      0.3804477468087932,
+      0.37853193197149676,
+      0.38137288010702186,
+      0.3886839719034333,
+      0.3997626840083136,
+      0.41569819223127313,
+      0.4089964999770472,
+      0.39425958874505956
+    ],
+    "rtf_30_second_means": [
+      0.3846397011244787,
+      0.3899398453395896,
+      0.40631809365112664
+    ],
+    "scan_messages": 177,
+    "scan_wall_mean_s": 0.5081269700625,
+    "scan_wall_median_s": 0.5073818615000001,
+    "scan_wall_max_s": 0.837293503,
+    "scan_max_s_including_partial_boundaries": 0.837293503,
+    "scan_wall_gaps_above_3s": 0,
+    "scan_sim_median_s": 0.2,
+    "scan_sim_max_s": 0.2,
+    "guest_cpu_avg_pct": 78.20361572553647,
+    "guest_cpu_peak_pct": 82.57142857142857,
+    "probe_cpu_pct_of_one_vcpu": 2.2665383715286844,
+    "recorder_cpu_pct_of_one_vcpu": 20.64327595245243,
+    "stats_samples": 176,
+    "paused_stats": 0
+  }
+}

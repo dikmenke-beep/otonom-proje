@@ -1,0 +1,336 @@
+"""Run the stationary, isolated integration stack and retain its logs."""
+import argparse
+import json
+import shutil
+import os
+from pathlib import Path
+import signal
+import subprocess
+import sys
+import time
+from uuid import uuid4
+from xml.etree import ElementTree as ET
+
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[1]
+APPROVED=HERE.parent/'phase4e1'
+PHASE4E2=HERE.parent/'phase4e2'
+sys.path.append(str(HERE.parent/'phase4e6'))
+from runtime_safety import frame_outage, stale_heartbeat
+from native import MissionFence
+from cadence import Cadence
+from handshake import loaded_library
+LIBRARY=(HERE.parent/'phase4e11'/'build'/'libcolumn_motion.so').resolve()
+sys.path.append(str(APPROVED))
+from resources import GIB, atomic_json, sample, cpu_busy
+PHASE4D=HERE.parent/'phase4d'
+sys.path.insert(0,str(PHASE4D))
+from run_test import prepare_world
+
+
+def integrity(folder,label):
+    files=('phase15j/project.sha256','dynamic_demo/phase4b_evidence/controller.sha256',
+           'dynamic_demo/phase4d_evidence/phase4d-controller.sha256',
+           'dynamic_demo/phase4e2_evidence/live-first/derived-controller.sha256',
+           'dynamic_demo/phase4e9_evidence/live-tested-controller.sha256',
+           'dynamic_demo/phase4e9_evidence/offline-corrected-controller.sha256',
+           'dynamic_demo/phase4e11_evidence/instrumented.sha256')
+    with (folder/f'integrity-{label}.txt').open('w') as output:
+        for entry in files:
+            subprocess.run(['sha256sum','-c',entry],cwd=ROOT,stdout=output,check=True)
+
+
+def verify_overlays(folder,children):
+    pids=sample(folder,children)['process_groups']['nav']['pids']
+    required={
+        'planner_server':(str(ROOT/'phase11c/overlay/lib/libnav2_navfn_planner.so'),),
+        'controller_serv':(str(ROOT/'phase14c/overlay/lib/libphase14c_dwb_diagnostic.so'),
+                           '/opt/ros/jazzy/lib/libdwb_core.so')}
+    evidence={}
+    for name,libraries in required.items():
+        matches=[pid for pid in pids if Path(f'/proc/{pid}/comm').read_text().strip()==name]
+        if len(matches)!=1:
+            raise RuntimeError(f'Expected one {name}, found {matches}')
+        mappings=Path(f'/proc/{matches[0]}/maps').read_text().splitlines()
+        for library in libraries:
+            if not any(line.endswith(' '+library) for line in mappings):
+                raise RuntimeError(f'Expected runtime mapping {library}')
+        if name=='planner_server' and any(line.endswith(' /opt/ros/jazzy/lib/libnav2_navfn_planner.so')
+                                          for line in mappings):
+            raise RuntimeError('Stock NavFn also mapped')
+        evidence[name]=dict(pid=matches[0],libraries=libraries)
+    atomic_json(folder/'runtime-overlays.json',evidence)
+
+
+def tail_tracking(folder, number):
+    path=folder/f'tracking-{number}.csv'
+    if not path.exists():
+        return None
+    with path.open('rb') as file:
+        file.seek(max(0,path.stat().st_size-1024))
+        data=file.read().splitlines()
+    return data[-2].decode() if len(data)>=2 else None
+
+
+def run(folder,focused):
+    parent=folder.parent
+    if not json.loads((parent/'offline-gate.json').read_text())['passed']:
+        raise RuntimeError('Python integration regression gate did not pass')
+    if not focused and not json.loads((parent/'focused-gate.json').read_text())['passed']:
+        raise RuntimeError('Focused dynamic gate did not pass')
+    stationary=HERE.parent/'phase4e14_evidence'/'stationary-gate.json'
+    if not json.loads(stationary.read_text())['passed']:
+        raise RuntimeError('Accepted stationary evidence missing')
+    if not json.loads((HERE.parent/'phase4e11_evidence'/'native-physics'/'physics-gate.json').read_text())['passed']:
+        raise RuntimeError('Accepted native physics evidence missing')
+    if shutil.disk_usage(parent).free<2*GIB:
+        raise RuntimeError('Less than 2 GiB free for validation evidence')
+    folder.mkdir(parents=True,exist_ok=False)
+    integrity(folder,'before')
+    sdf=prepare_world(folder,'combined')
+    xml=ET.parse(sdf)
+    xml.find("./world/include[name='burger']/pose").text='-2.0 -0.5 0.01 0 0 0'
+    plugin=xml.find("./world/plugin[@filename='libcolumn_motion.so']")
+    ET.SubElement(plugin,'status_path').text=str(folder/'native-status.json')
+    ET.SubElement(plugin,'diagnostics_path').text=str(folder/'freshness.jsonl')
+    xml.write(sdf,encoding='utf-8',xml_declaration=True)
+    package=Path('/opt/ros/jazzy/share/turtlebot3_gazebo')
+    env=os.environ | dict(TURTLEBOT3_MODEL='burger',LIBGL_ALWAYS_SOFTWARE='1',GALLIUM_DRIVER='llvmpipe',
+        LP_NUM_THREADS='2',ROS_LOG_DIR=str(folder/'ros'),ROS_DOMAIN_ID=os.getenv('PHASE4E_ROS_DOMAIN','187'),
+        ROS_AUTOMATIC_DISCOVERY_RANGE='LOCALHOST',GZ_PARTITION='phase4e18-'+uuid4().hex,
+        GZ_SIM_RESOURCE_PATH=str(package/'models'),GZ_SIM_SYSTEM_PLUGIN_PATH=str(LIBRARY.parent),
+        NAVFN208_OUTPUT_ROOT=str(folder),PHASE4E_OUTPUT=str(folder),PYTHONDONTWRITEBYTECODE='1')
+    children={}
+    def launch(name,*command):
+        with (folder/f'{name}.log').open('w') as output:
+            children[name]=subprocess.Popen(command,cwd=folder,env=env,stdout=output,
+                                           stderr=subprocess.STDOUT,start_new_session=True)
+    telemetry=(folder/'resources.jsonl').open('x',buffering=1)
+    poll_journal=(folder/'native-polls.csv').open('x',buffering=65536)
+    poll_journal.write('poll_wall_ns,native_wall_ns,sequence,warmed\n')
+    try:
+        launch('gazebo','gz','sim','-r','-s','-v2',str(sdf))
+        launch('bridge','ros2','run','ros_gz_bridge','parameter_bridge','--ros-args','-p',
+               f'config_file:={package}/params/turtlebot3_burger_bridge.yaml')
+        launch('description','ros2','launch','turtlebot3_gazebo','robot_state_publisher.launch.py','use_sim_time:=true')
+        launch('slam','ros2','launch','slam_toolbox','online_async_launch.py',
+               f'slam_params_file:={ROOT.parent}/slam_config.yaml','use_sim_time:=true')
+        launch('nav','ros2','launch',str(ROOT.parent/'tb3_nav2_trial/navigation.launch.py'),
+               '--launch-prefix',f'python3 -B {APPROVED}/nav_prefix.py',
+               '--launch-prefix-filter','planner_server|controller_server')
+        adapter_command=['python3','-B','-u',str(HERE/'adapter.py'),str(folder)]
+        if focused:
+            adapter_command.append('--focused')
+        launch('adapter',*adapter_command)
+        deadline=time.monotonic()+125
+        mission=None
+        ready_sample=None
+        ready_heartbeat=None
+        checked_overlays=False
+        monitor_at=0.
+        previous=None
+        contact_offset=0
+        uninterrupted_since=None
+        fence=MissionFence(folder)
+        decision_previous=None
+        mapping_written=False
+        watchdog_started=False
+        native_poll=Cadence(20_000_000)
+        regular_poll=Cadence(100_000_000)
+        s=None
+        while True:
+            tick_ns=time.monotonic_ns()
+            now=tick_ns/1e9
+            if native_poll.take(tick_ns):
+                if (folder/'startup.ready').is_file():
+                    native_heartbeat=json.loads((folder/'heartbeat.json').read_text())
+                    s=fence.read(time.monotonic_ns(),native_heartbeat['sim_s'])
+                    detail=f"{s['sample_wall_ns']},{s['sequence']}" if s else ','
+                    poll_journal.write(f'{tick_ns},{detail},{int(fence.warmed)}\n')
+            if not regular_poll.take(tick_ns):
+                time.sleep(max(0.,(native_poll.due_ns-time.monotonic_ns())/1e9))
+                continue
+            for name, process in children.items():
+                code=process.poll()
+                if code is not None and name not in ('mission','adapter'):
+                    raise RuntimeError(f'{name} exited with {code}')
+            if now>=monitor_at:
+                current=sample(folder,children)
+                telemetry.write(json.dumps(current)+'\n')
+                if current['vcpus']!=4 or current['disk_free_bytes']<GIB or current['memory_available_kib']<512*1024:
+                    raise RuntimeError('VM resource guard tripped')
+                if current['memory_full_avg10'] is not None and current['memory_full_avg10']>=1:
+                    raise RuntimeError('Full memory pressure threshold exceeded')
+                monitor_at=now+1
+                previous=current
+            contacts=folder/'contacts.csv'
+            if contacts.exists():
+                with contacts.open() as f:
+                    f.seek(contact_offset)
+                    for line in f:
+                        if not line.endswith('\n'):
+                            break
+                        contact_offset+=len(line)
+                        if line.startswith('iteration,'):
+                            continue
+                        if not ('/model/ground_plane/' in line and '/model/burger/' in line and
+                                any(name in line for name in ('wheel_left','wheel_right','caster'))):
+                            raise RuntimeError('Unexpected physics contact: '+line.strip())
+            for name in ('nav','slam','description'):
+                if (folder/f'{name}.log').exists():
+                    with (folder/f'{name}.log').open() as log:
+                        log.seek(max(0,(folder/f'{name}.log').stat().st_size-65536))
+                        if 'process has died' in log.read():
+                            raise RuntimeError(f'{name} child died')
+            ready=(folder/'startup.ready').is_file()
+            if ready and not checked_overlays:
+                verify_overlays(folder,children)
+                checked_overlays=True
+            if children['adapter'].poll() is not None:
+                raise RuntimeError(f"Adapter exited {children['adapter'].returncode}")
+            if ready:
+                heartbeat=json.loads((folder/'heartbeat.json').read_text())
+                wall_ns=time.monotonic_ns()
+                if stale_heartbeat(wall_ns,heartbeat):
+                    raise RuntimeError('Live evidence, LiDAR or clock watchdog tripped')
+                if s is not None and not 0<=wall_ns-s['sample_wall_ns']<=400_000_000:
+                    s=None
+                if not mapping_written:
+                    mapping=loaded_library(children['gazebo'].pid,LIBRARY)
+                    if mapping is None or mapping['sha256']!='301c10d2ddd47ec40c98cc50a65f842be9cfbc6cf6770be33f02856a311b1a12':
+                        raise RuntimeError('Validated native library mapping not established')
+                    atomic_json(folder/'loaded-library.json',mapping)
+                    mapping_written=True
+                health=heartbeat.get('lifecycle_health',{})
+                required=json.loads((folder/'startup.ready').read_text())['lifecycle']
+                nav_healthy=set(health)==set(required) and all(
+                    v[1]=='active' and 0<=wall_ns-v[0]<=500_000_000 for v in health.values()
+                ) and 0<=wall_ns-heartbeat['odom_receipt_ns']<=400_000_000
+                if fence.warmed and s is not None and nav_healthy:
+                    watchdog_started=True
+                if watchdog_started:
+                    last=heartbeat['last_valid']
+                    age=wall_ns-last['validated_wall_ns'] if last else 500_000_001
+                    context=heartbeat['context_ok'] and not frame_outage(wall_ns,last)
+                    outstanding=False
+                    if (folder/'request').exists():
+                        fields=(folder/'request').read_text().split()
+                        if len(fields)!=7 or not s or fields[0]!=s['boot']:
+                            raise RuntimeError('Unverified native command mailbox')
+                        outstanding=int(fields[2])>s['request_id']
+                    proof=(heartbeat.get('active_safety_ok') and
+                           heartbeat.get('motion_ack') is not None and
+                           0<=wall_ns-heartbeat['active_safety_wall_ns']<=400_000_000
+                           and s and s['epoch']==heartbeat['motion_epoch'] and
+                           s['healthy'] and s['lease_valid'] and not s['failure'] and
+                           s['in_flight'] and not s['pending'] and not s['fenced'] and nav_healthy)
+                    episode=heartbeat.get('motion_outage_wall_ns')
+                    if episode is not None:
+                        fence.policy.was_active=True
+                        context=False
+                        age=max(age if not heartbeat['context_ok'] else 0,wall_ns-episode)
+                    action=fence.policy.evaluate(context_valid=context or bool(proof) and episode is None,
+                        context_age_ns=age,status=s,expected_epoch=s['epoch'] if s else -1,
+                        outstanding=outstanding,navigation_healthy=nav_healthy,contact_clear=True)
+                    if action=='VALID_CONTEXT' and not context and proof:
+                        action='ACTIVE_PROJECTION_ONLY'
+                    if action!=decision_previous:
+                        with (folder/'continuation-events.jsonl').open('a') as transitions:
+                            transitions.write(json.dumps(dict(mode=action,wall_ns=wall_ns,context_age_ns=age,
+                                reason=heartbeat['reason'],native=s,navigation_healthy=nav_healthy,
+                                active_safety=bool(proof),outstanding=outstanding))+'\n')
+                        decision_previous=action
+                    if action=='CRITICAL_ABORT':
+                        raise RuntimeError('Conditional supervisor failed closed. See continuation-events.jsonl')
+                if 'FAILURE' in heartbeat['states'].values():
+                    raise RuntimeError('Latched obstacle failure')
+                if ready_sample is None:
+                    ready_sample=previous
+                    ready_heartbeat=heartbeat
+                    uninterrupted_since=now
+                elapsed=(heartbeat['wall_ns']-ready_heartbeat['wall_ns'])/1e9
+                if mission is None and elapsed>=30 and watchdog_started:
+                    rtf=(heartbeat['sim_s']-ready_heartbeat['sim_s'])/elapsed
+                    if rtf<.25 or heartbeat['scan_count']-ready_heartbeat['scan_count']<10 or cpu_busy(ready_sample,previous)>=95:
+                        raise RuntimeError('Stationary mission preflight outside baseline timing/resource gates')
+                    if not heartbeat['context_ok'] or frame_outage(wall_ns,heartbeat['last_valid']):
+                        uninterrupted_since=now
+                        continue
+                    if not (folder/'registration-request').exists():
+                        (folder/'registration-request').touch()
+                    if not (folder/'registration.json').is_file():
+                        continue
+                    if now-uninterrupted_since<2:
+                        continue
+                    atomic_json(folder/'mission-authorized.json',dict(preflight_rtf=rtf))
+                    entry=HERE/'diagnostic.py' if focused else APPROVED/'mission_entry.py'
+                    launch('mission','python3','-B','-u',str(entry),'--execute-autonomous',str(folder))
+                    mission=children['mission']
+                    deadline=now+2650
+                if mission is not None and mission.poll() is not None:
+                    if mission.returncode:
+                        raise RuntimeError(f'Mission exited {mission.returncode}')
+                    break
+            if now>deadline:
+                raise RuntimeError('Phase 4E.1 supervisor deadline exceeded')
+            time.sleep(max(0.,(native_poll.due_ns-time.monotonic_ns())/1e9))
+    except BaseException as exc:
+        atomic_json(folder/'supervisor-abort.json',dict(reason=str(exc), wall_ns=time.monotonic_ns()))
+        raise
+    finally:
+        # Revoke dispatch before closing the physics server. On a critical
+        # fault, stop the navigation process groups while Gazebo can brake.
+        for key in ('mission','adapter'):
+            process=children.get(key)
+            if process and process.poll() is None:
+                os.killpg(process.pid,signal.SIGINT)
+        (folder/'adapter-lease').unlink(missing_ok=True)
+        nav=children.get('nav')
+        if nav and nav.poll() is None:
+            # Let ROS launch coordinate child teardown while clock/TF still run.
+            nav.send_signal(signal.SIGINT)
+        if children.get('gazebo') and children['gazebo'].poll() is None:
+            until=time.monotonic()+2.5
+            while time.monotonic()<until:
+                recent=[tail_tracking(folder,n) for n in (3,4,7)]
+                if all(row is None or row.split(',')[2] not in ('MOVING','BRAKING') for row in recent):
+                    break
+                time.sleep(.025)
+        if nav and nav.poll() is None:
+            try:
+                nav.wait(timeout=6)
+            except subprocess.TimeoutExpired:
+                os.killpg(nav.pid,signal.SIGINT)
+        for p in children.values():
+            if p.poll() is None:
+                os.killpg(p.pid,signal.SIGINT)
+        deadline=time.monotonic()+8
+        for p in children.values():
+            try:
+                p.wait(timeout=max(.1,deadline-time.monotonic()))
+            except subprocess.TimeoutExpired:
+                os.killpg(p.pid,signal.SIGTERM)
+        for p in children.values():
+            try:
+                p.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                os.killpg(p.pid,signal.SIGKILL)
+                p.wait()
+        telemetry.close()
+        poll_journal.close()
+        (folder/'shutdown.txt').write_text('\n'.join(f'{k} {p.returncode}' for k,p in children.items())+'\n')
+        remaining=sample(folder,children)['process_groups']
+        atomic_json(folder/'post-shutdown-processes.json',remaining)
+        integrity(folder,'after')
+        if any(data['pids'] for data in remaining.values()):
+            raise RuntimeError('Owned process group remains active after cleanup')
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('evidence',type=Path)
+    mode=p.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--focused',action='store_true')
+    mode.add_argument('--full',action='store_true')
+    args=p.parse_args()
+    run(args.evidence.resolve(),args.focused)

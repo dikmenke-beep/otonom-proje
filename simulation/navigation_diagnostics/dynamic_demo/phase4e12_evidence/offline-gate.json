@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "stationary": true,
+    "recovered": true,
+    "pending_mailbox_inhibits": true,
+    "stale": true,
+    "wrong_boot": true,
+    "invalid_lease": true,
+    "physical_failure": true,
+    "navigation_guard": true
+  }
+}

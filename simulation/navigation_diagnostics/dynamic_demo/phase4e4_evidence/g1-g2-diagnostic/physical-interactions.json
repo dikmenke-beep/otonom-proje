@@ -1,0 +1,77 @@
+{
+  "motion": {
+    "3": {
+      "physical_start_sim_s": null,
+      "target_settled_sim_s": null,
+      "stop_sim_s": null,
+      "duration_until_stop_sim_s": null,
+      "cruise_mps": null,
+      "peak_actual_speed_mps": 0.0,
+      "start_xy": [
+        1.1,
+        -1.1
+      ],
+      "end_xy": [
+        1.1,
+        -1.1
+      ],
+      "max_travel_during_motion_m": 0.0,
+      "center_separation_m": {
+        "all": 1.3900291856412417
+      },
+      "nominal_surface_clearance_m": {
+        "all": 1.0900291856412416
+      },
+      "max_collision_visual_center_error_m": 0.0
+    },
+    "4": {
+      "physical_start_sim_s": null,
+      "target_settled_sim_s": null,
+      "stop_sim_s": null,
+      "duration_until_stop_sim_s": null,
+      "cruise_mps": null,
+      "peak_actual_speed_mps": 0.0,
+      "start_xy": [
+        0.0,
+        1.1
+      ],
+      "end_xy": [
+        0.0,
+        1.1
+      ],
+      "max_travel_during_motion_m": 0.0,
+      "center_separation_m": {
+        "all": 2.513265119518019
+      },
+      "nominal_surface_clearance_m": {
+        "all": 2.2132651195180193
+      },
+      "max_collision_visual_center_error_m": 0.0
+    },
+    "7": {
+      "physical_start_sim_s": null,
+      "target_settled_sim_s": null,
+      "stop_sim_s": null,
+      "duration_until_stop_sim_s": null,
+      "cruise_mps": null,
+      "peak_actual_speed_mps": 0.0,
+      "start_xy": [
+        -1.1,
+        1.1
+      ],
+      "end_xy": [
+        -1.1,
+        1.1
+      ],
+      "max_travel_during_motion_m": 0.0,
+      "center_separation_m": {
+        "all": 1.824324159320941
+      },
+      "nominal_surface_clearance_m": {
+        "all": 1.524324159320941
+      },
+      "max_collision_visual_center_error_m": 0.0
+    }
+  },
+  "final_7_8_surface_gap_m": 0.8
+}

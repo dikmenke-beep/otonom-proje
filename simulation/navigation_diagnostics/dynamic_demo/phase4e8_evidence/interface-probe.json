@@ -1,0 +1,27 @@
+{
+  "conditional_continuation_ready": false,
+  "mode_policy_implemented": false,
+  "probe_kind": "Offline interface model; not a live native fault injection",
+  "replay": {
+    "outage_age_wall_s": 0.619712225,
+    "fails_existing_500ms_gate": true,
+    "historical_match_failure": "stale_native_bracket",
+    "archived_observed_states": {
+      "3": "WAITING",
+      "4": "WAITING",
+      "7": "WAITING"
+    },
+    "positive_fence_proof_available": false
+  },
+  "results": {
+    "cached_valid_lease_allows_dispatch_path_after_revocation": true,
+    "expired_sample_rejects_request": true,
+    "consumed_id_cannot_replay": true,
+    "delayed_higher_unseen_id_has_no_epoch_check": true,
+    "expired_lease_masks_native_health": true
+  },
+  "inherited_braking": {
+    "passed": true,
+    "evidence": "Phase 4E.2 heartbeat-fault"
+  }
+}

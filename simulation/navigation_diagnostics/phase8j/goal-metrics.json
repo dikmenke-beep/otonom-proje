@@ -1,0 +1,19 @@
+{
+  "1": {
+    "navigator_outcome": "succeeded",
+    "max_scan_wall_gap_s": 1.553491694,
+    "warnings": [
+      "[controller_server-1] [WARN] [1795450516.634297597] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.",
+      "[controller_server-1] [WARN] [1795450516.634362526] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.",
+      "[controller_server-1] [WARN] [1795450636.101359664] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 125.0000 Hz."
+    ],
+    "navigator_wall_s": 154.32790784,
+    "native_rtf": 0.3338727737750786,
+    "native_sampled_duration_sim_s": 51.445,
+    "status": 4,
+    "error": 0,
+    "wall_s": 154.3,
+    "sim_s": 51.6,
+    "xy_error_m": 0.07877832581515064
+  }
+}

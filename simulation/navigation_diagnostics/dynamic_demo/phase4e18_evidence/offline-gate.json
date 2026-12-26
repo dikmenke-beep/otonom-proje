@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": {
+    "mailbox": true,
+    "acknowledged_moving_pose": true,
+    "no_plan_error_does_not_mean_physical_loss": true,
+    "stale_plan_is_projection_only": true,
+    "tf_health_loss_fails_closed": true,
+    "native_age_failure_fails_closed": true,
+    "invalid_observation": true,
+    "bad_navigation": true,
+    "inconsistent_action": true,
+    "expired_lease": true,
+    "motion_pending": true,
+    "old_authorization_epoch": true,
+    "contact_failure": true,
+    "existing_speed_bound": true,
+    "handoff_limited": true
+  }
+}

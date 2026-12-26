@@ -1,0 +1,116 @@
+{
+  "goals": {
+    "1": {
+      "status": "SUCCEEDED",
+      "kind": "result",
+      "sim_s": 37.798,
+      "uuid": "af7db9242e4749b6b9a230b8fe44106b",
+      "stage": 1,
+      "target_map": [
+        0.9000000000000038,
+        -1.1499999999999904
+      ],
+      "accepted_s": 20.337,
+      "action_status": 4,
+      "error_code": 0
+    },
+    "2": {
+      "status": "FAILED",
+      "kind": "result",
+      "sim_s": 49.89,
+      "uuid": "e68191157a9a4d80aac7018e72735d3d",
+      "stage": 2,
+      "target_map": [
+        2.000000000000006,
+        -1.3999999999999786
+      ],
+      "accepted_s": 37.808,
+      "action_status": null,
+      "error_code": null
+    },
+    "3": {
+      "status": "UNVERIFIED"
+    },
+    "4": {
+      "status": "UNVERIFIED"
+    },
+    "5": {
+      "status": "UNVERIFIED"
+    },
+    "6": {
+      "status": "UNVERIFIED"
+    },
+    "7": {
+      "status": "UNVERIFIED"
+    },
+    "8": {
+      "status": "UNVERIFIED"
+    }
+  },
+  "obstacles": {
+    "3": {
+      "events": [],
+      "target": [
+        0.91,
+        -2.22
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 1.136001760562016,
+      "final_xy": [
+        1.1,
+        -1.1
+      ]
+    },
+    "4": {
+      "events": [],
+      "target": [
+        0.5724,
+        1.6779
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.8133942279116565,
+      "final_xy": [
+        0.0,
+        1.1
+      ]
+    },
+    "7": {
+      "events": [],
+      "target": [
+        -1.1,
+        0.55
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.55,
+      "final_xy": [
+        -1.1,
+        1.1
+      ]
+    }
+  },
+  "commands": [],
+  "final_7_8_gap_m": 0.8,
+  "travel_m_during_recorded_action_window": 2.6068381763825172,
+  "action_window_sim_s": 29.553,
+  "unintended_contacts": 0,
+  "first_unintended_contact": null,
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "selected_events": [],
+  "resources": {
+    "vcpus": 4,
+    "cpu_mean_pct": 83.44954213731232,
+    "cpu_peak_sample_pct": 93.72384937238493,
+    "min_memory_available_mib": 5732.0625,
+    "peak_total_stack_rss_mib": 1385.26953125,
+    "disk_initial_free_bytes": 3973185536,
+    "disk_last_free_bytes": 3742134272,
+    "scans": 250,
+    "max_scan_gap_sim_s": 0.20000000000000284,
+    "max_scan_gap_wall_s": 0.995483136,
+    "rtf": 0.40795478005159364
+  }
+}

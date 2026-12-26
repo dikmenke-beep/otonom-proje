@@ -1,0 +1,76 @@
+{
+  "/cmd_vel_nav": [
+    {
+      "node": "controller_server",
+      "type": "geometry_msgs/msg/TwistStamped",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/cmd_vel": [
+    {
+      "node": "collision_monitor",
+      "type": "geometry_msgs/msg/TwistStamped",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/odom": [
+    {
+      "node": "ros_gz_bridge",
+      "type": "nav_msgs/msg/Odometry",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/tf": [
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "ros_gz_bridge",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "robot_state_publisher",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/plan": [
+    {
+      "node": "planner_server",
+      "type": "nav_msgs/msg/Path",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/local_costmap/costmap_raw": [
+    {
+      "node": "local_costmap",
+      "type": "nav2_msgs/msg/Costmap",
+      "reliability": "RELIABLE",
+      "durability": "TRANSIENT_LOCAL"
+    }
+  ],
+  "/local_costmap/costmap_raw_updates": [
+    {
+      "node": "local_costmap",
+      "type": "nav2_msgs/msg/CostmapUpdate",
+      "reliability": "RELIABLE",
+      "durability": "TRANSIENT_LOCAL"
+    }
+  ]
+}

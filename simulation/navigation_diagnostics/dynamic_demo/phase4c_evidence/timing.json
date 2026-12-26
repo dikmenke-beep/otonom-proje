@@ -1,0 +1,304 @@
+{
+  "center_safety_margin_m": 0.5,
+  "results": {
+    "3": {
+      "passes": false,
+      "robust_window_abs_sim_s": [],
+      "stage_begin_sim_s": 75.45048034734906,
+      "stage_end_sim_s": 99.06375588289694,
+      "first_plan_sim_s": 75.44,
+      "map_odom": [
+        -0.03433913816104908,
+        0.0165223808432955,
+        -0.006980000000000009
+      ],
+      "first_plan_offset": 6158692,
+      "cylinder_first_disk_contact_delay_s": 5.697,
+      "center_crossing_delay_s": 7.839557510910786,
+      "intersection_xy": [
+        0.9977874170674267,
+        -1.7025162783393801
+      ],
+      "duration_s": 14.745000000000001,
+      "per_speed": {
+        "0.8": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.20970558827988753,
+          "earliest_trigger_sim_s": 75.45048034734906,
+          "latest_timely_trigger_sim_s": 81.30048034734872,
+          "nearest_pass_sim_s": 89.16,
+          "nearest_pass_distance_m": 0.02563949961579935,
+          "approach_enters_margin_sim_s": 82.61000000000001,
+          "geometric_latest_before_pass_sim_s": 81.32044248908922,
+          "first_plan_trigger_min_center_clearance_m": 0.20970558827988753,
+          "robot_at_first_plan_crossing_xy": [
+            0.5719342418717469,
+            -1.8404170277021499
+          ]
+        },
+        "1.0": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.11038296989210362,
+          "earliest_trigger_sim_s": 75.45048034734906,
+          "latest_timely_trigger_sim_s": 78.55048034734888,
+          "nearest_pass_sim_s": 86.42,
+          "nearest_pass_distance_m": 0.02563949961579935,
+          "approach_enters_margin_sim_s": 81.18,
+          "geometric_latest_before_pass_sim_s": 78.58044248908922,
+          "first_plan_trigger_min_center_clearance_m": 0.11038296989210362,
+          "robot_at_first_plan_crossing_xy": [
+            0.7209750338250893,
+            -1.8163542826176033
+          ]
+        },
+        "1.2": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.09586429847406817,
+          "earliest_trigger_sim_s": 75.45048034734906,
+          "latest_timely_trigger_sim_s": 78.2004803473489,
+          "nearest_pass_sim_s": 86.06754495436893,
+          "nearest_pass_distance_m": 0.02563949961579935,
+          "approach_enters_margin_sim_s": 81.00784729621469,
+          "geometric_latest_before_pass_sim_s": 78.22798744345815,
+          "first_plan_trigger_min_center_clearance_m": 0.09586429847406817,
+          "robot_at_first_plan_crossing_xy": [
+            0.7453883793180673,
+            -1.8121162329131282
+          ]
+        }
+      }
+    },
+    "4": {
+      "passes": true,
+      "robust_window_abs_sim_s": [
+        [
+          128.156,
+          128.606
+        ]
+      ],
+      "stage_begin_sim_s": 128.14609339851785,
+      "stage_end_sim_s": 157.25592783359062,
+      "first_plan_sim_s": 128.156,
+      "map_odom": [
+        -0.05879692089141117,
+        -0.02778448340335182,
+        -0.003490000000000734
+      ],
+      "first_plan_offset": 10651507,
+      "cylinder_first_disk_contact_delay_s": 8.970000000000002,
+      "center_crossing_delay_s": null,
+      "intersection_xy": [
+        0.4937002626895815,
+        1.598444063257004
+      ],
+      "duration_s": 10.712000000000003,
+      "per_speed": {
+        "0.8": {
+          "window_abs_sim_s": [
+            [
+              128.156,
+              132.606
+            ]
+          ],
+          "best_timely_min_center_clearance_m": 0.8336284093973712,
+          "earliest_trigger_sim_s": 128.156,
+          "latest_timely_trigger_sim_s": 139.85600000000267,
+          "nearest_pass_sim_s": 150.58499999999998,
+          "nearest_pass_distance_m": 0.15121145676091519,
+          "approach_enters_margin_sim_s": 144.36,
+          "geometric_latest_before_pass_sim_s": 139.873,
+          "first_plan_trigger_min_center_clearance_m": 0.8336284093973712,
+          "robot_at_first_plan_crossing_xy": [
+            1.497810425725964,
+            1.44261006595456
+          ]
+        },
+        "1.0": {
+          "window_abs_sim_s": [
+            [
+              128.156,
+              129.606
+            ]
+          ],
+          "best_timely_min_center_clearance_m": 0.6414314485156656,
+          "earliest_trigger_sim_s": 128.156,
+          "latest_timely_trigger_sim_s": 135.35600000000164,
+          "nearest_pass_sim_s": 146.1,
+          "nearest_pass_distance_m": 0.15121145676091519,
+          "approach_enters_margin_sim_s": 141.12,
+          "geometric_latest_before_pass_sim_s": 135.38799999999998,
+          "first_plan_trigger_min_center_clearance_m": 0.6414314485156656,
+          "robot_at_first_plan_crossing_xy": [
+            1.3541057783669124,
+            1.5277264579443206
+          ]
+        },
+        "1.2": {
+          "window_abs_sim_s": [
+            [
+              128.156,
+              128.606
+            ]
+          ],
+          "best_timely_min_center_clearance_m": 0.5486427003711148,
+          "earliest_trigger_sim_s": 128.156,
+          "latest_timely_trigger_sim_s": 134.10600000000136,
+          "nearest_pass_sim_s": 144.83204656627325,
+          "nearest_pass_distance_m": 0.15121145676091519,
+          "approach_enters_margin_sim_s": 140.12538273423047,
+          "geometric_latest_before_pass_sim_s": 134.12004656627323,
+          "first_plan_trigger_min_center_clearance_m": 0.5486427003711148,
+          "robot_at_first_plan_crossing_xy": [
+            1.2816268476223682,
+            1.5566351584720286
+          ]
+        }
+      }
+    },
+    "7": {
+      "passes": false,
+      "robust_window_abs_sim_s": [],
+      "stage_begin_sim_s": 174.21131031065588,
+      "stage_end_sim_s": 202.77408815532644,
+      "first_plan_sim_s": 174.209,
+      "map_odom": [
+        -0.030560755725088904,
+        -0.02425798932296779,
+        -0.006979999999999981
+      ],
+      "first_plan_offset": 14504699,
+      "cylinder_first_disk_contact_delay_s": 5.236999999999995,
+      "center_crossing_delay_s": null,
+      "intersection_xy": [
+        -0.6974929584382243,
+        1.08176245945367
+      ],
+      "duration_s": 7.227999999999994,
+      "per_speed": {
+        "0.8": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.2765107215511273,
+          "earliest_trigger_sim_s": 174.21131031065588,
+          "latest_timely_trigger_sim_s": 178.6613103106569,
+          "nearest_pass_sim_s": 185.895,
+          "nearest_pass_distance_m": 0.12992070002710712,
+          "approach_enters_margin_sim_s": 179.345,
+          "geometric_latest_before_pass_sim_s": 178.66700000000003,
+          "first_plan_trigger_min_center_clearance_m": 0.2765107215511273,
+          "robot_at_first_plan_crossing_xy": [
+            -0.4027293691128165,
+            1.4744783043115597
+          ]
+        },
+        "1.0": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.14146020319437272,
+          "earliest_trigger_sim_s": 174.21131031065588,
+          "latest_timely_trigger_sim_s": 176.31131031065635,
+          "nearest_pass_sim_s": 183.56,
+          "nearest_pass_distance_m": 0.12992070002710712,
+          "approach_enters_margin_sim_s": 178.32,
+          "geometric_latest_before_pass_sim_s": 176.332,
+          "first_plan_trigger_min_center_clearance_m": 0.14146020319437272,
+          "robot_at_first_plan_crossing_xy": [
+            -0.4302834107105668,
+            1.3770109843236766
+          ]
+        },
+        "1.2": {
+          "window_abs_sim_s": [],
+          "best_timely_min_center_clearance_m": 0.08162056694488334,
+          "earliest_trigger_sim_s": 174.21131031065588,
+          "latest_timely_trigger_sim_s": 175.6113103106562,
+          "nearest_pass_sim_s": 182.84122658823551,
+          "nearest_pass_distance_m": 0.12992070002710712,
+          "approach_enters_margin_sim_s": 177.83007601466008,
+          "geometric_latest_before_pass_sim_s": 175.61322658823553,
+          "first_plan_trigger_min_center_clearance_m": 0.08162056694488334,
+          "robot_at_first_plan_crossing_xy": [
+            -0.44760166202454565,
+            1.3277383046512699
+          ]
+        }
+      }
+    },
+    "4_return": {
+      "0.8": {
+        "g5_success_proxy_sim_s": 157.25592783359062,
+        "g7_begin_sim_s": 178.44913788831985,
+        "duration_s": 10.711999999999996,
+        "window_abs_sim_s": [
+          [
+            165.356,
+            167.706
+          ]
+        ],
+        "latest_start_if_ignoring_clearance_sim_s": 167.73713788831986,
+        "first_safe_start_through_g7_sim_s": 165.35592783359246,
+        "first_safe_settled_through_g7_sim_s": 176.06792783359245,
+        "best_before_g7_min_center_clearance_m": 0.7334808159975457,
+        "min_clearance_if_immediate_m": 0.4822420825185251,
+        "initial_distance_to_sweep_m": 0.5050259897169712
+      },
+      "1.0": {
+        "g5_success_proxy_sim_s": 157.25592783359062,
+        "g7_begin_sim_s": 174.21131031065588,
+        "duration_s": 10.711999999999996,
+        "window_abs_sim_s": [],
+        "latest_start_if_ignoring_clearance_sim_s": 163.4993103106559,
+        "first_safe_start_through_g7_sim_s": 163.7559278335921,
+        "first_safe_settled_through_g7_sim_s": 174.46792783359209,
+        "best_before_g7_min_center_clearance_m": 0.6424505238008906,
+        "min_clearance_if_immediate_m": 0.45612635956980097,
+        "initial_distance_to_sweep_m": 0.5050259897169712
+      },
+      "1.2": {
+        "g5_success_proxy_sim_s": 157.25592783359062,
+        "g7_begin_sim_s": 172.07381252000684,
+        "duration_s": 10.711999999999996,
+        "window_abs_sim_s": [],
+        "latest_start_if_ignoring_clearance_sim_s": 161.36181252000685,
+        "first_safe_start_through_g7_sim_s": 162.95592783359191,
+        "first_safe_settled_through_g7_sim_s": 173.6679278335919,
+        "best_before_g7_min_center_clearance_m": 0.5340212629248428,
+        "min_clearance_if_immediate_m": 0.4495710023150745,
+        "initial_distance_to_sweep_m": 0.5050259897169712
+      }
+    }
+  },
+  "baseline_outcomes": {
+    "1": [
+      4,
+      0
+    ],
+    "2": [
+      4,
+      0
+    ],
+    "3": [
+      4,
+      0
+    ],
+    "4": [
+      4,
+      0
+    ],
+    "5": [
+      4,
+      0
+    ],
+    "6": [
+      4,
+      0
+    ],
+    "7": [
+      4,
+      0
+    ],
+    "START": [
+      4,
+      0
+    ]
+  },
+  "note": "Offline forecast. The baseline world pose is odometry anchored at spawn, not Gazebo ground truth."
+}

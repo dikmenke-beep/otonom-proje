@@ -1,0 +1,19 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 3294.346374854,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "2",
+        "nsec": 957741011
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  }
+]

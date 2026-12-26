@@ -1,0 +1,332 @@
+{
+  "/cmd_vel_nav": {
+    "publishers": [
+      {
+        "node": "controller_server",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/TwistStamped",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "collision_monitor",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/TwistStamped",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ]
+  },
+  "/cmd_vel": {
+    "publishers": [
+      {
+        "node": "collision_monitor",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/TwistStamped",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "geometry_msgs/msg/TwistStamped",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ]
+  },
+  "/odom": {
+    "publishers": [
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "nav_msgs/msg/Odometry",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "controller_server",
+        "namespace": "/",
+        "type": "nav_msgs/msg/Odometry",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "bt_navigator",
+        "namespace": "/",
+        "type": "nav_msgs/msg/Odometry",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ]
+  },
+  "/clock": {
+    "publishers": [
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "controller_server",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "local_costmap",
+        "namespace": "/local_costmap",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "transform_listener_impl_5d22962b1570",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "planner_server",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "global_costmap",
+        "namespace": "/global_costmap",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "transform_listener_impl_612bf92f44a0",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "collision_monitor",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "bt_navigator",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "bt_navigator_navigate_to_pose_rclcpp_node",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "lifecycle_manager_navigation",
+        "namespace": "/",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "rosgraph_msgs/msg/Clock",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ]
+  },
+  "/tf": {
+    "publishers": [
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "_NODE_NAME_UNKNOWN_",
+        "namespace": "_NODE_NAMESPACE_UNKNOWN_",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "transform_listener_impl_5d22962b1570",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "transform_listener_impl_612bf92f44a0",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "collision_monitor",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      },
+      {
+        "node": "bt_navigator",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "history": "UNKNOWN",
+        "depth": 0,
+        "liveliness": "AUTOMATIC",
+        "deadline_ns": 9223372036854775807,
+        "lifespan_ns": 9223372036854775807
+      }
+    ]
+  }
+}

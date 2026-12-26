@@ -1,0 +1,917 @@
+{
+  "ambient": {
+    "r": 0.4,
+    "g": 0.4,
+    "b": 0.4,
+    "a": 1.0
+  },
+  "background": {
+    "r": 0.7,
+    "g": 0.7,
+    "b": 0.7,
+    "a": 1.0
+  },
+  "shadows": true,
+  "grid": true,
+  "model": [
+    {
+      "name": "ground_plane",
+      "id": 4,
+      "pose": {
+        "position": {},
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "link": [
+        {
+          "id": 5,
+          "name": "link",
+          "pose": {
+            "position": {},
+            "orientation": {
+              "w": 1.0
+            }
+          },
+          "visual": [
+            {
+              "name": "visual",
+              "id": 6,
+              "parentId": 5,
+              "pose": {
+                "position": {},
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "PLANE",
+                "plane": {
+                  "normal": {
+                    "z": 1.0
+                  },
+                  "size": {
+                    "x": 100.0,
+                    "y": 100.0
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 0.3,
+                  "g": 0.3,
+                  "b": 0.3,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 0.7,
+                  "g": 0.7,
+                  "b": 0.7,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.01,
+                  "g": 0.01,
+                  "b": 0.01,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dynamic_column_3",
+      "id": 8,
+      "pose": {
+        "position": {
+          "x": 1.1,
+          "y": -1.1
+        },
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "link": [
+        {
+          "id": 9,
+          "name": "column_link",
+          "pose": {
+            "position": {},
+            "orientation": {
+              "w": 1.0
+            }
+          },
+          "visual": [
+            {
+              "name": "three_one",
+              "id": 10,
+              "parentId": 9,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dynamic_column_4",
+      "id": 12,
+      "pose": {
+        "position": {
+          "y": 1.1
+        },
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "link": [
+        {
+          "id": 13,
+          "name": "column_link",
+          "pose": {
+            "position": {},
+            "orientation": {
+              "w": 1.0
+            }
+          },
+          "visual": [
+            {
+              "name": "two_three",
+              "id": 14,
+              "parentId": 13,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dynamic_column_7",
+      "id": 16,
+      "pose": {
+        "position": {
+          "x": -1.1,
+          "y": 1.1
+        },
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "link": [
+        {
+          "id": 17,
+          "name": "column_link",
+          "pose": {
+            "position": {},
+            "orientation": {
+              "w": 1.0
+            }
+          },
+          "visual": [
+            {
+              "name": "one_three",
+              "id": 18,
+              "parentId": 17,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turtlebot3_world",
+      "id": 20,
+      "pose": {
+        "position": {},
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "link": [
+        {
+          "id": 21,
+          "name": "symbol",
+          "pose": {
+            "position": {},
+            "orientation": {
+              "w": 1.0
+            }
+          },
+          "visual": [
+            {
+              "name": "one_one",
+              "id": 22,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": -1.1,
+                  "y": -1.1,
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "one_two",
+              "id": 23,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": -1.1,
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "two_one",
+              "id": 24,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "y": -1.1,
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "two_two",
+              "id": 25,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "three_two",
+              "id": 26,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": 1.1,
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "three_three",
+              "id": 27,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": 1.1,
+                  "y": 1.1,
+                  "z": 0.25
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "CYLINDER",
+                "cylinder": {
+                  "radius": 0.15,
+                  "length": 0.5
+                }
+              },
+              "material": {
+                "ambient": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "head",
+              "id": 28,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": 3.5,
+                  "z": -0.5
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/hexagon.dae",
+                  "scale": {
+                    "x": 0.8,
+                    "y": 0.8,
+                    "z": 0.8
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "left_hand",
+              "id": 29,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": 1.8,
+                  "y": 2.7
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/hexagon.dae",
+                  "scale": {
+                    "x": 0.55,
+                    "y": 0.55,
+                    "z": 0.55
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "right_hand",
+              "id": 30,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": 1.8,
+                  "y": -2.7
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/hexagon.dae",
+                  "scale": {
+                    "x": 0.55,
+                    "y": 0.55,
+                    "z": 0.55
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "left_foot",
+              "id": 31,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": -1.8,
+                  "y": 2.7
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/hexagon.dae",
+                  "scale": {
+                    "x": 0.55,
+                    "y": 0.55,
+                    "z": 0.55
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "right_foot",
+              "id": 32,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "x": -1.8,
+                  "y": -2.7
+                },
+                "orientation": {
+                  "w": 1.0
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/hexagon.dae",
+                  "scale": {
+                    "x": 0.55,
+                    "y": 0.55,
+                    "z": 0.55
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "g": 1.0,
+                  "a": 1.0
+                },
+                "specular": {
+                  "r": 0.2,
+                  "g": 0.2,
+                  "b": 0.2,
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            },
+            {
+              "name": "body",
+              "id": 33,
+              "parentId": 21,
+              "castShadows": true,
+              "pose": {
+                "position": {
+                  "z": -0.3
+                },
+                "orientation": {
+                  "z": -0.7071080798594737,
+                  "w": 0.7071054825112364
+                }
+              },
+              "geometry": {
+                "type": "MESH",
+                "mesh": {
+                  "filename": "/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/meshes/wall.dae",
+                  "scale": {
+                    "x": 0.25,
+                    "y": 0.25,
+                    "z": 0.25
+                  }
+                }
+              },
+              "material": {
+                "ambient": {
+                  "a": 1.0
+                },
+                "diffuse": {
+                  "a": 1.0
+                },
+                "specular": {
+                  "a": 1.0
+                },
+                "emissive": {
+                  "a": 1.0
+                },
+                "lighting": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "light": [
+    {
+      "name": "sun",
+      "type": "DIRECTIONAL",
+      "pose": {
+        "position": {
+          "z": 10.0
+        },
+        "orientation": {
+          "w": 1.0
+        }
+      },
+      "diffuse": {
+        "r": 0.8,
+        "g": 0.8,
+        "b": 0.8,
+        "a": 1.0
+      },
+      "specular": {
+        "r": 0.2,
+        "g": 0.2,
+        "b": 0.2,
+        "a": 1.0
+      },
+      "attenuationConstant": 0.9,
+      "attenuationLinear": 0.01,
+      "attenuationQuadratic": 0.001,
+      "direction": {
+        "x": -0.5,
+        "y": 0.1,
+        "z": -0.9
+      },
+      "range": 1000.0,
+      "castShadows": true,
+      "id": 46,
+      "parentId": 1,
+      "intensity": 1.0,
+      "visualizeVisual": true
+    }
+  ],
+  "originVisual": true
+}

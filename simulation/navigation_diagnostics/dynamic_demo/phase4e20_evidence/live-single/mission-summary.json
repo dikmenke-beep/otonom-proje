@@ -1,0 +1,94 @@
+{
+  "goals": {
+    "1": {
+      "status": "UNVERIFIED"
+    },
+    "2": {
+      "status": "UNVERIFIED"
+    },
+    "3": {
+      "status": "UNVERIFIED"
+    },
+    "4": {
+      "status": "UNVERIFIED"
+    },
+    "5": {
+      "status": "UNVERIFIED"
+    },
+    "6": {
+      "status": "UNVERIFIED"
+    },
+    "7": {
+      "status": "UNVERIFIED"
+    },
+    "8": {
+      "status": "UNVERIFIED"
+    }
+  },
+  "obstacles": {
+    "3": {
+      "events": [],
+      "target": [
+        0.91,
+        -2.22
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 1.136001760562016,
+      "final_xy": [
+        1.1,
+        -1.1
+      ]
+    },
+    "4": {
+      "events": [],
+      "target": [
+        0.5724,
+        1.6779
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.8133942279116565,
+      "final_xy": [
+        0.0,
+        1.1
+      ]
+    },
+    "7": {
+      "events": [],
+      "target": [
+        -1.1,
+        0.55
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.55,
+      "final_xy": [
+        -1.1,
+        1.1
+      ]
+    }
+  },
+  "commands": [],
+  "final_7_8_gap_m": 0.8,
+  "travel_m_during_recorded_action_window": null,
+  "action_window_sim_s": null,
+  "unintended_contacts": 0,
+  "first_unintended_contact": null,
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "selected_events": [],
+  "resources": {
+    "vcpus": 4,
+    "cpu_mean_pct": 77.22451571927596,
+    "cpu_peak_sample_pct": 90.39408866995073,
+    "min_memory_available_mib": 5641.5703125,
+    "peak_total_stack_rss_mib": 1383.26171875,
+    "disk_initial_free_bytes": 4092977152,
+    "disk_last_free_bytes": 4004306944,
+    "scans": 101,
+    "max_scan_gap_sim_s": 0.20000000000000284,
+    "max_scan_gap_wall_s": 0.882978591,
+    "rtf": 0.47641436206953147
+  }
+}

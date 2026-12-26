@@ -1,0 +1,29 @@
+{
+  "stationary_samples": {
+    "/odom": 2078,
+    "/cmd_vel": 0,
+    "/cmd_vel_nav": 0
+  },
+  "latest_odom_wall_age_s": 0.134158021,
+  "latest_odom_sim_stamp_ns": 41560000000,
+  "verified_publishers": {
+    "/cmd_vel_nav": [
+      {
+        "node": "controller_server",
+        "reliability": "RELIABLE"
+      }
+    ],
+    "/cmd_vel": [
+      {
+        "node": "collision_monitor",
+        "reliability": "RELIABLE"
+      }
+    ],
+    "/odom": [
+      {
+        "node": "ros_gz_bridge",
+        "reliability": "RELIABLE"
+      }
+    ]
+  }
+}

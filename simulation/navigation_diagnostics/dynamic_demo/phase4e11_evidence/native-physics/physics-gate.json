@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "checks": {
+    "stationary_startup": true,
+    "stale_boot_rejected": true,
+    "stale_current_epoch_rejected": true,
+    "duplicate_rejected": true,
+    "heartbeat_fence_and_stationary_hold": true,
+    "old_epoch_rejected": true,
+    "explicit_rearm_only": true,
+    "failure_fence_cannot_ack": true,
+    "native_expiry_brake": true,
+    "stopping_budget": true,
+    "contact_latch": true,
+    "stopped_process": true
+  },
+  "distance_m": 0.015959999999688397,
+  "duration_sim_s": 0.3999999999999999,
+  "native_events": [
+    {
+      "sim_s": "0.60399999999999998",
+      "state": "MOVING",
+      "reason": "outbound"
+    },
+    {
+      "sim_s": "1.2330000000000001",
+      "state": "BRAKING",
+      "reason": "adapter_lease_expired"
+    },
+    {
+      "sim_s": "1.633",
+      "state": "HELD",
+      "reason": "brake_complete"
+    },
+    {
+      "sim_s": "2.0830000000000002",
+      "state": "MOVING",
+      "reason": "rearm"
+    },
+    {
+      "sim_s": "6.5999999999999996",
+      "state": "FAILURE",
+      "reason": "contact:world/default/model/test_block/link/link/collision/box"
+    }
+  ],
+  "contacts": [
+    {
+      "iteration": "6600",
+      "sim_s": "6.5999999999999996",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    },
+    {
+      "iteration": "6601",
+      "sim_s": "6.601",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    },
+    {
+      "iteration": "6602",
+      "sim_s": "6.6020000000000003",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    },
+    {
+      "iteration": "6603",
+      "sim_s": "6.6029999999999998",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    },
+    {
+      "iteration": "6604",
+      "sim_s": "6.6040000000000001",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    },
+    {
+      "iteration": "6605",
+      "sim_s": "6.6050000000000004",
+      "collision": "world/default/model/dynamic_column_3/link/column_link/collision/three_one_collision",
+      "other": "world/default/model/test_block/link/link/collision/box"
+    }
+  ]
+}

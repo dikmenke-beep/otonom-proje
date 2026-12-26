@@ -1,0 +1,30 @@
+[
+  {
+    "topic": "/plan",
+    "receipt_ns": 2166913512965,
+    "source_sim_s": 39.008,
+    "receipt_ros_sim_s": 39.007,
+    "frame": "map",
+    "offset": 13293115,
+    "length": 3412,
+    "pose_count": 47,
+    "target_map": [
+      1.9999999999999831,
+      -1.4000000000000512
+    ]
+  },
+  {
+    "topic": "/plan",
+    "receipt_ns": 2167938480124,
+    "source_sim_s": 39.336,
+    "receipt_ros_sim_s": 39.329,
+    "frame": "map",
+    "offset": 13407655,
+    "length": 3340,
+    "pose_count": 46,
+    "target_map": [
+      1.9999999999999831,
+      -1.4000000000000512
+    ]
+  }
+]

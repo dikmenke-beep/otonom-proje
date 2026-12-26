@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(column_validation LANGUAGES CXX)
+find_package(gz-sim8 REQUIRED)
+find_package(gz-plugin2 REQUIRED COMPONENTS register)
+add_library(column_motion SHARED column_motion.cc)
+target_compile_features(column_motion PRIVATE cxx_std_17)
+target_link_libraries(column_motion PRIVATE gz-sim8::gz-sim8 gz-plugin2::register)

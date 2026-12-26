@@ -1,0 +1,86 @@
+{
+  "passed": false,
+  "reason": "Required native and odometry observations exceeded 400 ms wall age",
+  "expired_native_sample_age_ms": 447.540153,
+  "expired_odom_receipt_age_ms": 434.52931,
+  "common_context_age_ms": 431.954052,
+  "latest_heartbeat_age_ms": 58.626414,
+  "latest_clock_receipt_age_ms": 117.480574,
+  "latest_scan_receipt_age_ms": 657.445729,
+  "max_adapter_loop_gap_ms": 315.490329,
+  "native_poll_count": 1288,
+  "max_observed_poll_gap_ms": 36.836673,
+  "authorized": false,
+  "no_request": true,
+  "native_before_abort": {
+    "boot": "45668218484817-3766875371-2097531469",
+    "epoch": 1,
+    "sequence": 5620,
+    "sample_wall_ns": 45679396804475,
+    "sim_s": 5.62,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 0,
+    "result": "boot",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  },
+  "native_at_abort": null,
+  "observed_native_shutdown": {
+    "boot": "45668218484817-3766875371-2097531469",
+    "epoch": 1,
+    "sequence": 20080,
+    "sample_wall_ns": 45705544807180,
+    "sim_s": 20.08,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 0,
+    "result": "boot",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  }
+}

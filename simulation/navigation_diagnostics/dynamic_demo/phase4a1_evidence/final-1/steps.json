@@ -1,0 +1,83 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 3206.072152578,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "2",
+        "nsec": 255275070
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause_start",
+    "monotonic": 3211.359101099,
+    "stats": {
+      "sim_time": {
+        "sec": "6"
+      },
+      "real_time": {
+        "sec": "7",
+        "nsec": 165660888
+      },
+      "paused": true,
+      "iterations": "6000",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause_end",
+    "monotonic": 3214.360282229,
+    "stats": {
+      "sim_time": {
+        "sec": "6"
+      },
+      "real_time": {
+        "sec": "7",
+        "nsec": 165660888
+      },
+      "paused": true,
+      "iterations": "6000",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "after_travel_window",
+    "monotonic": 3228.919766945,
+    "stats": {
+      "sim_time": {
+        "sec": "18"
+      },
+      "real_time": {
+        "sec": "21",
+        "nsec": 402875744
+      },
+      "paused": true,
+      "iterations": "18000",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "end",
+    "monotonic": 3236.677690752,
+    "stats": {
+      "sim_time": {
+        "sec": "24"
+      },
+      "real_time": {
+        "sec": "28",
+        "nsec": 821213945
+      },
+      "paused": true,
+      "iterations": "24000",
+      "step_size": {}
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "passed": false,
+  "checks": {
+    "actual_writer_stalls": false,
+    "no_queue_overflow": true,
+    "fresh_watchdog": false,
+    "coherent_under_stress": true,
+    "did_not_navigate_or_dispatch": true,
+    "all_processes_gone": true,
+    "integrity": true
+  },
+  "worker": {
+    "capacity": 2048,
+    "peak": 293,
+    "stress_pulses": 2,
+    "max_sink_wall_ns": 324262196
+  },
+  "frames": 567,
+  "valid": 450,
+  "max_valid_age_wall_s": 0.615549397,
+  "max_loop_gap_wall_s": 0.072460816
+}

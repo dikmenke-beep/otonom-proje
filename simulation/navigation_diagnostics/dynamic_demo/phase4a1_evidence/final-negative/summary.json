@@ -1,0 +1,47 @@
+{
+  "run": "final-negative",
+  "final_xy_m": [
+    1.3358750989431176,
+    -1.8643952358970182
+  ],
+  "final_error_m": 0.20051967372790497,
+  "terminal_state": "FAILURE",
+  "event_log": [
+    {
+      "sim_s": "2",
+      "state": "MOVING",
+      "reason": "start"
+    },
+    {
+      "sim_s": "12.201000000000001",
+      "state": "FAILURE",
+      "reason": "contact:world/default/model/turtlebot3_world/link/symbol/collision/right_hand"
+    }
+  ],
+  "mesh_scene_validation": null,
+  "column_contacts": {
+    "world/default/model/turtlebot3_world/link/symbol/collision/right_hand": {
+      "count": 11800,
+      "first_sim_s": 12.201,
+      "last_sim_s": 24.0
+    }
+  },
+  "burger_floor_contact_records": 0,
+  "clean_shutdown": true,
+  "max_post_failure_command_mps": 0.0,
+  "post_failure_drift_m": 7.92891124656204e-05,
+  "max_post_failure_joint_speed_mps": 0.0007866410031658194,
+  "contact_to_failure_sim_s": 0.0,
+  "post_failure_contact_records": 11797,
+  "checks": {
+    "failure_latched_with_recorded_reason": true,
+    "no_success": true,
+    "no_robot": true,
+    "no_command_after_detection": true,
+    "no_sustained_push": true,
+    "contact_detected_on_reporting_tick": true,
+    "obstruction_measured": true,
+    "clean_shutdown": true
+  },
+  "pass": true
+}

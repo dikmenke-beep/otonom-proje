@@ -1,0 +1,32 @@
+{
+  "costmap_count": 128,
+  "first_costmap": {
+    "frame": "map",
+    "stamp_ns": 1249000000,
+    "width": 200,
+    "height": 200,
+    "resolution_m": 0.05000000074505806,
+    "origin_xy": [
+      -4.950000000372529,
+      -4.950000000372529
+    ],
+    "unknown_cells": 35117,
+    "lethal_cells": 286
+  },
+  "last_costmap": {
+    "frame": "map",
+    "stamp_ns": 216549000000,
+    "width": 200,
+    "height": 200,
+    "resolution_m": 0.05000000074505806,
+    "origin_xy": [
+      -4.900000000372529,
+      -4.900000000372529
+    ],
+    "unknown_cells": 30084,
+    "lethal_cells": 997
+  },
+  "clock_source": "gazebo-stats.csv native simulation_ns; mission subscribed to /clock, raw /clock was not in the CDR index",
+  "live_placement": "Use stamped Gazebo world pose on environment side, or validate an independently calibrated world-to-odom transform.",
+  "goal_identity": "Use accepted NavigateToPose UUID mapped to immutable stage and target; require matching STATUS_SUCCEEDED and error_code=0."
+}

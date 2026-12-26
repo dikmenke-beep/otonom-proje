@@ -1,0 +1,18 @@
+{
+  "vcpus": 4,
+  "host_cpu_mean_percent": 70.86404586404586,
+  "host_cpu_peak_sample_percent": 87.68768768768768,
+  "memory_available_min_mib": 5776.12109375,
+  "stack_peak_summed_rss_mib": 1383.453125,
+  "memory_pressure_full_peak_avg10": 0.0,
+  "disk_initial_free_bytes": 4286681088,
+  "disk_final_free_bytes": 4263948288,
+  "evidence_bytes": 22265960,
+  "native_window_start_sim_s": 1.46,
+  "native_window_end_sim_s": 5.48,
+  "measured_rtf": 0.5294938625200719,
+  "scan_count": 28,
+  "scan_max_sim_gap_s": 0.20000000000000018,
+  "scan_max_wall_gap_s": 0.562888354,
+  "stationary_resource_pass": true
+}

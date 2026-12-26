@@ -1,0 +1,70 @@
+{
+  "A": {
+    "wall_seconds": 90.003294282,
+    "overall_rtf": 0.13513138873587383,
+    "rtf_10_second_bins": [
+      0.14243239092633117,
+      0.1421514512739886,
+      0.132479990240226,
+      0.1340816223643486,
+      0.13334182636990893,
+      0.12527243689855178,
+      0.1346540569645755,
+      0.12729245149080287,
+      0.14447627209444755
+    ],
+    "rtf_30_second_means": [
+      0.13902127748018192,
+      0.13089862854426976,
+      0.1354742601832753
+    ],
+    "scan_messages": 60,
+    "scan_wall_mean_s": 1.4805549949322034,
+    "scan_wall_median_s": 1.455837183,
+    "scan_wall_max_s": 1.801697101,
+    "scan_max_s_including_partial_boundaries": 1.801697101,
+    "scan_wall_gaps_above_3s": 0,
+    "scan_sim_median_s": 0.2,
+    "scan_sim_max_s": 0.2,
+    "guest_cpu_avg_pct": 85.63354847339731,
+    "guest_cpu_peak_pct": 88.02308802308802,
+    "probe_cpu_pct_of_one_vcpu": 3.5776468246940336,
+    "recorder_cpu_pct_of_one_vcpu": null,
+    "stats_samples": 172,
+    "paused_stats": 0
+  },
+  "B": {
+    "wall_seconds": 90.032395952,
+    "overall_rtf": 0.10912067747679251,
+    "rtf_10_second_bins": [
+      0.12012687584427147,
+      0.13126821621714563,
+      0.11423031635429375,
+      0.11715385400890754,
+      0.09783350748650813,
+      0.11791020900134012,
+      0.1088208380671709,
+      0.10560033356231664,
+      0.06914194675430314
+    ],
+    "rtf_30_second_means": [
+      0.12187513613857028,
+      0.11096585683225194,
+      0.09452103946126356
+    ],
+    "scan_messages": 49,
+    "scan_wall_mean_s": 1.8217189361875,
+    "scan_wall_median_s": 1.7332167545,
+    "scan_wall_max_s": 3.614347522,
+    "scan_max_s_including_partial_boundaries": 3.614347522,
+    "scan_wall_gaps_above_3s": 2,
+    "scan_sim_median_s": 0.2,
+    "scan_sim_max_s": 0.2,
+    "guest_cpu_avg_pct": 89.1707546535851,
+    "guest_cpu_peak_pct": 96.68109668109668,
+    "probe_cpu_pct_of_one_vcpu": 3.7542042108953955,
+    "recorder_cpu_pct_of_one_vcpu": 29.511599373813805,
+    "stats_samples": 168,
+    "paused_stats": 0
+  }
+}

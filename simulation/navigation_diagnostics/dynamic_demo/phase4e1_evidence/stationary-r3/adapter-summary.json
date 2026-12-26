@@ -1,0 +1,81 @@
+{
+  "fixture": true,
+  "no_actual_navigation_action": true,
+  "clock_start_s": 1.697,
+  "clock_end_s": 5.882,
+  "lifecycle": {
+    "planner_server": "active",
+    "collision_monitor": "active",
+    "global_costmap/global_costmap": "active",
+    "bt_navigator": "active",
+    "controller_server": "active",
+    "slam_toolbox": "active",
+    "local_costmap/local_costmap": "active"
+  },
+  "counts": {
+    "/tf_static": 1,
+    "/clock": 5576,
+    "/scan": 30,
+    "/odom": 294,
+    "/tf": 882,
+    "/local_costmap/costmap": 1,
+    "/global_costmap/costmap": 1,
+    "/local_costmap/costmap_updates": 9,
+    "/map": 2,
+    "/global_costmap/costmap_updates": 4
+  },
+  "frames": {
+    "/scan": "base_scan",
+    "/odom": "odom",
+    "/local_costmap/costmap": "odom",
+    "/global_costmap/costmap": "map",
+    "/local_costmap/costmap_updates": "odom",
+    "/map": "map",
+    "/global_costmap/costmap_updates": "map"
+  },
+  "nonzero_robot_commands": 0,
+  "world_pose_error_max_m": 0.004017887174012191,
+  "final_states": {
+    "3": "HELD",
+    "4": "WAITING",
+    "7": "WAITING"
+  },
+  "spawn_xy": [
+    -2.0010019815543654,
+    -0.49999999995829647
+  ],
+  "final_robot_xy": [
+    -2.0039278082922984,
+    -0.49999999998743405
+  ],
+  "acknowledgements": {
+    "1": [
+      3.73,
+      3,
+      "outbound",
+      "accepted",
+      1343508672030
+    ],
+    "2": [
+      4.932,
+      3,
+      "brake",
+      "accepted",
+      1345446452017
+    ]
+  },
+  "outbound": {
+    "wall_ns": 1343506178320,
+    "sim_s": 3.721,
+    "id": 1
+  },
+  "brake": {
+    "wall_ns": 1345444797512,
+    "sim_s": 4.921,
+    "id": 2,
+    "reason": "fixture_plan_feed_expired"
+  },
+  "duplicate_wire_rejected": true,
+  "service_full_costmap_stamp_ns": 3470000000,
+  "no_real_replan_claim": true
+}

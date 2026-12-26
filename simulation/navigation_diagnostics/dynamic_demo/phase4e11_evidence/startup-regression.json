@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "exact_recorded_wall_age_rejects": true,
+    "cold_start_window_blocks_all_recorded_cold_ticks": true,
+    "repeated_tick_cannot_authorize": true,
+    "healthy_advancing_window_authorizes": true,
+    "stale_and_future_rejected": true
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "passed": true,
+  "checks": {
+    "delayed_tf_with_fresh_bracket": true,
+    "delayed_native_bracket_remains_rejected": true,
+    "retaining_more_stale_history_does_not_cure": true,
+    "missing_bracket_rejected": true,
+    "no_tf_extrapolation": true,
+    "no_native_extrapolation": true,
+    "fresh_heartbeat_not_a_substitute": true,
+    "repeated_observation_cannot_refresh": true,
+    "accepted_native_braking_and_failed_dispatch": true,
+    "recorded_rejection_is_receipt_age_not_missing_history": true
+  },
+  "end_sim_s": 7.857,
+  "common_sim_s": 7.78,
+  "common_age_sim_s": 0.07699999999999996,
+  "cutoff_wall_s": 0.4,
+  "watchdog_age_wall_s": 0.619712225,
+  "window_counts": {
+    "ok": 1,
+    "stale_native_bracket": 99,
+    "no_fresh_common_tf_stamp": 5
+  },
+  "latest_valid_record": {
+    "wall_ns": 947814748085,
+    "sim_s": 7.727,
+    "result": "ok",
+    "valid": true,
+    "advanced": true,
+    "loop_delay_ns": 8267752,
+    "last_valid_wall_ns": 947814748085,
+    "detail": {
+      "common_stamp": 7.7,
+      "age_sim_s": 0.027000000000000135,
+      "source_bracket_sim_s": [
+        7.698,
+        7.703
+      ],
+      "native_bracket_wall_ns": [
+        947422004510,
+        947447786523
+      ],
+      "interval_sim_s": 0.004999999999999893,
+      "position_error_m": 0.0050770693496287045,
+      "yaw_error_rad": 8.900201207708878e-09,
+      "pose_source_sim_s": 7.727,
+      "odom_source_sim_s": 7.72,
+      "tf_edges": {
+        "odom": [
+          7.7,
+          947810862850
+        ],
+        "map": [
+          7.8,
+          947273707469
+        ]
+      },
+      "nominal_error_m": 0.0050770693496287045,
+      "nominal_yaw_error_rad": 8.900201207708878e-09,
+      "controller_age_sim_s": {
+        "3": 0.0,
+        "4": 0.0,
+        "7": 0.0
+      }
+    }
+  },
+  "latest_rejected_record": {
+    "wall_ns": 948430297482,
+    "sim_s": 7.857,
+    "result": "stale_native_bracket",
+    "valid": false,
+    "advanced": false,
+    "loop_delay_ns": 2731191,
+    "last_valid_wall_ns": 947814748085,
+    "detail": {
+      "tf_edges": {
+        "odom": [
+          7.78,
+          948423177725
+        ],
+        "map": [
+          7.8,
+          947273707469
+        ]
+      },
+      "pose_sim_s": 7.857,
+      "odom_sim_s": 7.86
+    }
+  },
+  "matched_tf_and_odom_receipts": [
+    {
+      "sim_s": 7.44,
+      "odom_callback_ns": 946357706150,
+      "tf_callback_ns": 946584319523,
+      "tf_minus_odom_callback_ms": 226.613373,
+      "tf_minus_odom_dds_source_ms": 0.170261,
+      "tf_minus_odom_dds_receipt_ms": 1.363865
+    },
+    {
+      "sim_s": 7.46,
+      "odom_callback_ns": 946446085840,
+      "tf_callback_ns": 946670650018,
+      "tf_minus_odom_callback_ms": 224.564178,
+      "tf_minus_odom_dds_source_ms": 2.623218,
+      "tf_minus_odom_dds_receipt_ms": 2.916783
+    },
+    {
+      "sim_s": 7.48,
+      "odom_callback_ns": 946522979204,
+      "tf_callback_ns": 946728924562,
+      "tf_minus_odom_callback_ms": 205.945358,
+      "tf_minus_odom_dds_source_ms": 0.101728,
+      "tf_minus_odom_dds_receipt_ms": 0.799696
+    },
+    {
+      "sim_s": 7.5,
+      "odom_callback_ns": 946642259094,
+      "tf_callback_ns": 946798533255,
+      "tf_minus_odom_callback_ms": 156.274161,
+      "tf_minus_odom_dds_source_ms": 0.871307,
+      "tf_minus_odom_dds_receipt_ms": 2.873894
+    },
+    {
+      "sim_s": 7.52,
+      "odom_callback_ns": 946745501486,
+      "tf_callback_ns": 946870599902,
+      "tf_minus_odom_callback_ms": 125.098416,
+      "tf_minus_odom_dds_source_ms": 0.112997,
+      "tf_minus_odom_dds_receipt_ms": 0.01475
+    },
+    {
+      "sim_s": 7.54,
+      "odom_callback_ns": 946808246563,
+      "tf_callback_ns": 946906877565,
+      "tf_minus_odom_callback_ms": 98.631002,
+      "tf_minus_odom_dds_source_ms": 0.565865,
+      "tf_minus_odom_dds_receipt_ms": 0.791038
+    },
+    {
+      "sim_s": 7.56,
+      "odom_callback_ns": 946865616147,
+      "tf_callback_ns": 946974541962,
+      "tf_minus_odom_callback_ms": 108.925815,
+      "tf_minus_odom_dds_source_ms": 0.712463,
+      "tf_minus_odom_dds_receipt_ms": 0.618559
+    },
+    {
+      "sim_s": 7.58,
+      "odom_callback_ns": 946942652968,
+      "tf_callback_ns": 947025479925,
+      "tf_minus_odom_callback_ms": 82.826957,
+      "tf_minus_odom_dds_source_ms": 0.623937,
+      "tf_minus_odom_dds_receipt_ms": 1.711438
+    },
+    {
+      "sim_s": 7.6,
+      "odom_callback_ns": 947039519448,
+      "tf_callback_ns": 947118221462,
+      "tf_minus_odom_callback_ms": 78.702014,
+      "tf_minus_odom_dds_source_ms": 0.349789,
+      "tf_minus_odom_dds_receipt_ms": 0.15205
+    },
+    {
+      "sim_s": 7.62,
+      "odom_callback_ns": 947112562596,
+      "tf_callback_ns": 947215898529,
+      "tf_minus_odom_callback_ms": 103.335933,
+      "tf_minus_odom_dds_source_ms": 0.045222,
+      "tf_minus_odom_dds_receipt_ms": 0.012818
+    },
+    {
+      "sim_s": 7.64,
+      "odom_callback_ns": 947195558468,
+      "tf_callback_ns": 947342777432,
+      "tf_minus_odom_callback_ms": 147.218964,
+      "tf_minus_odom_dds_source_ms": 3.660828,
+      "tf_minus_odom_dds_receipt_ms": 0.015954
+    },
+    {
+      "sim_s": 7.66,
+      "odom_callback_ns": 947285523256,
+      "tf_callback_ns": 947438576076,
+      "tf_minus_odom_callback_ms": 153.05282,
+      "tf_minus_odom_dds_source_ms": 0.042194,
+      "tf_minus_odom_dds_receipt_ms": 1.718359
+    },
+    {
+      "sim_s": 7.68,
+      "odom_callback_ns": 947371768784,
+      "tf_callback_ns": 947515663501,
+      "tf_minus_odom_callback_ms": 143.894717,
+      "tf_minus_odom_dds_source_ms": 1.926074,
+      "tf_minus_odom_dds_receipt_ms": 1.650922
+    },
+    {
+      "sim_s": 7.7,
+      "odom_callback_ns": 947453189348,
+      "tf_callback_ns": 947810862850,
+      "tf_minus_odom_callback_ms": 357.673502,
+      "tf_minus_odom_dds_source_ms": 0.181299,
+      "tf_minus_odom_dds_receipt_ms": 0.601576
+    },
+    {
+      "sim_s": 7.72,
+      "odom_callback_ns": 947607820826,
+      "tf_callback_ns": 947993746323,
+      "tf_minus_odom_callback_ms": 385.925497,
+      "tf_minus_odom_dds_source_ms": 0.093352,
+      "tf_minus_odom_dds_receipt_ms": 0.022879
+    },
+    {
+      "sim_s": 7.74,
+      "odom_callback_ns": 947848752663,
+      "tf_callback_ns": 948232380296,
+      "tf_minus_odom_callback_ms": 383.627633,
+      "tf_minus_odom_dds_source_ms": 1.583519,
+      "tf_minus_odom_dds_receipt_ms": 2.012149
+    },
+    {
+      "sim_s": 7.76,
+      "odom_callback_ns": 947944327336,
+      "tf_callback_ns": 948337363222,
+      "tf_minus_odom_callback_ms": 393.035886,
+      "tf_minus_odom_dds_source_ms": 0.912437,
+      "tf_minus_odom_dds_receipt_ms": 0.309982
+    },
+    {
+      "sim_s": 7.78,
+      "odom_callback_ns": 948035098233,
+      "tf_callback_ns": 948423177725,
+      "tf_minus_odom_callback_ms": 388.079492,
+      "tf_minus_odom_dds_source_ms": 0.474145,
+      "tf_minus_odom_dds_receipt_ms": 0.407407
+    }
+  ],
+  "limits": "Rejected endpoint receipt timestamps were not persisted. Delayed-bracket fixtures are synthetic; recorded failure classification and TF/odometry receipt pairs are observed."
+}

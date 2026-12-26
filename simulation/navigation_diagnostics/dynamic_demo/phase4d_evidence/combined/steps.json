@@ -1,0 +1,189 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 690.347403881,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "4",
+        "nsec": 206584353
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-begin",
+    "monotonic": 694.763224219,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "7",
+        "nsec": 688333419
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-end",
+    "monotonic": 695.76517082,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "7",
+        "nsec": 688333419
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-0-end",
+    "monotonic": 720.973452115,
+    "stats": {
+      "sim_time": {
+        "sec": "22",
+        "nsec": 101000000
+      },
+      "real_time": {
+        "sec": "32",
+        "nsec": 193409390
+      },
+      "paused": true,
+      "iterations": "22101",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-1-begin",
+    "monotonic": 724.627306412,
+    "stats": {
+      "sim_time": {
+        "sec": "24",
+        "nsec": 301000000
+      },
+      "real_time": {
+        "sec": "35",
+        "nsec": 124463737
+      },
+      "paused": true,
+      "iterations": "24301",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-1-end",
+    "monotonic": 725.630451303,
+    "stats": {
+      "sim_time": {
+        "sec": "24",
+        "nsec": 301000000
+      },
+      "real_time": {
+        "sec": "35",
+        "nsec": 124463737
+      },
+      "paused": true,
+      "iterations": "24301",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-1-end",
+    "monotonic": 747.172829602,
+    "stats": {
+      "sim_time": {
+        "sec": "36",
+        "nsec": 435000000
+      },
+      "real_time": {
+        "sec": "55",
+        "nsec": 965846450
+      },
+      "paused": true,
+      "iterations": "36435",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-2-begin",
+    "monotonic": 751.211518941,
+    "stats": {
+      "sim_time": {
+        "sec": "38",
+        "nsec": 635000000
+      },
+      "real_time": {
+        "sec": "59",
+        "nsec": 232128752
+      },
+      "paused": true,
+      "iterations": "38635",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-2-end",
+    "monotonic": 752.2151375,
+    "stats": {
+      "sim_time": {
+        "sec": "38",
+        "nsec": 635000000
+      },
+      "real_time": {
+        "sec": "59",
+        "nsec": 232128752
+      },
+      "paused": true,
+      "iterations": "38635",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-2-end",
+    "monotonic": 769.165421025,
+    "stats": {
+      "sim_time": {
+        "sec": "49",
+        "nsec": 510000000
+      },
+      "real_time": {
+        "sec": "75",
+        "nsec": 646369755
+      },
+      "paused": true,
+      "iterations": "49510",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "permanent-parking",
+    "monotonic": 772.033617603,
+    "stats": {
+      "sim_time": {
+        "sec": "50",
+        "nsec": 510000000
+      },
+      "real_time": {
+        "sec": "77",
+        "nsec": 63894472
+      },
+      "paused": true,
+      "iterations": "50510",
+      "step_size": {}
+    }
+  }
+]

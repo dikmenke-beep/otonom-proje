@@ -1,0 +1,12 @@
+{
+  "accepted_uuid_and_result": true,
+  "rolling_origin_world_cell_equivalence": true,
+  "same_goal_newly_obstructed_then_avoided": true,
+  "ordinary_periodic_path_blocked": true,
+  "different_goal_rejected": true,
+  "replan_before_marking_rejected": true,
+  "column3_confirmed_bounded_handoff": true,
+  "column3_missing_fresh_context_brakes": true,
+  "column3_expired_handoff_brakes": true,
+  "column3_live_g3_plan_adopted": true
+}

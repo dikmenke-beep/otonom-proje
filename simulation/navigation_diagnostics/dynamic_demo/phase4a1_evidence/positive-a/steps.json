@@ -1,0 +1,51 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 3000.185180751,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "2",
+        "nsec": 228741149
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause_start",
+    "monotonic": 3005.308720171,
+    "stats": {
+      "sim_time": {
+        "sec": "6"
+      },
+      "real_time": {
+        "sec": "6",
+        "nsec": 991087488
+      },
+      "paused": true,
+      "iterations": "6000",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause_end",
+    "monotonic": 3008.310719018,
+    "stats": {
+      "sim_time": {
+        "sec": "6"
+      },
+      "real_time": {
+        "sec": "6",
+        "nsec": 991087488
+      },
+      "paused": true,
+      "iterations": "6000",
+      "step_size": {}
+    }
+  }
+]

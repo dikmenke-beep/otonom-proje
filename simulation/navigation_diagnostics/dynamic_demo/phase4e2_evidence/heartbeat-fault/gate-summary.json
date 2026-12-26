@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "independent_brake": true,
+    "bounded_latency": true,
+    "bounded_stopping": true,
+    "rejects_new_dispatch": true,
+    "stationary_inactive": true,
+    "no_unintended_contact": true,
+    "no_navigation_dispatch": true,
+    "groups_stopped": true,
+    "baseline_and_controllers_intact": true
+  },
+  "fault_to_brake_sim_s_upper": 0.1160000000000001,
+  "lease_sim_stamp_to_brake_s": 0.12400000000000011,
+  "brake_to_hold_sim_s": 0.39999999999999947,
+  "braking_distance_m": 0.015959999999688366
+}

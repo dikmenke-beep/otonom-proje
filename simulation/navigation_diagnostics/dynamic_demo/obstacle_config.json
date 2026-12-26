@@ -1,0 +1,44 @@
+{
+  "speed_mps": 0.08,
+  "columns": {
+    "3": {
+      "model": "dynamic_column_3",
+      "goal": 3,
+      "behavior": "crossing",
+      "start": [
+        1.1,
+        -1.1
+      ],
+      "end": [
+        0.91,
+        -2.22
+      ]
+    },
+    "4": {
+      "model": "dynamic_column_4",
+      "goal": 5,
+      "behavior": "move_stop_return",
+      "start": [
+        0.0,
+        1.1
+      ],
+      "end": [
+        0.5724,
+        1.6779
+      ]
+    },
+    "7": {
+      "model": "dynamic_column_7",
+      "goal": 7,
+      "behavior": "passage_blocking",
+      "start": [
+        -1.1,
+        1.1
+      ],
+      "end": [
+        -0.5659,
+        1.0758
+      ]
+    }
+  }
+}

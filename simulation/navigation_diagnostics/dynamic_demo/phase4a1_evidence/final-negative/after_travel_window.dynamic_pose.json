@@ -1,0 +1,29 @@
+{
+  "header": {
+    "stamp": {
+      "sec": "18"
+    }
+  },
+  "pose": [
+    {
+      "name": "dynamic_column_3",
+      "id": 8,
+      "position": {
+        "x": 1.3358750989431176,
+        "y": -1.8643952358970182,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 9,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    }
+  ]
+}

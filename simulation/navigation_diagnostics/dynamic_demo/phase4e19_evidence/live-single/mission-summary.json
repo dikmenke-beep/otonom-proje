@@ -1,0 +1,232 @@
+{
+  "goals": {
+    "1": {
+      "status": "UNVERIFIED"
+    },
+    "2": {
+      "status": "UNVERIFIED"
+    },
+    "3": {
+      "status": "UNVERIFIED"
+    },
+    "4": {
+      "status": "UNVERIFIED"
+    },
+    "5": {
+      "status": "UNVERIFIED"
+    },
+    "6": {
+      "status": "UNVERIFIED"
+    },
+    "7": {
+      "status": "UNVERIFIED"
+    },
+    "8": {
+      "status": "UNVERIFIED"
+    }
+  },
+  "obstacles": {
+    "3": {
+      "events": [],
+      "target": [
+        0.91,
+        -2.22
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 1.136001760562016,
+      "final_xy": [
+        1.1,
+        -1.1
+      ]
+    },
+    "4": {
+      "events": [],
+      "target": [
+        0.5724,
+        1.6779
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.8133942279116565,
+      "final_xy": [
+        0.0,
+        1.1
+      ]
+    },
+    "7": {
+      "events": [],
+      "target": [
+        -1.1,
+        0.55
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.55,
+      "final_xy": [
+        -1.1,
+        1.1
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "1",
+      "sim_s": "23.143999999999998",
+      "column": "0",
+      "action": "open",
+      "result": "opened"
+    },
+    {
+      "id": "2",
+      "sim_s": "23.170999999999999",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "3",
+      "sim_s": "23.204000000000001",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "4",
+      "sim_s": "23.225999999999999",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "5",
+      "sim_s": "23.248000000000001",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "6",
+      "sim_s": "23.280000000000001",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "7",
+      "sim_s": "23.292000000000002",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "id": "8",
+      "sim_s": "23.317",
+      "column": "0",
+      "action": "renew",
+      "result": "renewed"
+    }
+  ],
+  "final_7_8_gap_m": 0.8,
+  "travel_m_during_recorded_action_window": null,
+  "action_window_sim_s": null,
+  "unintended_contacts": 0,
+  "first_unintended_contact": null,
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "selected_events": [
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.133,
+      "wall_ns": 46053209215006,
+      "id": 1,
+      "native_sim_s": 23.144,
+      "column": 0,
+      "action": "open",
+      "result": "opened"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.16,
+      "wall_ns": 46053247240266,
+      "id": 2,
+      "native_sim_s": 23.171,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.194,
+      "wall_ns": 46053290726375,
+      "id": 3,
+      "native_sim_s": 23.204,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.215,
+      "wall_ns": 46053331409510,
+      "id": 4,
+      "native_sim_s": 23.226,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.236,
+      "wall_ns": 46053371736330,
+      "id": 5,
+      "native_sim_s": 23.248,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.269,
+      "wall_ns": 46053416621252,
+      "id": 6,
+      "native_sim_s": 23.28,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.28,
+      "wall_ns": 46053455246015,
+      "id": 7,
+      "native_sim_s": 23.292,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 23.306,
+      "wall_ns": 46053493192944,
+      "id": 8,
+      "native_sim_s": 23.317,
+      "column": 0,
+      "action": "renew",
+      "result": "renewed"
+    }
+  ],
+  "resources": {
+    "vcpus": 4,
+    "cpu_mean_pct": 77.40920414317556,
+    "cpu_peak_sample_pct": 92.74809160305344,
+    "min_memory_available_mib": 5644.140625,
+    "peak_total_stack_rss_mib": 1382.06640625,
+    "disk_initial_free_bytes": 4120625152,
+    "disk_last_free_bytes": 4019499008,
+    "scans": 113,
+    "max_scan_gap_sim_s": 0.20000000000000284,
+    "max_scan_gap_wall_s": 0.515277565,
+    "rtf": 0.5835687561227136
+  }
+}

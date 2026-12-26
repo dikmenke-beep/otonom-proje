@@ -1,0 +1,69 @@
+{
+  "checks_passed": true,
+  "checks": {
+    "fresh_plan_initial_dispatch_only": true,
+    "stale_plan_not_authorized": true,
+    "held_not_automatically_rearmed": true,
+    "conflicting_motion_interlock": true,
+    "common_frame_loss_still_brakes": true,
+    "active_outage_not_reclassified_after_hold": true,
+    "invalid_native_health_aborts": true,
+    "latched_native_failure_aborts": true,
+    "navigation_health_loss_aborts": true,
+    "verified_native_heartbeat_braking_reused": true,
+    "archived_native_is_stationary_only": true
+  },
+  "ready": false,
+  "candidate_start_sim_s": 45.074,
+  "expected_end_sim_s": 59.818999999999996,
+  "archived_end_sim_s": 58.374,
+  "initial_stale_plan": {
+    "sim_s": 45.573,
+    "wall_ns": 44317997231089,
+    "reason": "stale_plan"
+  },
+  "first_plan_transform_gap": {
+    "sim_s": 46.04,
+    "wall_ns": 44319180343955,
+    "plan_stamp_s": 46.048,
+    "plan_frame": "map",
+    "plan_receipt_wall_ns": 44319177334699,
+    "inserted_edges": {
+      "odom": [
+        45.98,
+        44319150449160
+      ],
+      "map": [
+        46.0,
+        44318621259817
+      ]
+    },
+    "error": "Lookup would require extrapolation into the future.  Requested time 46.048000 but the latest data is at time 46.000000, when looking up transform from frame [map] to frame [odom]",
+    "observed_recovery_wall_ms": 42.430495,
+    "observed_recovery_sim_ms": 24.00000000000091
+  },
+  "first_general_context_loss": {
+    "sim_s": 47.825,
+    "reason": "no_fresh_common_tf_stamp",
+    "detail": {
+      "tf_edges": {
+        "odom": [
+          47.72,
+          44321983827714
+        ],
+        "map": [
+          47.8,
+          44321722430510
+        ]
+      },
+      "pose_sim_s": 47.821,
+      "odom_sim_s": 47.82
+    },
+    "elapsed_after_candidate_sim_s": 2.7510000000000048
+  },
+  "missing_or_invalid_frames": 1078,
+  "examined_frames": 10569,
+  "counterfactual_guard_action": "no_fresh_common_tf_stamp",
+  "archive_motion_proof_available": false,
+  "live_changes": false
+}

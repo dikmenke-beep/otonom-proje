@@ -1,0 +1,8 @@
+[
+  {
+    "node": "_NODE_NAME_UNKNOWN_",
+    "type": "sensor_msgs/msg/LaserScan",
+    "reliability": "RELIABLE",
+    "durability": "VOLATILE"
+  }
+]

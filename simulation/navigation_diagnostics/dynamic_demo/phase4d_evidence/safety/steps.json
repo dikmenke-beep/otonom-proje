@@ -1,0 +1,36 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 635.275678044,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "4",
+        "nsec": 89128851
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "safety-end",
+    "monotonic": 692.903566023,
+    "stats": {
+      "sim_time": {
+        "sec": "28",
+        "nsec": 406000000
+      },
+      "real_time": {
+        "sec": "46",
+        "nsec": 817222314
+      },
+      "paused": true,
+      "iterations": "28406",
+      "step_size": {}
+    }
+  }
+]

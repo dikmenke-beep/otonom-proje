@@ -1,0 +1,658 @@
+{
+  "isolated_pass": true,
+  "runs": {
+    "column4": {
+      "checks": {
+        "nine_collision_and_visual_cylinders": true,
+        "collision_visual_synchronization": true,
+        "zero_unintended_contacts": true,
+        "all_original_initial_xy": true,
+        "safe_observer": true,
+        "no_simultaneous_or_cross_talk": true,
+        "inactive_columns_fixed": true,
+        "final_poses_and_controller_states": true,
+        "clean_shutdown": true
+      },
+      "movements": [
+        {
+          "column": 4,
+          "action": "outbound",
+          "start_tick": 1700,
+          "success_tick": 10478,
+          "duration_sim_s": 8.778,
+          "hold_sim_s": 5.556,
+          "final_xyz": [
+            0.5724000653345188,
+            1.6779000659622962,
+            0.252
+          ],
+          "target_error_m": 9.284192952683521e-08,
+          "hold_drift_m": 0.0,
+          "roll_deg": 0.0,
+          "pitch_deg": 0.0,
+          "height_deviation_m": 0.0,
+          "peak_accel_mps2": 0.19999999999513463,
+          "peak_brake_mps2": 0.750518512773783,
+          "peak_brake_above_20pct_cruise_mps2": 0.2010036281569795,
+          "cruise_min_mps": 0.09999999999736585,
+          "cruise_max_mps": 0.09999999999756097,
+          "max_step_m": 9.999999999761441e-05,
+          "physics_bounds_error_m": 9.999999999762418e-05,
+          "lidar": {
+            "rays": 135,
+            "observed_m": 0.9875839948654175,
+            "expected_m": 0.984894292904615,
+            "matching_fraction": 1.0,
+            "pass_lidar": true
+          },
+          "lidar_before_at_target": {
+            "rays": 25,
+            "observed_m": 2.0013864040374756,
+            "expected_m": 0.9852466960366949,
+            "matching_fraction": 0.0,
+            "pass_lidar": false
+          },
+          "path_gap_m": 4.3343109089972605e-05,
+          "checks": {
+            "path_intersection": true,
+            "arrival_error": true,
+            "roll_and_pitch": true,
+            "height": true,
+            "cruise": true,
+            "acceleration_and_braking": true,
+            "continuous": true,
+            "physics_bounds_synchronization": true,
+            "hold": true,
+            "hold_drift": true,
+            "pause_resume": true,
+            "lidar_actual_target": true
+          }
+        }
+      ],
+      "final_passage_m": 0.8,
+      "contacts": [],
+      "inactive_drift_m": {
+        "two_three": 0.0,
+        "two_one": 0.0,
+        "one_one": 0.0,
+        "three_one": 0.0,
+        "two_two": 0.0,
+        "three_three": 0.0,
+        "three_two": 0.0,
+        "one_three": 0.0,
+        "one_two": 0.0
+      },
+      "final_xyz": {
+        "3": [
+          1.1,
+          -1.1,
+          0.25
+        ],
+        "4": [
+          0.5724000653345188,
+          1.6779000659622962,
+          0.252
+        ],
+        "7": [
+          -1.1,
+          1.1,
+          0.25
+        ]
+      },
+      "robot_min_center_separation_m": 0.7425700388316634,
+      "pass": true
+    },
+    "column7": {
+      "checks": {
+        "nine_collision_and_visual_cylinders": true,
+        "collision_visual_synchronization": true,
+        "zero_unintended_contacts": true,
+        "all_original_initial_xy": true,
+        "safe_observer": true,
+        "no_simultaneous_or_cross_talk": true,
+        "inactive_columns_fixed": true,
+        "final_poses_and_controller_states": true,
+        "physical_passage_closed": true,
+        "clean_shutdown": true
+      },
+      "movements": [
+        {
+          "column": 7,
+          "action": "outbound",
+          "start_tick": 1700,
+          "success_tick": 9119,
+          "duration_sim_s": 7.419,
+          "hold_sim_s": 5.656,
+          "final_xyz": [
+            -1.1,
+            0.5499990420604649,
+            0.252
+          ],
+          "target_error_m": 9.579395351400066e-07,
+          "hold_drift_m": 0.0,
+          "roll_deg": 0.0,
+          "pitch_deg": 0.0,
+          "height_deviation_m": 0.0,
+          "peak_accel_mps2": 0.19999999999513463,
+          "peak_brake_mps2": 0.7495346676398792,
+          "peak_brake_above_20pct_cruise_mps2": 0.20125475526471676,
+          "cruise_min_mps": 0.07999999999785366,
+          "cruise_max_mps": 0.07999999999804878,
+          "max_step_m": 7.99999999980816e-05,
+          "physics_bounds_error_m": 7.99999999980816e-05,
+          "lidar": {
+            "rays": 130,
+            "observed_m": 1.4131853580474854,
+            "expected_m": 1.413103750798165,
+            "matching_fraction": 1.0,
+            "pass_lidar": true
+          },
+          "lidar_before_at_target": {
+            "rays": 25,
+            "observed_m": 3.094183921813965,
+            "expected_m": 1.4208942154747408,
+            "matching_fraction": 0.0,
+            "pass_lidar": false
+          },
+          "path_gap_m": 0.033654850656478934,
+          "checks": {
+            "path_intersection": true,
+            "arrival_error": true,
+            "roll_and_pitch": true,
+            "height": true,
+            "cruise": true,
+            "acceleration_and_braking": true,
+            "continuous": true,
+            "physics_bounds_synchronization": true,
+            "hold": true,
+            "hold_drift": true,
+            "pause_resume": true,
+            "lidar_actual_target": true
+          }
+        }
+      ],
+      "final_passage_m": 0.24999904206046492,
+      "contacts": [],
+      "inactive_drift_m": {
+        "one_one": 0.0,
+        "two_one": 0.0,
+        "three_three": 0.0,
+        "two_three": 0.0,
+        "three_one": 0.0,
+        "three_two": 0.0,
+        "one_two": 0.0,
+        "two_two": 0.0,
+        "one_three": 0.0
+      },
+      "final_xyz": {
+        "3": [
+          1.1,
+          -1.1,
+          0.25
+        ],
+        "4": [
+          0.0,
+          1.1,
+          0.25
+        ],
+        "7": [
+          -1.1,
+          0.5499990420604649,
+          0.252
+        ]
+      },
+      "robot_min_center_separation_m": 1.5909551243859195,
+      "pass": true
+    },
+    "combined": {
+      "checks": {
+        "nine_collision_and_visual_cylinders": true,
+        "collision_visual_synchronization": true,
+        "zero_unintended_contacts": true,
+        "all_original_initial_xy": true,
+        "safe_observer": true,
+        "no_simultaneous_or_cross_talk": true,
+        "inactive_columns_fixed": true,
+        "final_poses_and_controller_states": true,
+        "physical_passage_closed": true,
+        "column_7_moves_with_column_4_parked": true,
+        "return_and_restart_rejected": true,
+        "clean_shutdown": true
+      },
+      "movements": [
+        {
+          "column": 3,
+          "action": "outbound",
+          "start_tick": 1700,
+          "success_tick": 16445,
+          "duration_sim_s": 14.745,
+          "hold_sim_s": 5.656,
+          "final_xyz": [
+            0.9099998389980687,
+            -2.2200009490640165,
+            0.252
+          ],
+          "target_error_m": 9.6262356550435e-07,
+          "hold_drift_m": 0.0,
+          "roll_deg": 0.0,
+          "pitch_deg": 0.0,
+          "height_deviation_m": 0.0,
+          "peak_accel_mps2": 0.19999999999513463,
+          "peak_brake_mps2": 0.7433564591284549,
+          "peak_brake_above_20pct_cruise_mps2": 0.20125440671351844,
+          "cruise_min_mps": 0.07999999999785368,
+          "cruise_max_mps": 0.0799999999980488,
+          "max_step_m": 7.999999999851432e-05,
+          "physics_bounds_error_m": 7.999999999851432e-05,
+          "lidar": {
+            "rays": 135,
+            "observed_m": 2.6765332221984863,
+            "expected_m": 2.6708287147684797,
+            "matching_fraction": 1.0,
+            "pass_lidar": true
+          },
+          "lidar_before_at_target": {
+            "rays": 25,
+            "observed_m": 3.1269259452819824,
+            "expected_m": 2.6726928204012492,
+            "matching_fraction": 0.0,
+            "pass_lidar": false
+          },
+          "path_gap_m": 0.4804501238087217,
+          "checks": {
+            "path_intersection": true,
+            "arrival_error": true,
+            "roll_and_pitch": true,
+            "height": true,
+            "cruise": true,
+            "acceleration_and_braking": true,
+            "continuous": true,
+            "physics_bounds_synchronization": true,
+            "hold": true,
+            "hold_drift": true,
+            "pause_resume": true,
+            "lidar_actual_target": true,
+            "column_3_beyond_path": true
+          }
+        },
+        {
+          "column": 4,
+          "action": "outbound",
+          "start_tick": 22101,
+          "success_tick": 30879,
+          "duration_sim_s": 8.778,
+          "hold_sim_s": 5.556,
+          "final_xyz": [
+            0.5724000653345188,
+            1.6779000659622962,
+            0.252
+          ],
+          "target_error_m": 9.284192952683521e-08,
+          "hold_drift_m": 0.0,
+          "roll_deg": 0.0,
+          "pitch_deg": 0.0,
+          "height_deviation_m": 0.0,
+          "peak_accel_mps2": 0.19999999999513463,
+          "peak_brake_mps2": 0.750518512773783,
+          "peak_brake_above_20pct_cruise_mps2": 0.2010036281569795,
+          "cruise_min_mps": 0.09999999999736585,
+          "cruise_max_mps": 0.09999999999756097,
+          "max_step_m": 9.999999999761441e-05,
+          "physics_bounds_error_m": 9.999999999762418e-05,
+          "lidar": {
+            "rays": 135,
+            "observed_m": 0.9868560433387756,
+            "expected_m": 0.9862937568356908,
+            "matching_fraction": 1.0,
+            "pass_lidar": true
+          },
+          "lidar_before_at_target": {
+            "rays": 25,
+            "observed_m": 2.00177264213562,
+            "expected_m": 0.9856372704678633,
+            "matching_fraction": 0.0,
+            "pass_lidar": false
+          },
+          "path_gap_m": 4.3343109089972605e-05,
+          "checks": {
+            "path_intersection": true,
+            "arrival_error": true,
+            "roll_and_pitch": true,
+            "height": true,
+            "cruise": true,
+            "acceleration_and_braking": true,
+            "continuous": true,
+            "physics_bounds_synchronization": true,
+            "hold": true,
+            "hold_drift": true,
+            "pause_resume": true,
+            "lidar_actual_target": true
+          }
+        },
+        {
+          "column": 7,
+          "action": "outbound",
+          "start_tick": 36435,
+          "success_tick": 43855,
+          "duration_sim_s": 7.42,
+          "hold_sim_s": 5.655,
+          "final_xyz": [
+            -1.1,
+            0.5499990420604649,
+            0.252
+          ],
+          "target_error_m": 9.579395351400066e-07,
+          "hold_drift_m": 0.0,
+          "roll_deg": 0.0,
+          "pitch_deg": 0.0,
+          "height_deviation_m": 0.0,
+          "peak_accel_mps2": 0.19999999999513463,
+          "peak_brake_mps2": 0.7495346676398792,
+          "peak_brake_above_20pct_cruise_mps2": 0.20125475526471676,
+          "cruise_min_mps": 0.07999999999785366,
+          "cruise_max_mps": 0.07999999999804878,
+          "max_step_m": 7.99999999980816e-05,
+          "physics_bounds_error_m": 7.99999999980816e-05,
+          "lidar": {
+            "rays": 135,
+            "observed_m": 1.406853199005127,
+            "expected_m": 1.4061251840021263,
+            "matching_fraction": 1.0,
+            "pass_lidar": true
+          },
+          "lidar_before_at_target": {
+            "rays": 25,
+            "observed_m": 3.0829005241394043,
+            "expected_m": 1.4061254237231267,
+            "matching_fraction": 0.0,
+            "pass_lidar": false
+          },
+          "path_gap_m": 0.033654850656478934,
+          "checks": {
+            "path_intersection": true,
+            "arrival_error": true,
+            "roll_and_pitch": true,
+            "height": true,
+            "cruise": true,
+            "acceleration_and_braking": true,
+            "continuous": true,
+            "physics_bounds_synchronization": true,
+            "hold": true,
+            "hold_drift": true,
+            "pause_resume": true,
+            "lidar_actual_target": true
+          }
+        }
+      ],
+      "final_passage_m": 0.2499990420604648,
+      "contacts": [],
+      "inactive_drift_m": {
+        "two_one": 0.0,
+        "three_two": 0.0,
+        "one_three": 1.1102230246251565e-16,
+        "three_one": 0.0,
+        "two_three": 8.671119018262734e-16,
+        "three_three": 0.0,
+        "one_one": 0.0,
+        "one_two": 0.0,
+        "two_two": 0.0
+      },
+      "final_xyz": {
+        "3": [
+          0.9099998389980687,
+          -2.2200009490640165,
+          0.252
+        ],
+        "4": [
+          0.5724000653345194,
+          1.677900065962297,
+          0.252
+        ],
+        "7": [
+          -1.1,
+          0.5499990420604648,
+          0.252
+        ]
+      },
+      "robot_min_center_separation_m": 0.735210970914147,
+      "pass": true
+    },
+    "safety": {
+      "checks": {
+        "command_gates": true,
+        "stable_temporary_holds": true,
+        "braking_fits_budget": true,
+        "safe_rearm_settles_at_target": true,
+        "repeated_rearm_prevented": true,
+        "complete_fault_coverage": true,
+        "no_contacts": true,
+        "no_robot": true,
+        "clean_shutdown": true
+      },
+      "stops": [
+        {
+          "column": 4,
+          "reason": "robot_proximity",
+          "injection_sim_s": 4.003,
+          "diagnostic": {
+            "sim_s": "4.0030000000000001",
+            "column": "4",
+            "valid": "1",
+            "x": "0.45000000000000001",
+            "y": "0.94999999999999996",
+            "reserve_m": "-0.20572651252011337",
+            "reason": "robot_proximity"
+          },
+          "first_brake_sample_sim_s": 4.004,
+          "latency_sim_s": 0.0009999999999994458,
+          "brake_to_hold_sim_s": 0.5,
+          "distance_m": 0.024948799999487885,
+          "peak_brake_mps2": 0.19999999999513463,
+          "initial_speed_mps": 0.09999999999756097,
+          "held_drift_m": 1.2000000007731354e-06,
+          "hold_s": 0.8010000000000002,
+          "pass_stop": true
+        },
+        {
+          "column": 7,
+          "reason": "stale_pose",
+          "injection_sim_s": 22.305,
+          "diagnostic": {
+            "sim_s": "22.305",
+            "column": "7",
+            "valid": "0",
+            "x": "3",
+            "y": "0",
+            "reserve_m": "-1",
+            "reason": "stale_pose"
+          },
+          "first_brake_sample_sim_s": 22.306,
+          "latency_sim_s": 0.0010000000000012221,
+          "brake_to_hold_sim_s": 0.3999999999999986,
+          "distance_m": 0.015959399999688095,
+          "peak_brake_mps2": 0.19999999999513463,
+          "initial_speed_mps": 0.07999999999804878,
+          "held_drift_m": 6.000000005723649e-07,
+          "hold_s": 0.9010000000000034,
+          "pass_stop": true
+        },
+        {
+          "column": 7,
+          "reason": "invalid_transform",
+          "injection_sim_s": 25.106,
+          "diagnostic": {
+            "sim_s": "25.106000000000002",
+            "column": "7",
+            "valid": "0",
+            "x": "3",
+            "y": "0",
+            "reserve_m": "-1",
+            "reason": "invalid_transform"
+          },
+          "first_brake_sample_sim_s": 25.107,
+          "latency_sim_s": 0.0009999999999976694,
+          "brake_to_hold_sim_s": 0.3999999999999986,
+          "distance_m": 0.015959399999688095,
+          "peak_brake_mps2": 0.19999999999513463,
+          "initial_speed_mps": 0.07999999999804878,
+          "held_drift_m": 6.000000005723649e-07,
+          "hold_s": 2.8999999999999986,
+          "pass_stop": true
+        }
+      ],
+      "commands": [
+        {
+          "id": "1",
+          "sim_s": "1.7",
+          "column": "4",
+          "action": "outbound",
+          "result": "safety_not_clear"
+        },
+        {
+          "id": "2",
+          "sim_s": "1.7010000000000001",
+          "column": "4",
+          "action": "outbound",
+          "result": "safety_not_clear"
+        },
+        {
+          "id": "3",
+          "sim_s": "1.702",
+          "column": "4",
+          "action": "outbound",
+          "result": "safety_not_clear"
+        },
+        {
+          "id": "4",
+          "sim_s": "2.0030000000000001",
+          "column": "4",
+          "action": "outbound",
+          "result": "accepted"
+        },
+        {
+          "id": "5",
+          "sim_s": "5.0030000000000001",
+          "column": "4",
+          "action": "rearm",
+          "result": "safety_not_clear"
+        },
+        {
+          "id": "6",
+          "sim_s": "5.3040000000000003",
+          "column": "4",
+          "action": "rearm",
+          "result": "accepted"
+        },
+        {
+          "id": "7",
+          "sim_s": "20.303999999999998",
+          "column": "4",
+          "action": "outbound",
+          "result": "invalid_state"
+        },
+        {
+          "id": "8",
+          "sim_s": "20.305",
+          "column": "7",
+          "action": "outbound",
+          "result": "accepted"
+        },
+        {
+          "id": "9",
+          "sim_s": "23.305",
+          "column": "7",
+          "action": "rearm",
+          "result": "safety_not_clear"
+        },
+        {
+          "id": "10",
+          "sim_s": "23.606000000000002",
+          "column": "7",
+          "action": "rearm",
+          "result": "accepted"
+        },
+        {
+          "id": "11",
+          "sim_s": "26.405999999999999",
+          "column": "7",
+          "action": "rearm",
+          "result": "rearm_limit"
+        }
+      ],
+      "pass": true
+    },
+    "fault": {
+      "checks": {
+        "physically_stopped": true,
+        "failed_commands_rejected": true,
+        "contact_latched_failure": true,
+        "no_success_or_restart": true,
+        "zero_post_failure_motor_effort": true,
+        "no_downstream_motion": true,
+        "no_robot": true,
+        "clean_shutdown": true
+      },
+      "commands": [
+        {
+          "id": "1",
+          "sim_s": "1.7",
+          "column": "3",
+          "action": "outbound",
+          "result": "accepted"
+        },
+        {
+          "id": "2",
+          "sim_s": "22.100999999999999",
+          "column": "3",
+          "action": "outbound",
+          "result": "failure_latched"
+        },
+        {
+          "id": "3",
+          "sim_s": "23.100999999999999",
+          "column": "4",
+          "action": "outbound",
+          "result": "failure_latched"
+        }
+      ],
+      "events": [
+        {
+          "sim_s": "1.7",
+          "state": "MOVING",
+          "reason": "outbound"
+        },
+        {
+          "sim_s": "6.8460000000000001",
+          "state": "FAILURE",
+          "reason": "contact:world/default/model/test_block/link/link/collision/box"
+        }
+      ],
+      "drift_m": 6.795836596618886e-05,
+      "max_post_failure_joint_speed_mps": 0.0006727929519049742,
+      "pass": true
+    }
+  },
+  "prepared_policy": {
+    "stale_pose": true,
+    "invalid_frame": true,
+    "paused": true,
+    "missing_clock": true,
+    "wrong_plan": true,
+    "failed_predecessor": true,
+    "late_column3": true,
+    "unsafe_position": true,
+    "physical_failure": true,
+    "active_safety_hold": true,
+    "3_outbound": true,
+    "outstanding_blocks_duplicate": true,
+    "accepted_blocks_duplicate": true,
+    "4_outbound": true,
+    "7_outbound_with_4_parked": true,
+    "out_of_order_clock": true,
+    "causal_candidate": true,
+    "ordinary_periodic_plan": true,
+    "premature_plan": true,
+    "path_remains_blocked": true
+  },
+  "live_mission_executed": false
+}

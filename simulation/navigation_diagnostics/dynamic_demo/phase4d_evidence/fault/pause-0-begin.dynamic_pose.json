@@ -1,0 +1,69 @@
+{
+  "header": {
+    "stamp": {
+      "sec": "3",
+      "nsec": 900000000
+    }
+  },
+  "pose": [
+    {
+      "name": "dynamic_column_3",
+      "id": 8,
+      "position": {
+        "x": 1.0732327879631094,
+        "y": -1.2577856709543032,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "dynamic_column_4",
+      "id": 13,
+      "position": {
+        "y": 1.1,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "dynamic_column_7",
+      "id": 18,
+      "position": {
+        "x": -1.1,
+        "y": 1.1,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 9,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 14,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 19,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    }
+  ]
+}

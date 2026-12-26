@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "checks": {
+    "complete_available_trajectories": true,
+    "accepted_tf_and_native_lease_regressions": true,
+    "planar_registration": true,
+    "rejects_genuine_offset": true,
+    "rejects_genuine_rotation": true,
+    "invalid_numeric": true,
+    "invalid_speed": true,
+    "known_rotation_valid": true,
+    "dynamic_mismatch_still_rejected": true,
+    "stale_data_and_no_artificial_refresh": true,
+    "unchanged_archived_goal_and_plan_identity": true
+  },
+  "replay": {
+    "4E2": {
+      "anchor_sim_s": 20.32,
+      "registration": {
+        "x": -2.011493436643054,
+        "y": -0.4999999999938987,
+        "heading": -2.010288575389733e-08
+      },
+      "samples": 1800,
+      "valid": 1800,
+      "max_position_m": 0.00720974721594821,
+      "max_yaw_rad": 0.003019557105135684,
+      "max_valid_pair_gap_wall_s": 0.341279489,
+      "pass_": true
+    },
+    "4E3": {
+      "anchor_sim_s": 19.42,
+      "registration": {
+        "x": -2.0111796271732025,
+        "y": -0.4999999999953583,
+        "heading": -1.9278876363577498e-08
+      },
+      "samples": 51,
+      "valid": 51,
+      "max_position_m": 0.0015930180476281925,
+      "max_yaw_rad": 0.0020584787719254427,
+      "max_valid_pair_gap_wall_s": 0.264204986,
+      "pass_": true
+    },
+    "4E4": {
+      "anchor_sim_s": 19.34,
+      "registration": {
+        "x": -2.0110696233366014,
+        "y": -0.49999999999525374,
+        "heading": -1.9708052984302604e-08
+      },
+      "samples": 1476,
+      "valid": 1476,
+      "max_position_m": 0.016977657631666726,
+      "max_yaw_rad": 0.010937081383479264,
+      "max_valid_pair_gap_wall_s": 0.352999564,
+      "pass_": true
+    }
+  },
+  "limitation": "Exact source-time archive pairs with recorded ROS TF receipts. Native transport and executor receipt gaps are unavailable for all samples. No G4\u2013G7 obstacle interaction was observed."
+}

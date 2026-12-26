@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "nine_collision_and_visual_cylinders": true,
+    "collision_visual_synchronization": true,
+    "zero_unintended_contacts": true,
+    "all_original_initial_xy": true,
+    "safe_observer": true,
+    "no_simultaneous_or_cross_talk": true,
+    "inactive_columns_fixed": true,
+    "final_poses_and_controller_states": true,
+    "physical_passage_closed": true,
+    "column_4_home_before_column_7": true,
+    "clean_shutdown": true
+  },
+  "movements": [
+    {
+      "column": 7,
+      "action": "outbound",
+      "start_tick": 1700,
+      "success_tick": 8927,
+      "duration_sim_s": 7.227,
+      "hold_sim_s": 5.657,
+      "final_xyz": [
+        -0.5658991174716017,
+        1.0757999600127557,
+        0.252
+      ],
+      "target_error_m": 8.834338421363368e-07,
+      "hold_drift_m": 0.0,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "height_deviation_m": 0.0,
+      "cruise_min_mps": 0.07999999999785368,
+      "cruise_max_mps": 0.0799999999980488,
+      "max_step_m": 7.999999999824268e-05,
+      "physics_bounds_error_m": 7.999999999824268e-05,
+      "lidar": {
+        "rays": 130,
+        "observed_m": 1.0058626532554626,
+        "expected_m": 1.0039269804962396,
+        "matching_fraction": 1.0,
+        "pass_lidar": true
+      },
+      "lidar_before_at_target": {
+        "rays": 25,
+        "observed_m": 2.669053792953491,
+        "expected_m": 1.0105829596542346,
+        "matching_fraction": 0.0,
+        "pass_lidar": false
+      },
+      "path_gap_m": 2.2787254855058044e-05,
+      "checks": {
+        "path_intersection": true,
+        "arrival_error": true,
+        "roll_and_pitch": true,
+        "height": true,
+        "cruise": true,
+        "continuous": true,
+        "physics_bounds_synchronization": true,
+        "hold": true,
+        "hold_drift": true,
+        "pause_resume": true,
+        "lidar_actual_target": true
+      }
+    }
+  ],
+  "final_passage_m": 0.2664163248799613,
+  "contacts": [],
+  "inactive_drift_m": {
+    "three_two": 0.0,
+    "one_one": 0.0,
+    "two_one": 0.0,
+    "one_three": 0.0,
+    "three_one": 0.0,
+    "two_two": 0.0,
+    "two_three": 0.0,
+    "three_three": 0.0,
+    "one_two": 0.0
+  },
+  "final_xyz": {
+    "3": [
+      1.1,
+      -1.1,
+      0.25
+    ],
+    "4": [
+      0.0,
+      1.1,
+      0.25
+    ],
+    "7": [
+      -0.5658991174716017,
+      1.0757999600127557,
+      0.252
+    ]
+  },
+  "robot_min_center_separation_m": 1.1804264002824023,
+  "pass": true
+}

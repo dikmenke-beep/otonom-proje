@@ -1,0 +1,30 @@
+{
+  "wall_seconds": 60.001608011,
+  "overall_rtf": 0.38799286025584184,
+  "rtf_10_second_bins": [
+    0.3935972648231477,
+    0.4007126651981552,
+    0.3878140521928347,
+    0.37444219408156804,
+    0.39380597023776664,
+    0.37758501500213904
+  ],
+  "rtf_30_second_means": [
+    0.39404132740471254,
+    0.3819443931071579
+  ],
+  "scan_messages": 116,
+  "scan_wall_mean_s": 0.5163482516695652,
+  "scan_wall_median_s": 0.512649087,
+  "scan_wall_max_s": 0.772847997,
+  "scan_max_s_including_partial_boundaries": 0.772847997,
+  "scan_wall_gaps_above_3s": 0,
+  "scan_sim_median_s": 0.2,
+  "scan_sim_max_s": 0.2,
+  "guest_cpu_avg_pct": 75.91991079652882,
+  "guest_cpu_peak_pct": 78.70503597122303,
+  "probe_cpu_pct_of_one_vcpu": 2.316604581239179,
+  "recorder_cpu_pct_of_one_vcpu": null,
+  "stats_samples": 117,
+  "paused_stats": 0
+}

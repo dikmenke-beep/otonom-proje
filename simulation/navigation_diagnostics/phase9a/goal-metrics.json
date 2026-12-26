@@ -1,0 +1,24 @@
+{
+  "1": {
+    "navigator_outcome": "failed",
+    "max_scan_wall_gap_s": 0.786111347,
+    "warnings": [
+      "[controller_server-1] [WARN] [1795451538.740586774] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.",
+      "[controller_server-1] [WARN] [1795451538.740605365] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.",
+      "[planner_server-2] [ERROR] [1795451581.860277666] [planner_server]: Failed to create a plan from potential when a legal potential was found. This shouldn't happen.",
+      "[planner_server-2] [WARN] [1795451581.860668981] [planner_server]: GridBased plugin failed to plan from (1.40, -0.07) to (3.65, -1.00): \"Failed to create plan with tolerance of: 0.000000\"",
+      "[planner_server-2] [WARN] [1795451581.860690967] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.",
+      "[bt_navigator-4] [ERROR] [1795451581.901883928] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!",
+      "[bt_navigator-4] [WARN] [1795451581.902841394] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.",
+      "[bt_navigator-4] [ERROR] [1795451581.903165356] [bt_navigator]: Goal failed"
+    ],
+    "navigator_wall_s": 43.185924864,
+    "native_rtf": 0.3424049497773557,
+    "native_sampled_duration_sim_s": 14.674,
+    "status": 6,
+    "error": 208,
+    "wall_s": 43.2,
+    "sim_s": 14.8,
+    "xy_error_m": 2.433560173352374
+  }
+}

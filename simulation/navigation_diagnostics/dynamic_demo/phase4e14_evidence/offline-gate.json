@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "warmed": true,
+    "bounded_polling_gap": true,
+    "stale": true,
+    "invalid": true,
+    "missing": true
+  }
+}

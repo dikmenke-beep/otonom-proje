@@ -1,0 +1,35 @@
+{
+  "passed": false,
+  "checks": {
+    "required_goals": false,
+    "supervisor_clean": false,
+    "no_unintended_contact": true,
+    "no_outage": false,
+    "within_common_frame_tolerances": true,
+    "clean_process_groups": true,
+    "integrity": true,
+    "collision_monitor_shutdown": true,
+    "no_obstacle_dispatch": true
+  },
+  "metrics": {
+    "moving_valid_fraction": 0.988448,
+    "snapshots": 31250,
+    "valid": 30889,
+    "failure_counts": {
+      "no_fresh_common_tf_stamp": 55,
+      "stale_native_bracket": 82,
+      "world_odom_disagreement": 224
+    },
+    "max_observed_invalid_interval_wall_s": 0.523922523,
+    "max_age_since_advanced_validation_wall_s": 0.538795058,
+    "max_common_stamp_age_sim_s": 0.09999999999999432,
+    "max_native_bracket_sim_s": 0.01600000000000179,
+    "max_position_disagreement_m": 0.02499628014125177,
+    "max_yaw_disagreement_rad": 0.011023074821139511,
+    "max_controller_sample_age_sim_s": 0.0010000000000047748,
+    "max_callback_loop_gap_wall_s": 0.091778329,
+    "max_tf_callback_insert_wall_s": 0.002823197,
+    "max_sampled_heartbeat_gap_wall_s": 0.127679593,
+    "heartbeat_samples": 1846
+  }
+}

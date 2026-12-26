@@ -1,0 +1,662 @@
+"""Read-only ROS/Gazebo observations with an obstacle-only output channel."""
+import argparse
+from collections import Counter, deque
+import csv
+import json
+from math import atan2, cos, sin, hypot
+from pathlib import Path
+import sys
+from threading import Lock
+import time
+
+from action_msgs.msg import GoalStatusArray
+from geometry_msgs.msg import TwistStamped
+from gz.msgs10.pose_v_pb2 import Pose_V
+from gz.msgs10.world_stats_pb2 import WorldStatistics
+from gz.transport13 import Node as GzNode
+from lifecycle_msgs.srv import GetState
+from map_msgs.msg import OccupancyGridUpdate
+from nav2_msgs.srv import GetCostmap
+from nav_msgs.msg import OccupancyGrid, Odometry, Path as NavPath
+import rclpy
+from rclpy.node import Node
+from rclpy.parameter import Parameter
+from rclpy.qos import QoSProfile, DurabilityPolicy, ReliabilityPolicy
+from rclpy.serialization import serialize_message
+from rclpy.time import Time
+from rosgraph_msgs.msg import Clock
+from sensor_msgs.msg import LaserScan
+from tf2_msgs.msg import TFMessage
+from tf2_ros import Buffer, TransformListener, TransformException
+
+HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent/'phase4d'))
+from live_trigger import Snapshot, Trigger, publish_request, distance
+from causal import Trial, PathRecord, footprint, lethal_grid, find_scan_hit, make_candidate
+from resources import atomic_json
+from handoff import column3_handoff
+
+
+def seconds(t):
+    return t.sec+1e-9*t.nanosec
+
+
+def native_seconds(t):
+    return t.sec+1e-9*t.nsec
+
+
+def yaw(q):
+    return atan2(2*(q.w*q.z+q.x*q.y),1-2*(q.y*q.y+q.z*q.z))
+
+
+def transform(points,t):
+    theta=yaw(t.rotation)
+    c,s=cos(theta),sin(theta)
+    return tuple((t.translation.x+c*x-s*y,t.translation.y+s*x+c*y) for x,y in points)
+
+
+class Adapter(Node):
+    def __init__(self,folder):
+        super().__init__('dynamic_environment',parameter_overrides=[Parameter('use_sim_time',value=True)])
+        self.folder=folder
+        self.messages={}
+        self.count=Counter()
+        self.frames={}
+        self.buffer=Buffer(node=self)
+        self.listener=TransformListener(self.buffer,self)
+        self.native={}
+        self.last_heartbeat=0
+        self.pose_history=deque(maxlen=80)
+        self.lock=Lock()
+        self.gz=GzNode()
+        self.gz.subscribe(Pose_V,'/world/default/dynamic_pose/info',
+                          lambda m:self.on_native('poses',m))
+        self.gz.subscribe(WorldStatistics,'/world/default/stats',
+                          lambda m:self.on_native('stats',m))
+        self.index=(folder/'ros-index.jsonl').open('w',buffering=131072)
+        self.binary=(folder/'ros-messages.cdr').open('wb',buffering=1048576)
+        self.log=(folder/'adapter-events.jsonl').open('w',buffering=1)
+        self.native_log=(folder/'native-snapshots.jsonl').open('w',buffering=1)
+        self.last_native_log=-1.
+        self.policy=Trigger()
+        self.ack_offset=0
+        self.acks={}
+        self.states={}
+        self.tracking={}
+        self.last_brake=-1
+        self.last_decision=None
+        self.goal_offset=0
+        self.goal_events={}
+        self.active=None
+        self.status={}
+        self.first_plan={}
+        self.stage_origin={}
+        self.invalid_action_ids=set()
+        self.real_replan_candidates=0
+        self.nonzero_commands=0
+        self.origin=None
+        self.odom_anchor=None
+        self.spawn_consistency_max=0.
+        transient=QoSProfile(depth=10,durability=DurabilityPolicy.TRANSIENT_LOCAL)
+        best=QoSProfile(depth=12,reliability=ReliabilityPolicy.BEST_EFFORT)
+        types={'/clock':Clock,'/scan':LaserScan,'/odom':Odometry,'/tf':TFMessage,'/tf_static':TFMessage,
+               '/map':OccupancyGrid,'/global_costmap/costmap':OccupancyGrid,'/local_costmap/costmap':OccupancyGrid,
+               '/global_costmap/costmap_updates':OccupancyGridUpdate,
+               '/local_costmap/costmap_updates':OccupancyGridUpdate,'/plan':NavPath,
+               '/cmd_vel':TwistStamped,'/cmd_vel_nav':TwistStamped,
+               '/navigate_to_pose/_action/status':GoalStatusArray}
+        transient_topics={'/tf_static','/map','/global_costmap/costmap','/local_costmap/costmap',
+                          '/navigate_to_pose/_action/status'}
+        self.subs=[self.create_subscription(typ,topic,lambda m,t=topic:self.receive(t,m),
+                                          transient if topic in transient_topics else best)
+                  for topic,typ in types.items()]
+        self.lifecycle={name:self.create_client(GetState,f'/{name}/get_state')
+                        for name in ('planner_server','controller_server','bt_navigator','collision_monitor',
+                                     'slam_toolbox','global_costmap/global_costmap','local_costmap/local_costmap')}
+        self.futures={}
+        self.last_lifecycle_poll=0.
+        self.costmap_client=self.create_client(GetCostmap,'/global_costmap/get_costmap')
+        self.costmap_request=None
+        self.costmap_sample=None
+        self.costmap_poll=0.
+        self.trial=None
+        self.last_scan_eval=-1
+        self.last_trial_plan=-1
+        self.last_stage_id=None
+        self.missed=set()
+        self.observed_transitions=[]
+        self.last_physical_states={}
+        self.active_obstacle_goal=None
+        self.active_obstacle_number=None
+
+    def on_native(self,name,message):
+        with self.lock:
+            stamped=(time.monotonic_ns(),message)
+            self.native[name]=stamped
+            if name=='poses':
+                self.pose_history.append(stamped)
+
+    @property
+    def sim(self):
+        return seconds(self.messages['/clock'][1].clock) if '/clock' in self.messages else 0.
+
+    def artifact(self,kind,**values):
+        self.log.write(json.dumps(dict(kind=kind,sim_s=self.sim,wall_ns=time.monotonic_ns(),**values))+'\n')
+
+    def receive(self,topic,m):
+        receipt=time.monotonic_ns()
+        self.messages[topic]=(receipt,m)
+        self.count[topic]+=1
+        if topic in ('/cmd_vel','/cmd_vel_nav'):
+            t=m.twist
+            self.nonzero_commands+=any(abs(v)>1e-5 for v in (t.linear.x,t.linear.y,t.angular.z))
+        if topic=='/navigate_to_pose/_action/status':
+            for item in m.status_list:
+                self.status[bytes(item.goal_info.goal_id.uuid).hex()]=item.status
+        if hasattr(m,'header'):
+            stamp=seconds(m.header.stamp)
+            self.frames[topic]=m.header.frame_id
+        else:
+            stamp=seconds(m.clock) if topic=='/clock' else None
+        if topic=='/clock' and self.count[topic]%10!=1:
+            return
+        payload=serialize_message(m)
+        offset=self.binary.tell()
+        self.binary.write(payload)
+        self.index.write(json.dumps(dict(topic=topic,receipt_ns=receipt,source_sim_s=stamp,
+            receipt_ros_sim_s=self.sim,frame=self.frames.get(topic),offset=offset,length=len(payload)))+'\n')
+
+    def poll_files(self):
+        f=self.folder/'commands.csv'
+        if f.exists():
+            with f.open() as file:
+                file.seek(self.ack_offset)
+                for line in file:
+                    if line.startswith('id,'):
+                        continue
+                    id,stamp,col,action,result=line.rstrip().split(',')
+                    self.acks[int(id)]=(float(stamp),int(col),action,result,time.monotonic_ns())
+                    if self.policy.pending is not None and self.policy.pending[0]==int(id):
+                        self.policy.acknowledge(int(id),result)
+                    self.artifact('controller_ack',id=int(id),native_sim_s=float(stamp),column=int(col),
+                                  action=action,result=result)
+                self.ack_offset=file.tell()
+        for col in (3,4,7):
+            path=self.folder/f'tracking-{col}.csv'
+            if not path.exists():
+                continue
+            with path.open('rb') as file:
+                file.seek(max(0,path.stat().st_size-2048))
+                lines=file.read().splitlines()
+            if len(lines)>=2:
+                fields=lines[-1].decode().split(',')
+                if len(fields)==8 and fields[0].isdigit():
+                    self.states[col]=fields[2]
+                    self.tracking[col]=(float(fields[1]),float(fields[5]))
+                    if self.last_physical_states.get(col)!=fields[2]:
+                        item=dict(column=col,state=fields[2],native_sim_s=float(fields[1]),
+                                  velocity=float(fields[5]),wall_ns=time.monotonic_ns())
+                        self.observed_transitions.append(item)
+                        self.artifact('observed_controller_state',transition=item)
+                        self.last_physical_states[col]=fields[2]
+        path=self.folder/'mission-events.jsonl'
+        if path.exists():
+            with path.open() as file:
+                file.seek(self.goal_offset)
+                for line in file:
+                    event=json.loads(line)
+                    self.goal_events.setdefault(event['uuid'],{}).update({event['kind']:event})
+                    if event['kind']=='accepted':
+                        if self.active and self.active!=event['uuid'] and 'result' not in self.goal_events[self.active]:
+                            self.invalid_action_ids.add(event['uuid'])
+                        if self.active and self.active!=event['uuid']:
+                            self.miss_if_untriggered(self.active,'stage_ended')
+                        self.active=event['uuid']
+                    elif event['kind']=='result':
+                        self.miss_if_untriggered(event['uuid'],'goal_result_received')
+                    self.artifact('action_client_event',event=event)
+                self.goal_offset=file.tell()
+
+    def miss_if_untriggered(self,uuid,reason):
+        from live_trigger import STAGES
+        event=self.goal_events[uuid].get('accepted')
+        number=STAGES.get(event['stage']) if event else None
+        if number is not None and number not in self.policy.dispatched and uuid not in self.missed:
+            self.missed.add(uuid)
+            self.artifact('safe_trigger_opportunity_missed',uuid=uuid,column=number,reason=reason)
+
+    def runtime_guard(self,snapshot,reason,context=None):
+        if (self.active_obstacle_number==3 and self.states.get(3)=='MOVING'
+                and (snapshot is None or snapshot.active_uuid!=self.active_obstacle_goal)):
+            completed=self.goal_events.get(self.active_obstacle_goal,{}).get('result')
+            handoff=column3_handoff(context,snapshot,self.active_obstacle_goal,completed,
+                                    self.status.get(self.active_obstacle_goal))
+            if handoff=='wait':
+                return None
+            if handoff=='adopt':
+                self.artifact('column3_goal_handoff',from_uuid=self.active_obstacle_goal,to_uuid=snapshot.active_uuid)
+                self.active_obstacle_goal=snapshot.active_uuid
+        if snapshot is None:
+            return self.brake_if_needed(reason)
+        if self.active_obstacle_goal is not None and snapshot.active_uuid!=self.active_obstacle_goal:
+            return self.brake_if_needed('active_goal_changed')
+        if not snapshot.clock_fresh or snapshot.paused or not snapshot.frame_verified or not (
+                0<=snapshot.sim_s-snapshot.robot_stamp_s<=.10) or not 0<=snapshot.robot_speed_mps<=.10:
+            return self.brake_if_needed('stale_or_invalid_pose')
+        if not 0<=snapshot.sim_s-snapshot.plan_stamp_s<=.5:
+            return self.brake_if_needed('stale_plan')
+        return None
+
+    def native_context(self):
+        with self.lock:
+            return self.native.copy()
+
+    def frame_snapshot(self):
+        required=('/clock','/odom','/scan','/map','/global_costmap/costmap','/local_costmap/costmap')
+        now=time.monotonic_ns()
+        if not all(t in self.messages for t in required):
+            return None,'missing_ros_topic'
+        native=self.native_context()
+        if not all(k in native for k in ('poses','stats')):
+            return None,'missing_native_topic'
+        if any((now-native[k][0])/1e9>.40 for k in native):
+            return None,'stale_native_data'
+        if (now-self.messages['/clock'][0])/1e9>.25:
+            return None,'stale_ros_clock'
+        sim=self.sim
+        with self.lock:
+            selected=next(((wall,msg) for wall,msg in reversed(self.pose_history)
+                           if native_seconds(msg.header.stamp)<=sim),None)
+        if selected is None or (now-selected[0])/1e9>.4:
+            return None,'no_causal_gazebo_pose'
+        poses=selected[1]
+        stats=native['stats'][1]
+        stamp=native_seconds(poses.header.stamp)
+        if not 0<=sim-stamp<=.10 or abs(sim-native_seconds(stats.sim_time))>.30:
+            return None,'clock_alignment'
+        entries={p.name:p for p in poses.pose}
+        keys=['burger','dynamic_column_3','dynamic_column_4','dynamic_column_7']
+        if not all(k in entries for k in keys):
+            return None,'missing_world_poses'
+        xy=tuple(getattr(entries['burger'].position,k) for k in ('x','y'))
+        odom=self.messages['/odom'][1]
+        vel=hypot(odom.twist.twist.linear.x,odom.twist.twist.linear.y)
+        odom_stamp=seconds(odom.header.stamp)
+        if not -.015<=sim-odom_stamp<=.10:
+            return None,'stale_odometry'
+        try:
+            # Match the native pose tick, which can be newer than the last
+            # odom TF sample. Use the closest earlier common odom stamp.
+            matched=min(stamp,odom_stamp)-.025
+            odom_tf=self.buffer.lookup_transform('odom','base_footprint',
+                                               Time(nanoseconds=int(matched*1e9))).transform
+            map_tf=self.buffer.lookup_transform('map','odom',
+                                              Time(nanoseconds=int(matched*1e9))).transform
+        except TransformException:
+            return None,'missing_time_aligned_tf'
+        odom_xy=(odom_tf.translation.x,odom_tf.translation.y)
+        # The verified launch/spawn transform is world <- odom. SLAM's
+        # map <- odom is applied independently at each message source stamp.
+        world=(-2.+odom_xy[0],-.5+odom_xy[1])
+        discrepancy=hypot(world[0]-xy[0],world[1]-xy[1])
+        self.spawn_consistency_max=max(discrepancy,self.spawn_consistency_max)
+        if discrepancy>.025 or abs(yaw(odom_tf.rotation)-yaw(entries['burger'].orientation))>.035:
+            return None,'world_odom_disagreement'
+        ages={t:sim-seconds(self.messages[t][1].header.stamp) for t in required if t!='/clock'}
+        for kind in ('global','local'):
+            update=self.messages.get(f'/{kind}_costmap/costmap_updates')
+            if update and update[1].header.frame_id==self.frames[f'/{kind}_costmap/costmap']:
+                key=f'/{kind}_costmap/costmap'
+                ages[key]=min(ages[key],sim-seconds(update[1].header.stamp))
+        if ages['/scan']>.55 or ages['/global_costmap/costmap']>2.5 or ages['/local_costmap/costmap']>1.5:
+            return None,'stale_sensor_or_costmap'
+        if len(self.tracking)!=3 or any(not -.03<=sim-v[0]<=.10 for v in self.tracking.values()):
+            return None,'stale_controller_state'
+        context=dict(sim=sim,stamp=stamp,xy=xy,vel=vel,map_tf=map_tf,paused=stats.paused,
+                     age=ages,discrepancy=discrepancy,
+                     poses={k:[entries[k].position.x,entries[k].position.y,entries[k].position.z] for k in keys})
+        if sim-self.last_native_log>=.05:
+            self.last_native_log=sim
+            self.native_log.write(json.dumps(dict(context, map_tf=None,native_stats_s=native_seconds(stats.sim_time),
+                                                  wall_ns=now,states=self.states))+'\n')
+        if self.origin is None:
+            self.origin=xy
+        return context,'ok'
+
+    def plan_world(self,msg):
+        stamp=seconds(msg.header.stamp)
+        points=tuple((p.pose.position.x,p.pose.position.y) for p in msg.poses)
+        if msg.header.frame_id=='map':
+            t=self.buffer.lookup_transform('odom','map',Time(nanoseconds=int(stamp*1e9))).transform
+            points=transform(points,t)
+        elif msg.header.frame_id!='odom':
+            raise ValueError('Unexpected global plan frame')
+        return tuple((x-2.,y-.5) for x,y in points),stamp
+
+    def snapshot(self,c,fixture=None):
+        if fixture is not None:
+            # These are internal fixtures. No mock action or plan is published
+            # to ROS, and neither fixture constitutes a navigation result.
+            goal=fixture
+            plan=((c['xy'][0],c['xy'][1]),(0.,-1.9))
+            plan_stamp=fixture.get('plan_stamp',c['sim']-.01)
+            first=plan_stamp
+            pred=dict(uuid='fixture-g1',stage=1,status='SUCCEEDED',error_code=0)
+        else:
+            if not self.active or self.active in self.invalid_action_ids:
+                return None,'no_accepted_goal'
+            state=self.goal_events[self.active]
+            goal=state['accepted']
+            if 'result' in state or self.status.get(self.active) not in (1,2):
+                return None,'goal_not_active'
+            previous=[v['result'] for v in self.goal_events.values() if 'result' in v
+                      and v['result']['stage']==goal['stage']-1
+                      and v['result']['sim_s']<=goal['sim_s']
+                      and self.status.get(v['result']['uuid'])==4]
+            if len(previous)!=1 or '/plan' not in self.messages:
+                return None,'predecessor_or_plan_missing'
+            pred=previous[0]
+            try:
+                plan,plan_stamp=self.plan_world(self.messages['/plan'][1])
+                t=self.buffer.lookup_transform('odom','map',Time(nanoseconds=int(plan_stamp*1e9))).transform
+                target=transform([goal['target_map']],t)[0]
+                goal=dict(goal,target=(target[0]-2.,target[1]-.5))
+            except (TransformException,ValueError):
+                return None,'plan_transform_invalid'
+            if plan_stamp<goal['sim_s'] or len(plan)<2 or hypot(plan[-1][0]-goal['target'][0],plan[-1][1]-goal['target'][1])>.12:
+                return None,'plan_identity_mismatch'
+            first=self.first_plan.setdefault(self.active,plan_stamp)
+            if self.active not in self.stage_origin:
+                self.stage_origin[self.active]=c['xy']
+            # Strip already traversed vertices; retain nearest path segment.
+            from live_trigger import distance
+            index=min(range(len(plan)-1),key=lambda i:distance(c['xy'],plan[i],plan[i+1]))
+            plan=plan[index:]
+        origin=self.stage_origin.get(goal['uuid'],c['xy'])
+        return Snapshot(c['sim'],True,c['paused'],goal['stage'],goal['uuid'],pred['uuid'],pred['stage'],
+            pred['status'],pred['error_code'],hypot(c['xy'][0]-origin[0],c['xy'][1]-origin[1]),True,
+            c['xy'],c['stamp'],c['vel'],goal['uuid'],plan_stamp,first,goal['target'],plan,self.states.copy()),'ok'
+
+    def world_points(self,points,frame,stamp):
+        if frame=='map':
+            tf=self.buffer.lookup_transform('odom','map',Time(nanoseconds=stamp)).transform
+            points=transform(points,tf)
+        elif frame!='odom':
+            raise ValueError('Unverified grid frame')
+        return tuple((x-2.,y-.5) for x,y in points)
+
+    def poll_costmap(self):
+        # Query full snapshots for causal attribution. Topic updates are
+        # archived verbatim, but an incremental patch alone carries no origin.
+        if self.costmap_request is not None and self.costmap_request.done():
+            grid=self.costmap_request.result().map
+            self.costmap_request=None
+            stamp=grid.header.stamp.sec*10**9+grid.header.stamp.nanosec
+            try:
+                data=lethal_grid(grid,lambda points:self.world_points(points,grid.header.frame_id,stamp))
+            except (TransformException,ValueError):
+                self.artifact('grid_transform_unavailable',stamp_ns=stamp)
+            else:
+                payload=serialize_message(grid)
+                off=self.binary.tell()
+                self.binary.write(payload)
+                self.index.write(json.dumps(dict(topic='GetCostmap:global',receipt_ns=time.monotonic_ns(),
+                    source_sim_s=stamp/1e9,receipt_ros_sim_s=self.sim,frame=grid.header.frame_id,
+                    offset=off,length=len(payload)))+'\n')
+                self.costmap_sample=(stamp,data)
+        if self.costmap_request is None and self.sim-self.costmap_poll>=.15 and self.costmap_client.service_is_ready():
+            self.costmap_poll=self.sim
+            self.costmap_request=self.costmap_client.call_async(GetCostmap.Request())
+
+    def observe_trial(self,c,s):
+        trial=self.trial
+        if trial is None or c is None:
+            return
+        result=self.goal_events.get(trial.goal_uuid,{}).get('result')
+        if result:
+            self.artifact('trial_result',result=result,candidate_plan_ns=trial.candidate_plan,
+                          alternative_route_samples=trial.followed_samples,
+                          alternative_displacement_m=trial.max_route_displacement_m,
+                          route_follow_supported=trial.followed_samples>=5 and trial.max_route_displacement_m>=.20)
+            self.trial=None
+            return
+        center=c['poses'][f'dynamic_column_{trial.column}']
+        drift=hypot(center[0]-trial.initial_center[0],center[1]-trial.initial_center[1])
+        if trial.motion_ns is None and drift>.001:
+            trial.motion_ns=round(c['stamp']*1e9)
+            self.artifact('physical_motion_observed',column=trial.column,native_stamp_ns=trial.motion_ns)
+        scan=self.messages['/scan'][1]
+        stamp=scan.header.stamp.sec*10**9+scan.header.stamp.nanosec
+        if trial.motion_ns is not None and trial.scan_ns is None and stamp>max(self.last_scan_eval,trial.motion_ns):
+            try:
+                tf=self.buffer.lookup_transform('odom',scan.header.frame_id,Time(nanoseconds=stamp)).transform
+            except TransformException:
+                pass
+            else:
+                self.last_scan_eval=stamp
+                # Require paired contemporaneous world geometry for the scan.
+                if abs(c['stamp']-stamp/1e9)<=.15 and drift>.035:
+                    h=find_scan_hit(scan,(tf.translation.x-2,tf.translation.y-.5,yaw(tf.rotation)),
+                                    center[:2],trial.initial_center)
+                    if h>=2:
+                        trial.scan_ns=stamp
+                        self.artifact('physical_lidar_candidate',column=trial.column,stamp_ns=stamp,matched_rays=h)
+        if trial.scan_ns is not None and trial.mark_ns is None and self.costmap_sample:
+            grid_stamp,lethal=self.costmap_sample
+            if grid_stamp>=trial.scan_ns:
+                # Clearance must be created by new cells at the cylinder,
+                # and those same cells must hit the pre-motion footprint.
+                near=frozenset((x,y) for x,y in lethal-trial.baseline_lethal
+                               if hypot((x+.5)*.05-center[0],(y+.5)*.05-center[1])<=.22)
+                if trial.original.footprint_cells & near:
+                    trial.mark_ns=grid_stamp
+                    trial.blocked=near
+                    self.artifact('new_lethal_obstruction',stamp_ns=grid_stamp,cells=sorted(near))
+        if s is not None and trial.goal_uuid==s.active_uuid:
+            plan_ns=round(s.plan_stamp_s*1e9)
+            if plan_ns!=self.last_trial_plan:
+                self.last_trial_plan=plan_ns
+                candidate=make_candidate(trial,plan_ns,s.active_uuid,s.remaining_path)
+                if candidate:
+                    self.artifact('causal_classification',plan_ns=plan_ns,result=candidate)
+                    if candidate=='candidate_obstacle_driven_replan' and trial.candidate_plan is None:
+                        trial.candidate_plan=plan_ns
+                        trial.candidate_path=s.remaining_path
+                        trial.route_origin=c['xy']
+                        self.real_replan_candidates+=1
+            stamped=round(c['stamp']*1e9)
+            if trial.candidate_plan is not None and stamped>max(trial.candidate_plan,trial.last_native_sample_ns) and min(
+                    distance(c['xy'],a,b) for a,b in zip(trial.candidate_path,trial.candidate_path[1:]))<=.18:
+                trial.last_native_sample_ns=stamped
+                trial.followed_samples+=1
+                trial.max_route_displacement_m=max(trial.max_route_displacement_m,
+                    hypot(c['xy'][0]-trial.route_origin[0],c['xy'][1]-trial.route_origin[1]))
+
+    def propose(self,snapshot,reason,fixture=False):
+        if snapshot is None:
+            decision=(None,reason)
+        else:
+            decision=self.policy.decide(snapshot)
+        request,why=decision
+        if why!=self.last_decision or request:
+            self.artifact('trigger_decision',result=why,fixture=fixture)
+            self.last_decision=why
+        if request:
+            timing=dict(wall_ns=time.monotonic_ns(),sim_s=self.sim,id=request[0])
+            publish_request(self.folder/'request',request)
+            self.active_obstacle_goal=snapshot.active_uuid
+            self.active_obstacle_number=request[1]
+            self.artifact('command_write',command=request,fixture=fixture,pre_write=timing)
+            return timing
+        return None
+
+    def brake_if_needed(self,reason):
+        current=[number for number,state in self.states.items() if state=='MOVING']
+        if not current or self.last_brake==current[0]:
+            return None
+        number=current[0]
+        if self.policy.pending is not None:
+            return None
+        request=(self.policy.next_id,number,'brake')
+        self.policy.next_id+=1
+        self.last_brake=number
+        stamp=dict(wall_ns=time.monotonic_ns(),sim_s=self.sim,id=request[0],reason=reason)
+        publish_request(self.folder/'request',request)
+        self.artifact('brake_write',command=request,pre_write=stamp)
+        return stamp
+
+    def loop(self):
+        rclpy.spin_once(self,timeout_sec=.01)
+        self.poll_files()
+        context,reason=self.frame_snapshot()
+        now=time.monotonic_ns()
+        if now-self.last_heartbeat>=250_000_000:
+            self.last_heartbeat=now
+            self.index.flush()
+            self.binary.flush()
+            atomic_json(self.folder/'heartbeat.json',dict(wall_ns=now,sim_s=self.sim,context_ok=context is not None,
+                reason=reason,scan_receipt_ns=self.messages.get('/scan',(0,None))[0],
+                scan_count=self.count['/scan'],clock_receipt_ns=self.messages.get('/clock',(0,None))[0],
+                states=self.states))
+        return context,reason
+
+    def await_ready(self):
+
+        deadline=time.monotonic()+75
+        context=None
+        initial=None
+        last_reason=''
+        while time.monotonic()<deadline:
+            c,reason=self.loop()
+            if reason!=last_reason:
+                print('readiness',round(self.sim,3),reason,flush=True)
+                last_reason=reason
+            if time.monotonic()-self.last_lifecycle_poll>=.4:
+                self.last_lifecycle_poll=time.monotonic()
+                for key,client in self.lifecycle.items():
+                    prior=self.futures.get(key)
+                    if client.service_is_ready() and (prior is None or
+                        (prior.done() and prior.result().current_state.label!='active')):
+                        self.futures[key]=client.call_async(GetState.Request())
+            if c and initial is None:
+                initial=c
+            self.poll_costmap()
+            if c and c['stamp']<=c['sim'] and initial and self.sim-initial['sim']>=2. and self.costmap_sample and all(
+                    k in self.futures and self.futures[k].done() and
+                    self.futures[k].result().current_state.label=='active' for k in self.lifecycle):
+                context=c
+                break
+        if not context:
+            raise RuntimeError('Readiness timeout: '+last_reason+' lifecycle='+str({
+                k:(v.result().current_state.label if v.done() else 'pending') for k,v in self.futures.items()}))
+        atomic_json(self.folder/'startup.ready',dict(sim_s=context['sim'],wall_ns=time.monotonic_ns(),
+            lifecycle={key:f.result().current_state.label for key,f in self.futures.items()},
+            scan_count=self.count['/scan'],world_frame_error_m=self.spawn_consistency_max))
+        return initial,context
+
+    def stationary(self):
+        initial,context=self.await_ready()
+        real,reason=self.snapshot(context)
+        assert real is None and reason=='no_accepted_goal' and not self.acks
+        self.propose(real,reason)
+        self.artifact('fixture_begin',robot_spawn=context['xy'],no_navigation_action=True)
+        fixture=dict(uuid='fixture-g2',stage=2,target=(0.,-1.9))
+        s,_=self.snapshot(context,fixture)
+        from dataclasses import replace
+        assert self.propose(replace(s,robot_stamp_s=s.sim_s-1),None,True) is None
+        assert self.propose(replace(s,plan_stamp_s=s.sim_s-1),None,True) is None
+        assert self.propose(replace(s,frame_verified=False),None,True) is None
+        started=self.propose(s,None,True)
+        assert started
+        duplicate=False
+        brake=None
+        held=False
+        fixture_plan_stamp=s.plan_stamp_s
+        deadline=time.monotonic()+20
+        while time.monotonic()<deadline:
+            c,reason=self.loop()
+            if c and not duplicate and self.sim-started['sim_s']>=.28 and 1 in self.acks:
+                assert self.acks[1][3]=='accepted'
+                # Classify policy duplicate separately from wire-sequence replay.
+                candidate,_=self.snapshot(c,fixture)
+                assert self.propose(candidate,None,True) is None
+                publish_request(self.folder/'request',(1,3,'outbound'))
+                self.artifact('duplicate_wire_request',id=1,fixture=True)
+                duplicate=True
+            if c and self.sim-started['sim_s']<.65:
+                fixture_plan_stamp=self.sim-.005
+            if brake is None and duplicate and c and self.sim-fixture_plan_stamp>.5:
+                expiring,_=self.snapshot(c,dict(fixture,plan_stamp=fixture_plan_stamp))
+                brake=self.runtime_guard(expiring,'fixture_feed_unavailable')
+                if brake is not None:
+                    self.artifact('fixture_expiry',last_fixture_plan_stamp_s=fixture_plan_stamp,
+                                  age_s=self.sim-fixture_plan_stamp)
+            if brake and 2 in self.acks and self.states.get(3)=='HELD':
+                assert self.acks[2][3]=='accepted'
+                held=True
+                hold=c
+                break
+        assert duplicate and held and hold is not None
+        end=hold['sim']+.55
+        while self.sim<end:
+            c,reason=self.loop()
+        assert self.nonzero_commands==0 and set(self.acks)=={1,2}
+        assert self.states=={3:'HELD',4:'WAITING',7:'WAITING'}
+        assert c is not None and hypot(c['xy'][0]-initial['xy'][0],c['xy'][1]-initial['xy'][1])<.02
+        return dict(fixture=True,no_actual_navigation_action=True,clock_start_s=initial['sim'],clock_end_s=self.sim,
+                    lifecycle={k:f.result().current_state.label for k,f in self.futures.items()},
+                    counts=self.count,frames=self.frames,nonzero_robot_commands=self.nonzero_commands,
+                    world_pose_error_max_m=self.spawn_consistency_max,final_states=self.states,
+                    spawn_xy=initial['xy'],final_robot_xy=c['xy'],acknowledgements=self.acks,
+                    outbound=started,brake=brake,duplicate_wire_rejected=True,
+                    service_full_costmap_stamp_ns=self.costmap_sample[0],
+                    observed_controller_transitions=self.observed_transitions,no_real_replan_claim=True)
+
+    def close(self):
+        self.index.close()
+        self.binary.close()
+        self.log.close()
+        self.native_log.close()
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('folder',type=Path)
+    parser.add_argument('--stationary-fixtures',action='store_true')
+    args=parser.parse_args()
+    rclpy.init()
+    adapter=Adapter(args.folder)
+    try:
+        if args.stationary_fixtures:
+            result=adapter.stationary()
+            (args.folder/'adapter-summary.json').write_text(json.dumps(result,indent=2)+'\n')
+        else:
+            adapter.await_ready()
+            while rclpy.ok():
+                context,reason=adapter.loop()
+                adapter.poll_costmap()
+                snapshot,reason=adapter.snapshot(context) if context else (None,reason)
+                adapter.observe_trial(context,snapshot)
+                if snapshot and (not adapter.costmap_sample or
+                    not 0<=adapter.sim-adapter.costmap_sample[0]/1e9<=.5):
+                    adapter.propose(None,'baseline_grid_unavailable')
+                else:
+                    sent=adapter.propose(snapshot,reason)
+                    if sent and snapshot:
+                        from live_trigger import STAGES
+                        column=STAGES[snapshot.stage]
+                        adapter.trial=Trial(column,snapshot.active_uuid,
+                            PathRecord(round(snapshot.plan_stamp_s*1e9),snapshot.active_uuid,
+                                       footprint(snapshot.remaining_path)),adapter.costmap_sample[1],
+                            context['poses'][f'dynamic_column_{column}'][:2])
+                adapter.runtime_guard(snapshot,reason,context)
+                if snapshot is not None:
+                    from live_trigger import STAGES, PLAN_WINDOWS
+                    number=STAGES.get(snapshot.stage)
+                    if number is not None and adapter.sim-snapshot.first_plan_s>PLAN_WINDOWS[number]:
+                        adapter.miss_if_untriggered(snapshot.active_uuid,'first_plan_window_expired')
+    finally:
+        adapter.close()
+        adapter.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()

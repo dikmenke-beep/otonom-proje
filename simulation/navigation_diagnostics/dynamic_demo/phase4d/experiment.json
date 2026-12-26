@@ -1,0 +1,7 @@
+{
+  "columns": {
+    "3": {"model": "dynamic_column_3", "start": [1.1, -1.1], "end": [0.91, -2.22], "speed_mps": 0.08},
+    "4": {"model": "dynamic_column_4", "start": [0.0, 1.1], "end": [0.5724, 1.6779], "speed_mps": 0.10},
+    "7": {"model": "dynamic_column_7", "start": [-1.1, 1.1], "end": [-1.1, 0.55], "speed_mps": 0.08}
+  }
+}

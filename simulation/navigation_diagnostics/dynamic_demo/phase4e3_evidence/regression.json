@@ -1,0 +1,252 @@
+{
+  "passed": true,
+  "checks": {
+    "speed_below": true,
+    "speed_equal": true,
+    "speed_recorded": true,
+    "speed_physical_overspeed": true,
+    "speed_outside_roundoff": true,
+    "speed_negative": true,
+    "speed_missing": true,
+    "speed_invalid": true,
+    "speed_nan": true,
+    "speed_infinite": true,
+    "recorded_230ms_gap_allowed": true,
+    "repeated_invalid_and_repeated_source_do_not_refresh": true,
+    "continuous_outage_terminates": true,
+    "missing_frame_brakes": true,
+    "missing_controller_brakes": true,
+    "missing_controller_sample_rejected": true,
+    "future_controller_sample_rejected": true,
+    "causal_controller_sample_survives_future_tick": true,
+    "stale_heartbeat": true,
+    "native_lease_preflight_reused": true,
+    "replayed_tf_buffers_support_causal_lookup": true,
+    "missing_tf_never_falls_back": true
+  },
+  "replayed_gap_wall_s": 0.230224714,
+  "speed_used": 0.1000000000000223,
+  "tf_replay": [
+    {
+      "sim_s": 57.167,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.134,
+      "new_stamp": 57.12,
+      "available": {
+        "map": [
+          57.2,
+          2216021564015
+        ],
+        "odom": [
+          57.12,
+          2216047996367
+        ]
+      }
+    },
+    {
+      "sim_s": 57.169,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.135999999999996,
+      "new_stamp": 57.12,
+      "available": {
+        "map": [
+          57.2,
+          2216058328817
+        ],
+        "odom": [
+          57.12,
+          2216047996367
+        ]
+      }
+    },
+    {
+      "sim_s": 57.187,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.153999999999996,
+      "new_stamp": 57.12,
+      "available": {
+        "map": [
+          57.2,
+          2216058328817
+        ],
+        "odom": [
+          57.12,
+          2216047996367
+        ]
+      }
+    },
+    {
+      "sim_s": 57.194,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.161,
+      "new_stamp": 57.12,
+      "available": {
+        "map": [
+          57.2,
+          2216099077757
+        ],
+        "odom": [
+          57.12,
+          2216047996367
+        ]
+      }
+    },
+    {
+      "sim_s": 57.2,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.167,
+      "new_stamp": 57.14,
+      "available": {
+        "map": [
+          57.2,
+          2216099077757
+        ],
+        "odom": [
+          57.14,
+          2216106357073
+        ]
+      }
+    },
+    {
+      "sim_s": 57.205,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.172,
+      "new_stamp": 57.14,
+      "available": {
+        "map": [
+          57.2,
+          2216126863479
+        ],
+        "odom": [
+          57.14,
+          2216106357073
+        ]
+      }
+    },
+    {
+      "sim_s": 57.21,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.177,
+      "new_stamp": 57.16,
+      "available": {
+        "map": [
+          57.2,
+          2216126863479
+        ],
+        "odom": [
+          57.16,
+          2216141908877
+        ]
+      }
+    },
+    {
+      "sim_s": 57.219,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.186,
+      "new_stamp": 57.16,
+      "available": {
+        "map": [
+          57.2,
+          2216158607171
+        ],
+        "odom": [
+          57.16,
+          2216141908877
+        ]
+      }
+    },
+    {
+      "sim_s": 57.225,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.192,
+      "new_stamp": 57.16,
+      "available": {
+        "map": [
+          57.2,
+          2216158607171
+        ],
+        "odom": [
+          57.16,
+          2216141908877
+        ]
+      }
+    },
+    {
+      "sim_s": 57.229,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.196,
+      "new_stamp": 57.18,
+      "available": {
+        "map": [
+          57.2,
+          2216158607171
+        ],
+        "odom": [
+          57.18,
+          2216195096536
+        ]
+      }
+    },
+    {
+      "sim_s": 57.238,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.205,
+      "new_stamp": 57.18,
+      "available": {
+        "map": [
+          57.2,
+          2216226480960
+        ],
+        "odom": [
+          57.18,
+          2216195096536
+        ]
+      }
+    },
+    {
+      "sim_s": 57.246,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.213,
+      "new_stamp": 57.2,
+      "available": {
+        "map": [
+          57.2,
+          2216226480960
+        ],
+        "odom": [
+          57.2,
+          2216238588042
+        ]
+      }
+    },
+    {
+      "sim_s": 57.249,
+      "old_ok": false,
+      "new_ok": true,
+      "old_stamp": 57.216,
+      "new_stamp": 57.2,
+      "available": {
+        "map": [
+          57.2,
+          2216247363649
+        ],
+        "odom": [
+          57.2,
+          2216238588042
+        ]
+      }
+    }
+  ]
+}

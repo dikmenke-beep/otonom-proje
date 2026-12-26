@@ -1,0 +1,172 @@
+{
+  "checks": {
+    "ros_gazebo_clocks_synchronized": true,
+    "lidar_odom_tf_available": true,
+    "online_map_generated": true,
+    "global_and_local_costmaps_available": true,
+    "nav2_and_collision_monitor_active": true,
+    "common_world_frame_consistent": true,
+    "stationary_original_spawn_no_drive": true,
+    "no_navigation_action_or_fixture_plan_published": true,
+    "nine_cylinders_and_only_fixture_mover": true,
+    "controller_ack_and_wire_deduplication": true,
+    "stale_and_missing_input_gates": true,
+    "latency_within_500ms_envelope": true,
+    "stopping_within_approved_model": true,
+    "no_unintended_contact": true,
+    "all_processes_exited_cleanly": true
+  },
+  "stationary_pass": true,
+  "latency_and_stop": {
+    "ack": {
+      "outbound": {
+        "sim_s": 0.0040000000000000036,
+        "wall_s": 0.001563462
+      },
+      "brake": {
+        "sim_s": 0.0129999999999999,
+        "wall_s": 0.001768379
+      }
+    },
+    "command_to_first_actual_brake_sim_s": 0.014000000000000234,
+    "command_to_observed_braking_wall_s": 0.001995889,
+    "brake_to_hold_sim_s": 0.40000000000000036,
+    "braking_distance_m": 0.015959999999688362,
+    "phase4d_08_budget_m": 0.056,
+    "peak_brake_mps2": 0.19999999999513463
+  },
+  "mapped": {
+    "width": 80,
+    "height": 102,
+    "resolution": 0.05000000074505806,
+    "known_cells": 1051
+  },
+  "max_ros_gz_pose_clock_delta_s": 0.01399999999999979,
+  "max_ros_gz_stats_clock_delta_s": 0.06099999999999994,
+  "input_evidence": {
+    "fixture": true,
+    "no_actual_navigation_action": true,
+    "clock_start_s": 1.996,
+    "clock_end_s": 6.099,
+    "lifecycle": {
+      "planner_server": "active",
+      "controller_server": "active",
+      "bt_navigator": "active",
+      "collision_monitor": "active",
+      "slam_toolbox": "active",
+      "global_costmap/global_costmap": "active",
+      "local_costmap/local_costmap": "active"
+    },
+    "counts": {
+      "/tf_static": 1,
+      "/clock": 5872,
+      "/scan": 31,
+      "/odom": 305,
+      "/tf": 884,
+      "/local_costmap/costmap": 1,
+      "/local_costmap/costmap_updates": 9,
+      "/global_costmap/costmap": 1,
+      "/map": 2,
+      "/global_costmap/costmap_updates": 4
+    },
+    "frames": {
+      "/scan": "base_scan",
+      "/odom": "odom",
+      "/local_costmap/costmap": "odom",
+      "/local_costmap/costmap_updates": "odom",
+      "/global_costmap/costmap": "map",
+      "/map": "map",
+      "/global_costmap/costmap_updates": "map"
+    },
+    "nonzero_robot_commands": 0,
+    "world_pose_error_max_m": 0.004020958684754383,
+    "final_states": {
+      "3": "HELD",
+      "4": "WAITING",
+      "7": "WAITING"
+    },
+    "spawn_xy": [
+      -2.001537620504849,
+      -0.49999999996254424
+    ],
+    "final_robot_xy": [
+      -2.0039473220659074,
+      -0.49999999998740935
+    ],
+    "acknowledgements": {
+      "1": [
+        4.0,
+        3,
+        "outbound",
+        "accepted",
+        1485943198534
+      ],
+      "2": [
+        5.156,
+        3,
+        "brake",
+        "accepted",
+        1487987384715
+      ]
+    },
+    "outbound": {
+      "wall_ns": 1485941635072,
+      "sim_s": 3.996,
+      "id": 1
+    },
+    "brake": {
+      "wall_ns": 1487985616336,
+      "sim_s": 5.143,
+      "id": 2,
+      "reason": "stale_plan"
+    },
+    "duplicate_wire_rejected": true,
+    "service_full_costmap_stamp_ns": 3927000000,
+    "observed_controller_transitions": [
+      {
+        "column": 3,
+        "state": "WAITING",
+        "native_sim_s": 0.002,
+        "velocity": 0.0,
+        "wall_ns": 1478577540532
+      },
+      {
+        "column": 4,
+        "state": "WAITING",
+        "native_sim_s": 0.002,
+        "velocity": 0.0,
+        "wall_ns": 1478577603711
+      },
+      {
+        "column": 7,
+        "state": "WAITING",
+        "native_sim_s": 0.002,
+        "velocity": 0.0,
+        "wall_ns": 1478577631134
+      },
+      {
+        "column": 3,
+        "state": "MOVING",
+        "native_sim_s": 4.002,
+        "velocity": 0.0003999999997951221,
+        "wall_ns": 1485945187816
+      },
+      {
+        "column": 3,
+        "state": "BRAKING",
+        "native_sim_s": 5.157,
+        "velocity": 0.07979999999824879,
+        "wall_ns": 1487987612225
+      },
+      {
+        "column": 3,
+        "state": "HELD",
+        "native_sim_s": 5.556,
+        "velocity": 1.9512196762841438e-13,
+        "wall_ns": 1488677597982
+      }
+    ],
+    "no_real_replan_claim": true
+  },
+  "live_replanning_verified": false
+}

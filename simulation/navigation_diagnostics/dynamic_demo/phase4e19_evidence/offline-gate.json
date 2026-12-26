@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "archived_stale_preflight_defers": true,
+    "verified_fence_authorizes": true,
+    "request_not_allowed_preflight": true,
+    "unsafe_native_health_defers": true,
+    "no_navigation_proof_defers": true,
+    "no_fresh_context_defers": true,
+    "only_four_on_fresh_g5": true,
+    "no_g2": true,
+    "no_g7": true,
+    "stale_plan_blocks": true,
+    "held_does_not_restart": true,
+    "lost_native_does_not_continue_after_launch": true
+  }
+}

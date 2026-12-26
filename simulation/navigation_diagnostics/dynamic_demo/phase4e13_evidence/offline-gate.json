@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "events": [
+    [
+      "lifecycle_response_timeout",
+      {
+        "node": "slam_toolbox"
+      }
+    ],
+    [
+      "lifecycle_response",
+      {
+        "node": "slam_toolbox",
+        "state": "active"
+      }
+    ]
+  ],
+  "validated": [
+    "single_pending",
+    "detach_timeout",
+    "ignore_late_reply",
+    "requery",
+    "active_recovery",
+    "stale_answer_reject"
+  ]
+}

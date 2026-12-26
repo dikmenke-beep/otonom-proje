@@ -1,0 +1,102 @@
+{
+  "ready_for_approval": false,
+  "initial_xyz_m": [
+    1.1,
+    -1.1,
+    0.25
+  ],
+  "final_xyz_m": [
+    1.2726539786965707,
+    -1.9172067455620987,
+    0.25000341371752705
+  ],
+  "travel_m": 0.8835698876046172,
+  "end_to_end_m": 0.8352462279852606,
+  "target_error_m": 0.18501923256217628,
+  "max_z_drift_m": 7.600298775667369e-06,
+  "orientation_unchanged": false,
+  "max_orientation_deviation_deg": 31.827923014406103,
+  "contact_free_motion_sim_s": 10.0,
+  "contact_free_speed_mps": 0.07999999999990984,
+  "speed_at_last_sample_mps": 0.03330639326680613,
+  "contiguous_motion": true,
+  "stationary_hold": false,
+  "duration_sim_s": 15.0,
+  "movement_start_sim_s": 2.0,
+  "target_reached": false,
+  "last_moving_sample_sim_s": 17.0,
+  "average_speed_mps": 0.05890465917364115,
+  "max_step_m": 7.999999999990983e-05,
+  "orientation_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "stationary_hold_sim_s": 0.0,
+  "physics_steps": 17000,
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "other_stationary_cylinders": 8,
+  "max_physics_bounds_error_vs_upright_m": 0.05656879463234188,
+  "max_physics_bounds_center_error_m": 7.999999999990983e-05,
+  "pause_sim_s": 6,
+  "pause_wall_s": 3.005865963999895,
+  "robot_max_horizontal_drift_m": 0.010047946731940038,
+  "robot_min_center_separation_m": 0.7393995442344174,
+  "column_contacts": {
+    "world/default/model/turtlebot3_world/link/symbol/collision/right_hand": {
+      "records": 4997,
+      "first_sim_s": 12.001,
+      "last_sim_s": 17.0
+    },
+    "world/default/model/ground_plane/link/link/collision/collision": {
+      "records": 153,
+      "first_sim_s": 15.976,
+      "last_sim_s": 16.128
+    }
+  },
+  "robot_ground_contact_records": 30361,
+  "unexpected_robot_contact_records": 0,
+  "static_control_collision_samples": 3200,
+  "lidar": {
+    "before": {
+      "scan_count": 4,
+      "initial": {
+        "measured_m": 0.6873786449432373,
+        "expected_m": 0.6885148689623948,
+        "beam_indices": [
+          41
+        ]
+      },
+      "displaced": {
+        "measured_m": 1.1089006066322327,
+        "expected_m": 0.698750092280251,
+        "beam_indices": [
+          341
+        ]
+      }
+    },
+    "after": {
+      "scan_count": 11,
+      "initial": {
+        "measured_m": 2.494704246520996,
+        "expected_m": 0.6952089358357085,
+        "beam_indices": [
+          40,
+          41
+        ]
+      },
+      "displaced": {
+        "measured_m": 0.7182309031486511,
+        "expected_m": 0.7180006129201755,
+        "beam_indices": [
+          341,
+          342,
+          343,
+          344
+        ]
+      }
+    }
+  }
+}

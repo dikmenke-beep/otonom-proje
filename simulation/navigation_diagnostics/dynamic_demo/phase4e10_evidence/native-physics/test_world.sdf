@@ -1,0 +1,578 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.8">
+  <world name="default">
+    <physics type="ode">
+      <real_time_update_rate>1000.0</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <ode>
+        <solver>
+          <type>quick</type>
+          <iters>150</iters>
+          <precon_iters>0</precon_iters>
+          <sor>1.400000</sor>
+          <use_dynamic_moi_rescaling>1</use_dynamic_moi_rescaling>
+        </solver>
+        <constraints>
+          <cfm>0.00001</cfm>
+          <erp>0.2</erp>
+          <contact_max_correcting_vel>2000.000000</contact_max_correcting_vel>
+          <contact_surface_layer>0.01000</contact_surface_layer>
+        </constraints>
+      </ode>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics">
+    </plugin>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands">
+    </plugin>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster">
+    </plugin>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu">
+    </plugin>
+    <include>
+      <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Ground Plane</uri>
+    </include>
+    <include>
+      <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Sun</uri>
+    </include>
+    <model name="dynamic_column_3">
+      <static>false</static>
+      <pose>1.1 -1.1 0.002 0 0 0</pose>
+      <link name="column_link">
+        <collision name="three_one_collision">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="three_one">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+      <inertial><pose>0 0 0.25 0 0 0</pose><mass>1</mass><inertia><ixx>0.0264583333</ixx><iyy>0.0264583333</iyy><izz>0.01125</izz></inertia></inertial></link>
+    <joint name="travel_joint" type="prismatic"><parent>world</parent><child>column_link</child><axis><xyz>-0.167253261919243 -0.98591396499764283 0</xyz><dynamics><damping>25.0</damping></dynamics><limit><lower>0</lower><upper>1.156001760562016</upper><effort>10</effort><velocity>0.1</velocity></limit></axis></joint></model>
+    <model name="dynamic_column_4">
+      <static>false</static>
+      <pose>0.0 1.1 0.002 0 0 0</pose>
+      <link name="column_link">
+        <collision name="two_three_collision">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="two_three">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+      <inertial><pose>0 0 0.25 0 0 0</pose><mass>1</mass><inertia><ixx>0.0264583333</ixx><iyy>0.0264583333</iyy><izz>0.01125</izz></inertia></inertial></link>
+    <joint name="travel_joint" type="prismatic"><parent>world</parent><child>column_link</child><axis><xyz>0.70371780418162611 0.71047959300587282 0</xyz><dynamics><damping>25.0</damping></dynamics><limit><lower>-0.02</lower><upper>0.8333942279116565</upper><effort>10</effort><velocity>0.1</velocity></limit></axis></joint></model>
+    <model name="dynamic_column_7">
+      <static>false</static>
+      <pose>-1.1 1.1 0.002 0 0 0</pose>
+      <link name="column_link">
+        <collision name="one_three_collision">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="one_three">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+      <inertial><pose>0 0 0.25 0 0 0</pose><mass>1</mass><inertia><ixx>0.0264583333</ixx><iyy>0.0264583333</iyy><izz>0.01125</izz></inertia></inertial></link>
+    <joint name="travel_joint" type="prismatic"><parent>world</parent><child>column_link</child><axis><xyz>0 -1 0</xyz><dynamics><damping>25.0</damping></dynamics><limit><lower>0</lower><upper>0.5700000000000001</upper><effort>10</effort><velocity>0.1</velocity></limit></axis></joint></model>
+    <model name="turtlebot3_world">
+      <static>1</static>
+      <link name="symbol">
+        <collision name="one_one">
+          <pose>-1.1 -1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="one_one">
+          <pose>-1.1 -1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="one_two">
+          <pose>-1.1 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="one_two">
+          <pose>-1.1 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="two_one">
+          <pose>0 -1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="two_one">
+          <pose>0 -1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="two_two">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="two_two">
+          <pose>0 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="three_two">
+          <pose>1.1 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="three_two">
+          <pose>1.1 0 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="three_three">
+          <pose>1.1 1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="three_three">
+          <pose>1.1 1.1 0.25 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.5</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="head">
+          <pose>3.5 0 -0.5 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.8 0.8 0.8</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="head">
+          <pose>3.5 0 -0.5 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.8 0.8 0.8</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="left_hand">
+          <pose>1.8 2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="left_hand">
+          <pose>1.8 2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="right_hand">
+          <pose>1.8 -2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="right_hand">
+          <pose>1.8 -2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="left_foot">
+          <pose>-1.8 2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="left_foot">
+          <pose>-1.8 2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="right_foot">
+          <pose>-1.8 -2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="right_foot">
+          <pose>-1.8 -2.7 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/hexagon.dae</uri>
+              <scale>0.55 0.55 0.55</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+        <collision name="body">
+          <pose>0 0 -0.3 0 0 -1.5708</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/wall.dae</uri>
+              <scale>0.25 0.25 0.25</scale>
+            </mesh>
+          </geometry>
+          <max_contacts>10</max_contacts>
+          <surface>
+            <bounce />
+            <friction>
+              <ode />
+            </friction>
+            <contact>
+              <ode />
+            </contact>
+          </surface>
+        </collision>
+        <visual name="body">
+          <pose>0 0 -0.3 0 0 -1.5708</pose>
+          <geometry>
+            <mesh>
+              <uri>model://turtlebot3_world/meshes/wall.dae</uri>
+              <scale>0.25 0.25 0.25</scale>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0 0 0 1</ambient>
+            <diffuse>0 0 0 1</diffuse>
+            <specular>0 0 0 1</specular>
+            <emissive>0 0 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+  <include><uri>/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger</uri><name>burger</name><pose>-2.0 -0.5 0.01 0 0 0</pose></include><plugin filename="libcolumn_motion.so" name="dynamic_demo::ColumnCoordinator"><request_path>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/request</request_path><reply_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/commands.csv</reply_log><synthetic_observation>false</synthetic_observation><observation_path>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/observation</observation_path><safety_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/safety.csv</safety_log><column><number>3</number><model>dynamic_column_3</model><collision>three_one_collision</collision><target_x>0.91</target_x><target_y>-2.22</target_y><speed>0.08</speed><pose_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/poses.csv</pose_log><contact_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/contacts.csv</contact_log><bounds_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/bounds-3.csv</bounds_log><tracking_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/tracking-3.csv</tracking_log><event_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/events-3.csv</event_log></column><column><number>4</number><model>dynamic_column_4</model><collision>two_three_collision</collision><target_x>0.5724</target_x><target_y>1.6779</target_y><speed>0.1</speed><pose_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/poses.csv</pose_log><contact_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/contacts.csv</contact_log><bounds_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/bounds-4.csv</bounds_log><tracking_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/tracking-4.csv</tracking_log><event_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/events-4.csv</event_log></column><column><number>7</number><model>dynamic_column_7</model><collision>one_three_collision</collision><target_x>-1.1</target_x><target_y>0.55</target_y><speed>0.08</speed><pose_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/poses.csv</pose_log><contact_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/contacts.csv</contact_log><bounds_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/bounds-7.csv</bounds_log><tracking_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/tracking-7.csv</tracking_log><event_log>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/events-7.csv</event_log></column><status_path>/home/rosuser/navigation_diagnostics/dynamic_demo/phase4e10_evidence/native-physics/native-status.json</status_path></plugin><model name="test_block"><static>true</static>
+      <pose>1.0 -1.7 0.25 0 0 0</pose><link name="link"><collision name="box">
+      <geometry><box><size>0.12 0.12 0.40</size></box></geometry>
+      </collision></link></model></world>
+</sdf>

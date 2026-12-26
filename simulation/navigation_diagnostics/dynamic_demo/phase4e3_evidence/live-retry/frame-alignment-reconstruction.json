@@ -1,0 +1,20 @@
+[
+  {
+    "sim_s": 21.274,
+    "causal_tf_s": 21.22,
+    "comparison_is_reconstruction": true,
+    "same_tick_position_discrepancy_m": 0.01118614178559031,
+    "mixed_tick_position_discrepancy_m": 0.007091665719719699,
+    "same_tick_yaw_discrepancy_deg": 0.012571573777477908,
+    "mixed_tick_yaw_discrepancy_deg": 1.6891039636281056
+  },
+  {
+    "sim_s": 21.328,
+    "causal_tf_s": 21.24,
+    "comparison_is_reconstruction": true,
+    "same_tick_position_discrepancy_m": 0.011096999186454634,
+    "mixed_tick_position_discrepancy_m": 0.005382702301838029,
+    "same_tick_yaw_discrepancy_deg": 0.012575071485129223,
+    "mixed_tick_yaw_discrepancy_deg": 2.7605265760112543
+  }
+]

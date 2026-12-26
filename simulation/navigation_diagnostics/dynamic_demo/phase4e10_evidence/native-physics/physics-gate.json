@@ -1,0 +1,133 @@
+{
+  "passed": false,
+  "failed_gate": "initial_lease_open",
+  "commands": [
+    {
+      "id": "9999",
+      "sim_s": "0",
+      "column": "3",
+      "action": "outbound",
+      "result": "obsolete"
+    },
+    {
+      "id": "1",
+      "sim_s": "0.002",
+      "column": "3",
+      "action": "open",
+      "result": "stale_request"
+    }
+  ],
+  "first_native_status": {
+    "boot": "10252917556510-2271857323-2251890125",
+    "epoch": 1,
+    "sequence": 2,
+    "sample_wall_ns": 10254389365127,
+    "sim_s": 0.002,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 0,
+    "result": "obsolete",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  },
+  "final_native_status": {
+    "boot": "10252917556510-2271857323-2251890125",
+    "epoch": 1,
+    "sequence": 3560,
+    "sample_wall_ns": 10262337017769,
+    "sim_s": 3.56,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 1,
+    "result": "stale_request",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  },
+  "fixture_open_command": {
+    "kind": "sent",
+    "op": "open",
+    "id": 1,
+    "epoch": 1,
+    "wall_ns": 10254393764977,
+    "sim_s": 0.002
+  },
+  "motion": {
+    "3": {
+      "peak_joint_mps": 0.0,
+      "states": [
+        "WAITING"
+      ]
+    },
+    "4": {
+      "peak_joint_mps": 0.0,
+      "states": [
+        "WAITING"
+      ]
+    },
+    "7": {
+      "peak_joint_mps": 0.0,
+      "states": [
+        "WAITING"
+      ]
+    }
+  },
+  "unintended_contacts": 0,
+  "minimum_separation_center_m": {
+    "3": 3.157530683418025,
+    "4": 2.561249697079228,
+    "7": 1.8357559763905413
+  },
+  "nominal_surface_clearance_m": {
+    "3": 2.857530683418025,
+    "4": 2.261249697079228,
+    "7": 1.5357559763905413
+  },
+  "observed_rtf": 0.4476793539261476,
+  "native_status_interval_wall_s": 7.947652642,
+  "simulator_exit": 0,
+  "limitation": "The decision log omits native wall comparison inputs; exact stale_request predicate is unverified."
+}

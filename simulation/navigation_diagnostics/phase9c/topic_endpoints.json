@@ -1,0 +1,44 @@
+{
+  "/plan": [
+    {
+      "node": "planner_server",
+      "type": "nav_msgs/msg/Path",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/odom": [
+    {
+      "node": "ros_gz_bridge",
+      "type": "nav_msgs/msg/Odometry",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ],
+  "/tf": [
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "slam_toolbox",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "ros_gz_bridge",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    {
+      "node": "robot_state_publisher",
+      "type": "tf2_msgs/msg/TFMessage",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    }
+  ]
+}

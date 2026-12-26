@@ -1,0 +1,67 @@
+{
+  "nominal": {
+    "options": {
+      "3": 1550,
+      "4": 749,
+      "4_return": 3693,
+      "7": 1806
+    },
+    "earliest_pair_count": 1160950,
+    "return_seven_pair_count": 0,
+    "complete_count": 0,
+    "best_safety": null,
+    "lower_deviation_witness": null
+  },
+  "varied_0ms": {
+    "options": {
+      "3": 1432,
+      "4": 650,
+      "4_return": 3060,
+      "7": 1654
+    },
+    "earliest_pair_count": 930800,
+    "return_seven_pair_count": 0,
+    "complete_count": 0,
+    "best_safety": null,
+    "lower_deviation_witness": null
+  },
+  "varied_100ms": {
+    "options": {
+      "3": 1412,
+      "4": 631,
+      "4_return": 3009,
+      "7": 1630
+    },
+    "earliest_pair_count": 890972,
+    "return_seven_pair_count": 0,
+    "complete_count": 0,
+    "best_safety": null,
+    "lower_deviation_witness": null
+  },
+  "varied_250ms": {
+    "options": {
+      "3": 1274,
+      "4": 524,
+      "4_return": 2538,
+      "7": 1281
+    },
+    "earliest_pair_count": 667576,
+    "return_seven_pair_count": 0,
+    "complete_count": 0,
+    "best_safety": null,
+    "lower_deviation_witness": null
+  },
+  "varied_500ms": {
+    "options": {
+      "3": 1063,
+      "4": 351,
+      "4_return": 1976,
+      "7": 665
+    },
+    "earliest_pair_count": 373113,
+    "return_seven_pair_count": 0,
+    "complete_count": 0,
+    "best_safety": null,
+    "lower_deviation_witness": null
+  }
+}

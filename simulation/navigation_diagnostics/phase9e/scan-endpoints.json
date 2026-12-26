@@ -1,0 +1,8 @@
+[
+  {
+    "node": "ros_gz_bridge",
+    "type": "sensor_msgs/msg/LaserScan",
+    "reliability": "RELIABLE",
+    "durability": "VOLATILE"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "fail_closed_abort_age_wall_s": 0.804409968,
+  "maximum_clock_receipt_gap_wall_s": 2.857238248,
+  "maximum_heartbeat_gap_wall_s": 0.811233503,
+  "maximum_callback_gap_wall_s": 0.780752111,
+  "maximum_tf_insert_wall_s": 0.002767126,
+  "accepted_frames_after_registration": 1268,
+  "max_stationary_registered_position_m": 0.0004570459689983153,
+  "max_stationary_registered_yaw_rad": 1.4727292587049674e-09,
+  "check_counts": {
+    "missing_ros_topic": 2253,
+    "ok": 18599,
+    "stale_native_data": 1,
+    "stale_ros_clock": 5,
+    "stale_native_bracket": 18
+  },
+  "action_count": 0
+}

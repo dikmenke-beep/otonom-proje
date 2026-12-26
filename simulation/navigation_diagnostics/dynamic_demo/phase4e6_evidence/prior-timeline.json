@@ -1,0 +1,141 @@
+{
+  "last": {
+    "pose_source_sim_s": 17.838,
+    "pose_receipt_wall_ns": 554624742345,
+    "odom_source_sim_s": 17.84,
+    "odom_receipt_wall_ns": 554666767379,
+    "transform_source_sim_s": 17.82,
+    "clock_source_sim_s": 17.841,
+    "clock_receipt_wall_ns": 554674830525,
+    "validated_wall_ns": 554675891287
+  },
+  "termination_wall_ns": 555480301255,
+  "heartbeat": {
+    "wall_ns": 555466027278,
+    "sim_s": 17.851,
+    "last_valid": {
+      "pose_source_sim_s": 17.838,
+      "pose_receipt_wall_ns": 554624742345,
+      "odom_source_sim_s": 17.84,
+      "odom_receipt_wall_ns": 554666767379,
+      "transform_source_sim_s": 17.82,
+      "clock_source_sim_s": 17.841,
+      "clock_receipt_wall_ns": 554674830525,
+      "validated_wall_ns": 554675891287
+    },
+    "context_ok": false,
+    "reason": "stale_ros_clock",
+    "scan_receipt_ns": 554619121236,
+    "scan_count": 90,
+    "clock_receipt_ns": 554685174198,
+    "states": {
+      "3": "WAITING",
+      "4": "WAITING",
+      "7": "WAITING"
+    },
+    "tf_max_processing_ns": 2767126,
+    "tf_rejected": 0,
+    "tf_duplicates": 2032,
+    "max_loop_delay_ns": 353003641
+  },
+  "clock": [
+    {
+      "source_sim_s": 17.749,
+      "callback_wall_ns": 554386744794
+    },
+    {
+      "source_sim_s": 17.791,
+      "callback_wall_ns": 554487576425
+    },
+    {
+      "source_sim_s": 17.84,
+      "callback_wall_ns": 554673391234
+    },
+    {
+      "source_sim_s": 17.85,
+      "callback_wall_ns": 554684459184
+    }
+  ],
+  "max_local_clock_gap_wall_s": 0.185814809,
+  "corresponding_source_step_sim_s": 0.04899999999999949,
+  "terminal_invalid_interval_wall_s": 0.804409968,
+  "events": [
+    {
+      "wall_ns": 555466027278,
+      "sim_s": 17.851,
+      "result": "stale_ros_clock",
+      "valid": false,
+      "advanced": false,
+      "loop_delay_ns": 712241,
+      "last_valid_wall_ns": 554675891287,
+      "detail": {}
+    },
+    {
+      "wall_ns": 555467964083,
+      "sim_s": 17.851,
+      "result": "stale_ros_clock",
+      "valid": false,
+      "advanced": false,
+      "loop_delay_ns": 780752111,
+      "last_valid_wall_ns": 554675891287,
+      "detail": {}
+    },
+    {
+      "wall_ns": 555471139928,
+      "sim_s": 17.851,
+      "result": "stale_ros_clock",
+      "valid": false,
+      "advanced": false,
+      "loop_delay_ns": 1590624,
+      "last_valid_wall_ns": 554675891287,
+      "detail": {}
+    },
+    {
+      "wall_ns": 555471722191,
+      "sim_s": 17.852,
+      "result": "stale_native_bracket",
+      "valid": false,
+      "advanced": false,
+      "loop_delay_ns": 3152644,
+      "last_valid_wall_ns": 554675891287,
+      "detail": {
+        "tf_edges": {
+          "odom": [
+            17.84,
+            554677626678
+          ],
+          "map": [
+            18.0,
+            554675377239
+          ]
+        },
+        "pose_sim_s": 17.852,
+        "odom_sim_s": 17.84
+      }
+    },
+    {
+      "wall_ns": 555476959813,
+      "sim_s": 17.852,
+      "result": "stale_native_bracket",
+      "valid": false,
+      "advanced": false,
+      "loop_delay_ns": 593932,
+      "last_valid_wall_ns": 554675891287,
+      "detail": {
+        "tf_edges": {
+          "odom": [
+            17.84,
+            554677626678
+          ],
+          "map": [
+            18.0,
+            554675377239
+          ]
+        },
+        "pose_sim_s": 17.852,
+        "odom_sim_s": 17.84
+      }
+    }
+  ],
+  "limitation": "Archived indices timestamp callback entry rather than DDS publication or delivery. Native middleware and host scheduler traces are unavailable."
+}

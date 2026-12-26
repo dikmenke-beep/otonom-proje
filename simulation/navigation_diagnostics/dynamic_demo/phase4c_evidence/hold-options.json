@@ -1,0 +1,42 @@
+{
+  "3_outbound": {
+    "baseline_stage": "3",
+    "sim_s": 75.45048034734906,
+    "position_xy": [
+      -0.026645684702704238,
+      -1.8897261799985996
+    ],
+    "center_distance_to_full_sweep_m": 0.9786914345249383,
+    "hold_until_settled_s": 14.745000000000001
+  },
+  "4_outbound": {
+    "baseline_stage": "5",
+    "sim_s": 128.14609339851785,
+    "position_xy": [
+      1.7296568688400333,
+      1.069040842485137
+    ],
+    "center_distance_to_full_sweep_m": 1.3076513175984723,
+    "hold_until_settled_s": 10.712000000000003
+  },
+  "4_return": {
+    "baseline_stage": "7",
+    "sim_s": 174.21131031065588,
+    "position_xy": [
+      -0.45926153680924353,
+      1.67861724415993
+    ],
+    "center_distance_to_full_sweep_m": 0.7334792062773328,
+    "hold_until_settled_s": 10.711999999999996
+  },
+  "7_outbound": {
+    "baseline_stage": "7",
+    "sim_s": 174.21131031065588,
+    "position_xy": [
+      -0.45926153680924353,
+      1.67861724415993
+    ],
+    "center_distance_to_full_sweep_m": 0.6121766507112928,
+    "hold_until_settled_s": 7.227999999999994
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "unchanged_accepted_registration": true,
+    "unchanged_native_suspension_gate": true,
+    "captured_outage_still_rejects": true,
+    "captured_stale_clock": true,
+    "just_under_limit_valid": true,
+    "invalid_does_not_refresh": true,
+    "repeated_observation_does_not_refresh": true,
+    "delayed_native_rejected": true,
+    "delayed_tf_rejected": true,
+    "stale_heartbeat_rejected": true,
+    "blocked_serialization_does_not_block_producer": true
+  },
+  "blocked_writer_enqueue_wall_s": 0.00030369099999916216
+}

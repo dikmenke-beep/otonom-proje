@@ -1,0 +1,197 @@
+{
+  "count": 2492,
+  "milestones": [
+    {
+      "sim_s": 20.34,
+      "position_delta_xy_m": [
+        0.011489220299981007,
+        -5.973388450541961e-12
+      ],
+      "position_error_m": 0.011489220299981007,
+      "yaw_error_rad": 2.014905761052304e-08
+    },
+    {
+      "sim_s": 30.0,
+      "position_delta_xy_m": [
+        0.010446529055935683,
+        0.0029025651398644214
+      ],
+      "position_error_m": 0.01084227161196696,
+      "yaw_error_rad": 0.009754320742965783
+    },
+    {
+      "sim_s": 37.8,
+      "position_delta_xy_m": [
+        0.020085527186279872,
+        0.0028998351670634914
+      ],
+      "position_error_m": 0.020293778513301212,
+      "yaw_error_rad": 0.009763902984621764
+    },
+    {
+      "sim_s": 43.0,
+      "position_delta_xy_m": [
+        0.02102812866948711,
+        0.007648354248790845
+      ],
+      "position_error_m": 0.022375869101679664,
+      "yaw_error_rad": 0.009762079522399852
+    },
+    {
+      "sim_s": 48.0,
+      "position_delta_xy_m": [
+        0.020656217750477962,
+        0.012314441319502878
+      ],
+      "position_error_m": 0.024048384493903965,
+      "yaw_error_rad": 0.009759136040075445
+    },
+    {
+      "sim_s": 49.0,
+      "position_delta_xy_m": [
+        0.020809081333286072,
+        0.01320852895786917
+      ],
+      "position_error_m": 0.02464717231582932,
+      "yaw_error_rad": 0.009759772117717058
+    },
+    {
+      "sim_s": 49.6,
+      "position_delta_xy_m": [
+        0.020944388779460796,
+        0.01364355523827121
+      ],
+      "position_error_m": 0.024996280140952194,
+      "yaw_error_rad": 0.00976013044552071
+    },
+    {
+      "sim_s": 49.62,
+      "position_delta_xy_m": [
+        0.020947935881474894,
+        0.013654118582725472
+      ],
+      "position_error_m": 0.025005018935515974,
+      "yaw_error_rad": 0.009760130366241793
+    },
+    {
+      "sim_s": 49.84,
+      "position_delta_xy_m": [
+        0.020985240975978134,
+        0.013781254433955059
+      ],
+      "position_error_m": 0.025105842200437684,
+      "yaw_error_rad": 0.009760310299957331
+    }
+  ],
+  "over_position_limit": [
+    {
+      "sim_s": 49.62,
+      "position_delta_xy_m": [
+        0.020947935881474894,
+        0.013654118582725472
+      ],
+      "position_error_m": 0.025005018935515974,
+      "yaw_error_rad": 0.009760130366241793
+    },
+    {
+      "sim_s": 49.64,
+      "position_delta_xy_m": [
+        0.020951483022477776,
+        0.013664681926150557
+      ],
+      "position_error_m": 0.02501375967310872,
+      "yaw_error_rad": 0.009760130301393832
+    },
+    {
+      "sim_s": 49.66,
+      "position_delta_xy_m": [
+        0.02095503019536568,
+        0.013675245268725433
+      ],
+      "position_error_m": 0.025022502345858313,
+      "yaw_error_rad": 0.009760130248353205
+    },
+    {
+      "sim_s": 49.68,
+      "position_delta_xy_m": [
+        0.020958577394334904,
+        0.013685808610616634
+      ],
+      "position_error_m": 0.025031246946981178,
+      "yaw_error_rad": 0.009760130204969297
+    },
+    {
+      "sim_s": 49.7,
+      "position_delta_xy_m": [
+        0.0209625414585059,
+        0.013697606419787345
+      ],
+      "position_error_m": 0.025041017671631843,
+      "yaw_error_rad": 0.009760128121069411
+    },
+    {
+      "sim_s": 49.72,
+      "position_delta_xy_m": [
+        0.020966975522284603,
+        0.013710810593186018
+      ],
+      "position_error_m": 0.025051953809519602,
+      "yaw_error_rad": 0.009760128091939768
+    },
+    {
+      "sim_s": 49.74,
+      "position_delta_xy_m": [
+        0.020971409600703206,
+        0.01372401476609042
+      ],
+      "position_error_m": 0.02506289292839784,
+      "yaw_error_rad": 0.00976012806812715
+    },
+    {
+      "sim_s": 49.76,
+      "position_delta_xy_m": [
+        0.020975843691096813,
+        0.013737218938592921
+      ],
+      "position_error_m": 0.025073835022193194,
+      "yaw_error_rad": 0.00976012804864701
+    },
+    {
+      "sim_s": 49.78,
+      "position_delta_xy_m": [
+        0.020980277791288166,
+        0.013750423110769683
+      ],
+      "position_error_m": 0.025084780085239105,
+      "yaw_error_rad": 0.009760128032717752
+    },
+    {
+      "sim_s": 49.8,
+      "position_delta_xy_m": [
+        0.020984711899490804,
+        0.013763627282677326
+      ],
+      "position_error_m": 0.025095728112192534,
+      "yaw_error_rad": 0.009760128019682845
+    },
+    {
+      "sim_s": 49.82,
+      "position_delta_xy_m": [
+        0.020986226451323656,
+        0.013773385918710801
+      ],
+      "position_error_m": 0.02510234770558279,
+      "yaw_error_rad": 0.009760188405373182
+    },
+    {
+      "sim_s": 49.84,
+      "position_delta_xy_m": [
+        0.020985240975978134,
+        0.013781254433955059
+      ],
+      "position_error_m": 0.025105842200437684,
+      "yaw_error_rad": 0.009760310299957331
+    }
+  ],
+  "statement": "Direct archive reconstruction compares physics pose and odom TF at the same published simulation tick using the unchanged spawn alignment. It does not identify the physical source of accumulating odometry error."
+}

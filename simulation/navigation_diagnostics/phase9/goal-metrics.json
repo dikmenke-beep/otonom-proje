@@ -1,0 +1,62 @@
+{
+  "1": {
+    "navigator_outcome": "succeeded",
+    "max_scan_wall_gap_s": 0.816733833,
+    "warnings": [
+      "[controller_server-1] [WARN] [1795450922.596708399] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.",
+      "[controller_server-1] [WARN] [1795450922.596722363] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once."
+    ],
+    "navigator_wall_s": 156.155190784,
+    "native_rtf": 0.3325886209345682,
+    "native_sampled_duration_sim_s": 51.693,
+    "status": 4,
+    "error": 0,
+    "wall_s": 156.2,
+    "sim_s": 51.9,
+    "xy_error_m": 0.07841161137439029
+  },
+  "2": {
+    "navigator_outcome": "succeeded",
+    "max_scan_wall_gap_s": 0.804647856,
+    "warnings": [],
+    "navigator_wall_s": 59.954759936,
+    "native_rtf": 0.3352323532662561,
+    "native_sampled_duration_sim_s": 19.939,
+    "status": 4,
+    "error": 0,
+    "wall_s": 60.0,
+    "sim_s": 20.1,
+    "xy_error_m": 0.07631650597298138
+  },
+  "3": {
+    "navigator_outcome": "succeeded",
+    "max_scan_wall_gap_s": 0.882363122,
+    "warnings": [],
+    "navigator_wall_s": 63.845133568,
+    "native_rtf": 0.3420104591689149,
+    "native_sampled_duration_sim_s": 21.663,
+    "status": 4,
+    "error": 0,
+    "wall_s": 63.8,
+    "sim_s": 21.8,
+    "xy_error_m": 0.07438987983218164
+  },
+  "4": {
+    "navigator_outcome": "failed",
+    "max_scan_wall_gap_s": 1.169235008,
+    "warnings": [
+      "[controller_server-1] [ERROR] [1795451246.473121100] [controller_server]: Failed to make progress",
+      "[controller_server-1] [WARN] [1795451246.473586137] [controller_server]: [follow_path] [ActionServer] Aborting handle.",
+      "[bt_navigator-4] [WARN] [1795451246.498777578] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.",
+      "[bt_navigator-4] [ERROR] [1795451246.502888337] [bt_navigator]: Goal failed"
+    ],
+    "navigator_wall_s": 43.946932736,
+    "native_rtf": 0.34217882962440466,
+    "native_sampled_duration_sim_s": 14.862,
+    "status": 6,
+    "error": 105,
+    "wall_s": 44.0,
+    "sim_s": 15.0,
+    "xy_error_m": 3.3170740943404176
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "failed_gate": "Unverified native command mailbox",
+  "mission_authorized": true,
+  "goal_events": false,
+  "last_mailbox": [
+    "46011865473838-2581100326-1386697807",
+    "1",
+    "8",
+    "renew",
+    "0",
+    "46053491222383",
+    "23.301000000"
+  ],
+  "last_ack": {
+    "id": "8",
+    "sim_s": "23.317",
+    "column": "0",
+    "action": "renew",
+    "result": "renewed"
+  },
+  "heartbeat_sim_s": 23.28,
+  "ack_minus_heartbeat_sim_ms": 36.999999999999034,
+  "native_lead_limit_sim_ms": 15.0,
+  "last_poll": {
+    "poll_wall_ns": "46053502258562",
+    "native_wall_ns": "",
+    "sequence": "",
+    "warmed": "1"
+  },
+  "final_native": {
+    "boot": "46011865473838-2581100326-1386697807",
+    "epoch": 2,
+    "sequence": 23600,
+    "sample_wall_ns": 46054070243121,
+    "sim_s": 23.6,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 8,
+    "result": "renewed",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  },
+  "clock_receipt_age_ms": 50.29806,
+  "odom_receipt_age_ms": 78.750555,
+  "raw_native_snapshot_at_rejection_logged": false
+}

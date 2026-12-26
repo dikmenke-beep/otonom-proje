@@ -1,0 +1,55 @@
+{
+  "watchdog_age_wall_s": 0.619712225,
+  "heartbeat_age_wall_ms": 20.165524,
+  "clock_callback_age_at_heartbeat_ms": 10.544256,
+  "matched_invalid_counts": {
+    "ok": 1,
+    "stale_native_bracket": 99,
+    "no_fresh_common_tf_stamp": 5
+  },
+  "last_frame": {
+    "wall_ns": 948430297482,
+    "sim_s": 7.857,
+    "result": "stale_native_bracket",
+    "valid": false,
+    "advanced": false,
+    "loop_delay_ns": 2731191,
+    "last_valid_wall_ns": 947814748085,
+    "detail": {
+      "tf_edges": {
+        "odom": [
+          7.78,
+          948423177725
+        ],
+        "map": [
+          7.8,
+          947273707469
+        ]
+      },
+      "pose_sim_s": 7.857,
+      "odom_sim_s": 7.86
+    }
+  },
+  "dds_near_abort": {
+    "/clock": {
+      "count": 3,
+      "sampled_callback_gap_ms": 207.081165,
+      "observed_dds_delay_max_ms": 0.698189
+    },
+    "/tf": {
+      "count": 32,
+      "sampled_callback_gap_ms": 38.113995,
+      "observed_dds_delay_max_ms": 54.321017
+    },
+    "/odom": {
+      "count": 7,
+      "sampled_callback_gap_ms": 127.57559,
+      "observed_dds_delay_max_ms": 1.723355
+    },
+    "/scan": {
+      "count": 1,
+      "sampled_callback_gap_ms": null,
+      "observed_dds_delay_max_ms": 0.027524
+    }
+  }
+}

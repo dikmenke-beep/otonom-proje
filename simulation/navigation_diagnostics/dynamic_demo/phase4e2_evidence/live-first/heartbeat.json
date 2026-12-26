@@ -1,0 +1,1 @@
+{"wall_ns": 2216262625557, "sim_s": 57.249, "context_ok": false, "reason": "missing_time_aligned_tf", "scan_receipt_ns": 2216193748115, "scan_count": 284, "clock_receipt_ns": 2216244492581, "states": {"3": "HELD", "4": "WAITING", "7": "WAITING"}}

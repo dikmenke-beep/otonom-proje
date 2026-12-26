@@ -1,0 +1,236 @@
+{
+  "goals": {
+    "1": {
+      "status": "SUCCEEDED",
+      "kind": "result",
+      "sim_s": 39.003,
+      "uuid": "49336855f6b4497eb080338575bdf4ae",
+      "stage": 1,
+      "target_map": [
+        0.8999999999999895,
+        -1.150000000000023
+      ],
+      "accepted_s": 21.32,
+      "action_status": 4,
+      "error_code": 0
+    },
+    "2": {
+      "status": "SUCCEEDED",
+      "kind": "result",
+      "sim_s": 52.25,
+      "uuid": "7210d052d267458e816cb2b806d10419",
+      "stage": 2,
+      "target_map": [
+        1.9999999999999831,
+        -1.4000000000000512
+      ],
+      "accepted_s": 39.006,
+      "action_status": 4,
+      "error_code": 0
+    },
+    "3": {
+      "status": "FAILED",
+      "kind": "result",
+      "sim_s": 57.352,
+      "uuid": "6417c8fbe2564fcb805ef4b7c440730f",
+      "stage": 3,
+      "target_map": [
+        3.6500000000000035,
+        -0.6000000000000936
+      ],
+      "accepted_s": 52.254,
+      "action_status": null,
+      "error_code": null
+    },
+    "4": {
+      "status": "UNVERIFIED"
+    },
+    "5": {
+      "status": "UNVERIFIED"
+    },
+    "6": {
+      "status": "UNVERIFIED"
+    },
+    "7": {
+      "status": "UNVERIFIED"
+    },
+    "8": {
+      "status": "UNVERIFIED"
+    }
+  },
+  "obstacles": {
+    "3": {
+      "events": [
+        {
+          "sim_s": "39.033000000000001",
+          "state": "MOVING",
+          "reason": "outbound"
+        },
+        {
+          "sim_s": "39.143000000000001",
+          "state": "BRAKING",
+          "reason": "explicit_brake"
+        },
+        {
+          "sim_s": "39.253999999999998",
+          "state": "HELD",
+          "reason": "brake_complete"
+        }
+      ],
+      "target": [
+        0.91,
+        -2.22
+      ],
+      "min_center_motion_m": 2.2967595596464343,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 1.1335817605620755,
+      "final_xy": [
+        1.0995952471061654,
+        -1.102385911795236
+      ]
+    },
+    "4": {
+      "events": [],
+      "target": [
+        0.5724,
+        1.6779
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.8133942279116565,
+      "final_xy": [
+        0.0,
+        1.1
+      ]
+    },
+    "7": {
+      "events": [],
+      "target": [
+        -1.1,
+        0.55
+      ],
+      "min_center_motion_m": null,
+      "min_center_parked_m": null,
+      "endpoint_error_m": 0.55,
+      "final_xy": [
+        -1.1,
+        1.1
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "1",
+      "sim_s": "39.033000000000001",
+      "column": "3",
+      "action": "outbound",
+      "result": "accepted"
+    },
+    {
+      "id": "2",
+      "sim_s": "39.143000000000001",
+      "column": "3",
+      "action": "brake",
+      "result": "accepted"
+    }
+  ],
+  "final_7_8_gap_m": 0.8,
+  "travel_m_during_recorded_action_window": 3.105503589123047,
+  "action_window_sim_s": 36.032,
+  "unintended_contacts": 0,
+  "first_unintended_contact": null,
+  "collision_cylinders": 9,
+  "visual_cylinders": 9,
+  "selected_events": [
+    {
+      "kind": "command_write",
+      "sim_s": 39.032,
+      "wall_ns": 2166981956827,
+      "command": [
+        1,
+        3,
+        "outbound"
+      ],
+      "fixture": false,
+      "pre_write": {
+        "wall_ns": 2166981851560,
+        "sim_s": 39.032,
+        "id": 1
+      }
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 39.033,
+      "wall_ns": 2166988933000,
+      "id": 1,
+      "native_sim_s": 39.033,
+      "column": 3,
+      "action": "outbound",
+      "result": "accepted"
+    },
+    {
+      "kind": "brake_write",
+      "sim_s": 39.135,
+      "wall_ns": 2167253335893,
+      "command": [
+        2,
+        3,
+        "brake"
+      ],
+      "pre_write": {
+        "wall_ns": 2167252663588,
+        "sim_s": 39.135,
+        "id": 2,
+        "reason": "stale_or_invalid_pose"
+      }
+    },
+    {
+      "kind": "controller_ack",
+      "sim_s": 39.135,
+      "wall_ns": 2167253755214,
+      "id": 2,
+      "native_sim_s": 39.143,
+      "column": 3,
+      "action": "brake",
+      "result": "accepted"
+    },
+    {
+      "kind": "physical_motion_observed",
+      "sim_s": 39.141,
+      "wall_ns": 2167270785568,
+      "column": 3,
+      "native_stamp_ns": 39141000000
+    },
+    {
+      "kind": "trial_result",
+      "sim_s": 52.251,
+      "wall_ns": 2203047277510,
+      "result": {
+        "kind": "result",
+        "sim_s": 52.25,
+        "uuid": "7210d052d267458e816cb2b806d10419",
+        "stage": 2,
+        "status": "SUCCEEDED",
+        "action_status": 4,
+        "error_code": 0
+      },
+      "candidate_plan_ns": null,
+      "alternative_route_samples": 0,
+      "alternative_displacement_m": 0.0,
+      "route_follow_supported": false
+    }
+  ],
+  "resources": {
+    "vcpus": 4,
+    "cpu_mean_pct": 84.26204517190196,
+    "cpu_peak_sample_pct": 93.77990430622009,
+    "min_memory_available_mib": 5770.6875,
+    "peak_total_stack_rss_mib": 1381.26171875,
+    "disk_initial_free_bytes": 4232572928,
+    "disk_last_free_bytes": 3994128384,
+    "scans": 284,
+    "max_scan_gap_sim_s": 0.20000000000000284,
+    "max_scan_gap_wall_s": 0.847662273,
+    "rtf": 0.41317009570991986
+  }
+}

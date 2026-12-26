@@ -1,0 +1,59 @@
+{
+  "passed": false,
+  "first_failed_gate": "first_healthy_open",
+  "native_shutdown": 0,
+  "command_results": [
+    {
+      "id": "9999",
+      "sim_s": "0",
+      "column": "3",
+      "action": "outbound",
+      "result": "obsolete"
+    },
+    {
+      "id": "1",
+      "sim_s": "0.002",
+      "column": "3",
+      "action": "open",
+      "result": "stale_request"
+    }
+  ],
+  "native_final_status": {
+    "boot": "9639887808797-463508863-2810839309",
+    "epoch": 1,
+    "sequence": 1160,
+    "sample_wall_ns": 9649117494457,
+    "sim_s": 1.16,
+    "fenced": 1,
+    "acknowledged": 1,
+    "lease_valid": 0,
+    "stationary": 1,
+    "healthy": 1,
+    "physical_fault": "",
+    "failure": 0,
+    "in_flight": 0,
+    "pending": 0,
+    "request_id": 1,
+    "result": "stale_request",
+    "columns": {
+      "3": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "4": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      },
+      "7": {
+        "state": "WAITING",
+        "velocity_mps": 0.0,
+        "stationary": 1
+      }
+    }
+  },
+  "non_ground_recorded_contacts": 0,
+  "obstacle_motion_accepted": false,
+  "stopping_performance": "UNVERIFIED"
+}

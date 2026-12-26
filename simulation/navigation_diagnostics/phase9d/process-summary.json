@@ -1,0 +1,96 @@
+{
+  "group_cpu_pct_one_vcpu": {
+    "gazebo": 130.7631621899467,
+    "slam": 13.116315147016069,
+    "nav": 97.41405595210789,
+    "probe": 2.3166045812391785
+  },
+  "processes": [
+    {
+      "group": "gazebo",
+      "command": "ruby",
+      "pid": 11058,
+      "cpu_pct_one_vcpu": 83.18110406449452
+    },
+    {
+      "group": "gazebo",
+      "command": "parameter_bridg",
+      "pid": 11061,
+      "cpu_pct_one_vcpu": 31.815813997018644
+    },
+    {
+      "group": "nav",
+      "command": "planner_server",
+      "pid": 10938,
+      "cpu_pct_one_vcpu": 27.515929234718588
+    },
+    {
+      "group": "nav",
+      "command": "controller_serv",
+      "pid": 10937,
+      "cpu_pct_one_vcpu": 25.182658433470493
+    },
+    {
+      "group": "nav",
+      "command": "bt_navigator",
+      "pid": 10940,
+      "cpu_pct_one_vcpu": 18.399506889842108
+    },
+    {
+      "group": "gazebo",
+      "command": "robot_state_pub",
+      "pid": 11062,
+      "cpu_pct_one_vcpu": 15.766244128433549
+    },
+    {
+      "group": "nav",
+      "command": "lifecycle_manag",
+      "pid": 10941,
+      "cpu_pct_one_vcpu": 13.499638207221112
+    },
+    {
+      "group": "slam",
+      "command": "async_slam_tool",
+      "pid": 11034,
+      "cpu_pct_one_vcpu": 12.88298806689126
+    },
+    {
+      "group": "nav",
+      "command": "collision_monit",
+      "pid": 10939,
+      "cpu_pct_one_vcpu": 12.8163231868556
+    },
+    {
+      "group": "probe",
+      "command": "python3",
+      "pid": 10914,
+      "cpu_pct_one_vcpu": 2.3166045812391785
+    },
+    {
+      "group": "slam",
+      "command": "ros2",
+      "pid": 10912,
+      "cpu_pct_one_vcpu": 0.23332708012480935
+    },
+    {
+      "group": "gazebo",
+      "command": "ros2",
+      "pid": 10911,
+      "cpu_pct_one_vcpu": 0.0
+    },
+    {
+      "group": "nav",
+      "command": "ros2",
+      "pid": 10913,
+      "cpu_pct_one_vcpu": 0.0
+    },
+    {
+      "group": "gazebo",
+      "command": "sh",
+      "pid": 11056,
+      "cpu_pct_one_vcpu": 0.0
+    }
+  ],
+  "guest_steal_pct": 0.0,
+  "guest_iowait_pct": 0.009696029475929607
+}

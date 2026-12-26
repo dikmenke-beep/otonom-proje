@@ -1,0 +1,121 @@
+[
+  {
+    "label": "initial",
+    "monotonic": 740.461059869,
+    "stats": {
+      "sim_time": {
+        "sec": "1",
+        "nsec": 700000000
+      },
+      "real_time": {
+        "sec": "4",
+        "nsec": 249124056
+      },
+      "paused": true,
+      "iterations": "1700",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-begin",
+    "monotonic": 745.544671964,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "8",
+        "nsec": 528329683
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-0-end",
+    "monotonic": 746.546024529,
+    "stats": {
+      "sim_time": {
+        "sec": "3",
+        "nsec": 900000000
+      },
+      "real_time": {
+        "sec": "8",
+        "nsec": 528329683
+      },
+      "paused": true,
+      "iterations": "3900",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-0-end",
+    "monotonic": 777.081242619,
+    "stats": {
+      "sim_time": {
+        "sec": "18",
+        "nsec": 68000000
+      },
+      "real_time": {
+        "sec": "38",
+        "nsec": 278867041
+      },
+      "paused": true,
+      "iterations": "18068",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-1-begin",
+    "monotonic": 782.53736768,
+    "stats": {
+      "sim_time": {
+        "sec": "20",
+        "nsec": 268000000
+      },
+      "real_time": {
+        "sec": "42",
+        "nsec": 820080066
+      },
+      "paused": true,
+      "iterations": "20268",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "pause-1-end",
+    "monotonic": 783.538322771,
+    "stats": {
+      "sim_time": {
+        "sec": "20",
+        "nsec": 268000000
+      },
+      "real_time": {
+        "sec": "42",
+        "nsec": 820080066
+      },
+      "paused": true,
+      "iterations": "20268",
+      "step_size": {}
+    }
+  },
+  {
+    "label": "movement-1-end",
+    "monotonic": 813.497533867,
+    "stats": {
+      "sim_time": {
+        "sec": "34",
+        "nsec": 436000000
+      },
+      "real_time": {
+        "sec": "72",
+        "nsec": 209681064
+      },
+      "paused": true,
+      "iterations": "34436",
+      "step_size": {}
+    }
+  }
+]

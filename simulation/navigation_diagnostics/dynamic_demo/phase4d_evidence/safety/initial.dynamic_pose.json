@@ -1,0 +1,49 @@
+{
+  "header": {
+    "stamp": {
+      "sec": "1",
+      "nsec": 700000000
+    }
+  },
+  "pose": [
+    {
+      "name": "dynamic_column_4",
+      "id": 12,
+      "position": {
+        "y": 1.1,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "dynamic_column_7",
+      "id": 17,
+      "position": {
+        "x": -1.1,
+        "y": 1.1,
+        "z": 0.002
+      },
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 13,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    },
+    {
+      "name": "column_link",
+      "id": 18,
+      "position": {},
+      "orientation": {
+        "w": 1.0
+      }
+    }
+  ]
+}

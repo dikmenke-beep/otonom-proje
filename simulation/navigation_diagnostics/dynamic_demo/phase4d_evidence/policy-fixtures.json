@@ -1,0 +1,22 @@
+{
+  "stale_pose": true,
+  "invalid_frame": true,
+  "paused": true,
+  "missing_clock": true,
+  "wrong_plan": true,
+  "failed_predecessor": true,
+  "late_column3": true,
+  "unsafe_position": true,
+  "physical_failure": true,
+  "active_safety_hold": true,
+  "3_outbound": true,
+  "outstanding_blocks_duplicate": true,
+  "accepted_blocks_duplicate": true,
+  "4_outbound": true,
+  "7_outbound_with_4_parked": true,
+  "out_of_order_clock": true,
+  "causal_candidate": true,
+  "ordinary_periodic_plan": true,
+  "premature_plan": true,
+  "path_remains_blocked": true
+}

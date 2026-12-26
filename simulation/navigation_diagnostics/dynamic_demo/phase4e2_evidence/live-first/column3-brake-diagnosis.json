@@ -1,0 +1,94 @@
+{
+  "brake": {
+    "kind": "brake_write",
+    "sim_s": 39.135,
+    "wall_ns": 2167253335893,
+    "command": [
+      2,
+      3,
+      "brake"
+    ],
+    "pre_write": {
+      "wall_ns": 2167252663588,
+      "sim_s": 39.135,
+      "id": 2,
+      "reason": "stale_or_invalid_pose"
+    }
+  },
+  "latest_odom_at_brake": {
+    "receipt_ns": 2167252081312,
+    "source_sim_s": 39.14,
+    "vx": 0.1000000000000223,
+    "vy": 0.0,
+    "speed": 0.1000000000000223,
+    "received_before_brake": true
+  },
+  "configured_speed_cap_mps": 0.1,
+  "difference_from_cap_mps": 2.2287727219350018e-14,
+  "nearby_odometry": [
+    {
+      "receipt_ns": 2167010428256,
+      "source_sim_s": 39.04,
+      "vx": 0.011499999981279263,
+      "vy": 0.0,
+      "speed": 0.011499999981279263,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167045665278,
+      "source_sim_s": 39.06,
+      "vx": 0.03149999998126596,
+      "vy": 0.0,
+      "speed": 0.03149999998126596,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167110833427,
+      "source_sim_s": 39.08,
+      "vx": 0.051499999981263755,
+      "vy": 0.0,
+      "speed": 0.051499999981263755,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167158397638,
+      "source_sim_s": 39.1,
+      "vx": 0.07149999998127265,
+      "vy": 0.0,
+      "speed": 0.07149999998127265,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167211676101,
+      "source_sim_s": 39.12,
+      "vx": 0.09149999998127045,
+      "vy": 0.0,
+      "speed": 0.09149999998127045,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167252081312,
+      "source_sim_s": 39.14,
+      "vx": 0.1000000000000223,
+      "vy": 0.0,
+      "speed": 0.1000000000000223,
+      "received_before_brake": true
+    },
+    {
+      "receipt_ns": 2167335555384,
+      "source_sim_s": 39.16,
+      "vx": 0.1000000000000334,
+      "vy": 0.0,
+      "speed": 0.1000000000000334,
+      "received_before_brake": false
+    },
+    {
+      "receipt_ns": 2167432791001,
+      "source_sim_s": 39.18,
+      "vx": 0.1000000000000334,
+      "vy": 0.0,
+      "speed": 0.1000000000000334,
+      "received_before_brake": false
+    }
+  ]
+}

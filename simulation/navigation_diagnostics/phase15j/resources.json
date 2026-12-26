@@ -1,0 +1,2462 @@
+[
+  {
+    "monotonic_ns": 2999930076742,
+    "planner_ticks": 1855,
+    "planner_rss_kib": 55756,
+    "available_kib": 5641932,
+    "pressure": {
+      "cpu": "some avg10=63.89 avg60=43.39 avg300=30.42 total=859895420\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3032441028005,
+    "planner_ticks": 2666,
+    "planner_rss_kib": 55760,
+    "available_kib": 5652648,
+    "pressure": {
+      "cpu": "some avg10=63.65 avg60=52.44 avg300=34.17 total=881034228\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3032556240935,
+    "planner_ticks": 2668,
+    "planner_rss_kib": 55760,
+    "available_kib": 5650904,
+    "pressure": {
+      "cpu": "some avg10=63.65 avg60=52.44 avg300=34.17 total=881121282\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3034559483502,
+    "planner_ticks": 2707,
+    "planner_rss_kib": 55796,
+    "available_kib": 5611756,
+    "pressure": {
+      "cpu": "some avg10=62.63 avg60=52.62 avg300=34.34 total=882314511\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3036568309254,
+    "planner_ticks": 2753,
+    "planner_rss_kib": 55796,
+    "available_kib": 5602316,
+    "pressure": {
+      "cpu": "some avg10=63.78 avg60=53.16 avg300=34.57 total=883686056\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3038574826063,
+    "planner_ticks": 2809,
+    "planner_rss_kib": 56208,
+    "available_kib": 5601572,
+    "pressure": {
+      "cpu": "some avg10=65.63 avg60=53.84 avg300=34.84 total=885191899\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3040591156508,
+    "planner_ticks": 2852,
+    "planner_rss_kib": 56208,
+    "available_kib": 5601572,
+    "pressure": {
+      "cpu": "some avg10=65.33 avg60=54.17 avg300=35.04 total=886460736\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3042593198068,
+    "planner_ticks": 2894,
+    "planner_rss_kib": 56208,
+    "available_kib": 5601580,
+    "pressure": {
+      "cpu": "some avg10=65.27 avg60=54.53 avg300=35.25 total=887793521\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3044598554586,
+    "planner_ticks": 2940,
+    "planner_rss_kib": 57036,
+    "available_kib": 5600116,
+    "pressure": {
+      "cpu": "some avg10=65.95 avg60=55.00 avg300=35.48 total=889264366\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3046606171399,
+    "planner_ticks": 2984,
+    "planner_rss_kib": 57056,
+    "available_kib": 5600120,
+    "pressure": {
+      "cpu": "some avg10=67.59 avg60=55.66 avg300=35.75 total=890753214\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3048608802343,
+    "planner_ticks": 3022,
+    "planner_rss_kib": 57068,
+    "available_kib": 5599872,
+    "pressure": {
+      "cpu": "some avg10=68.75 avg60=56.26 avg300=36.01 total=892226029\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3050611760435,
+    "planner_ticks": 3065,
+    "planner_rss_kib": 57080,
+    "available_kib": 5599932,
+    "pressure": {
+      "cpu": "some avg10=69.70 avg60=56.84 avg300=36.27 total=893733358\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3052616815548,
+    "planner_ticks": 3106,
+    "planner_rss_kib": 57100,
+    "available_kib": 5599932,
+    "pressure": {
+      "cpu": "some avg10=69.93 avg60=57.30 avg300=36.51 total=895157088\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3054625428860,
+    "planner_ticks": 3143,
+    "planner_rss_kib": 57112,
+    "available_kib": 5600856,
+    "pressure": {
+      "cpu": "some avg10=70.67 avg60=57.85 avg300=36.76 total=896710372\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3056629813035,
+    "planner_ticks": 3184,
+    "planner_rss_kib": 57120,
+    "available_kib": 5600548,
+    "pressure": {
+      "cpu": "some avg10=73.08 avg60=58.70 avg300=37.09 total=898395530\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3058636107279,
+    "planner_ticks": 3222,
+    "planner_rss_kib": 57136,
+    "available_kib": 5600548,
+    "pressure": {
+      "cpu": "some avg10=73.79 avg60=59.30 avg300=37.36 total=899928523\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3060641372459,
+    "planner_ticks": 3263,
+    "planner_rss_kib": 57144,
+    "available_kib": 5600548,
+    "pressure": {
+      "cpu": "some avg10=74.01 avg60=59.81 avg300=37.62 total=901442542\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3062644715803,
+    "planner_ticks": 3299,
+    "planner_rss_kib": 57156,
+    "available_kib": 5600556,
+    "pressure": {
+      "cpu": "some avg10=74.73 avg60=60.41 avg300=37.89 total=902972650\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3064663941597,
+    "planner_ticks": 3339,
+    "planner_rss_kib": 57176,
+    "available_kib": 5600576,
+    "pressure": {
+      "cpu": "some avg10=73.69 avg60=60.69 avg300=38.11 total=904377645\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3066672027040,
+    "planner_ticks": 3381,
+    "planner_rss_kib": 57196,
+    "available_kib": 5600580,
+    "pressure": {
+      "cpu": "some avg10=73.20 avg60=61.03 avg300=38.33 total=905839544\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3068681569882,
+    "planner_ticks": 3423,
+    "planner_rss_kib": 57204,
+    "available_kib": 5600592,
+    "pressure": {
+      "cpu": "some avg10=72.80 avg60=61.35 avg300=38.56 total=907264735\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3070682954638,
+    "planner_ticks": 3463,
+    "planner_rss_kib": 57208,
+    "available_kib": 5598132,
+    "pressure": {
+      "cpu": "some avg10=72.48 avg60=61.67 avg300=38.78 total=908723533\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3072684551982,
+    "planner_ticks": 3499,
+    "planner_rss_kib": 57220,
+    "available_kib": 5598208,
+    "pressure": {
+      "cpu": "some avg10=71.85 avg60=61.91 avg300=38.98 total=910087406\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3074692132613,
+    "planner_ticks": 3539,
+    "planner_rss_kib": 57236,
+    "available_kib": 5598220,
+    "pressure": {
+      "cpu": "some avg10=71.51 avg60=62.17 avg300=39.20 total=911509183\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3076693768025,
+    "planner_ticks": 3582,
+    "planner_rss_kib": 57252,
+    "available_kib": 5597984,
+    "pressure": {
+      "cpu": "some avg10=71.60 avg60=62.50 avg300=39.42 total=912982329\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3078700741914,
+    "planner_ticks": 3622,
+    "planner_rss_kib": 57260,
+    "available_kib": 5597892,
+    "pressure": {
+      "cpu": "some avg10=72.03 avg60=62.87 avg300=39.66 total=914492768\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3080703998350,
+    "planner_ticks": 3669,
+    "planner_rss_kib": 57268,
+    "available_kib": 5597756,
+    "pressure": {
+      "cpu": "some avg10=73.29 avg60=63.40 avg300=39.93 total=916110012\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3082706966567,
+    "planner_ticks": 3713,
+    "planner_rss_kib": 57272,
+    "available_kib": 5597692,
+    "pressure": {
+      "cpu": "some avg10=74.69 avg60=63.98 avg300=40.21 total=917749318\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3084714473040,
+    "planner_ticks": 3759,
+    "planner_rss_kib": 57276,
+    "available_kib": 5597728,
+    "pressure": {
+      "cpu": "some avg10=75.83 avg60=64.53 avg300=40.49 total=919383924\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3086743242582,
+    "planner_ticks": 3808,
+    "planner_rss_kib": 57276,
+    "available_kib": 5597496,
+    "pressure": {
+      "cpu": "some avg10=77.13 avg60=65.14 avg300=40.78 total=921055436\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3088760382635,
+    "planner_ticks": 3859,
+    "planner_rss_kib": 57280,
+    "available_kib": 5597336,
+    "pressure": {
+      "cpu": "some avg10=78.37 avg60=65.75 avg300=41.07 total=922738255\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3090762928235,
+    "planner_ticks": 3902,
+    "planner_rss_kib": 57280,
+    "available_kib": 5599072,
+    "pressure": {
+      "cpu": "some avg10=79.21 avg60=66.32 avg300=41.36 total=924447047\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3092770316939,
+    "planner_ticks": 3944,
+    "planner_rss_kib": 57280,
+    "available_kib": 5599152,
+    "pressure": {
+      "cpu": "some avg10=79.72 avg60=66.83 avg300=41.64 total=926079701\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3094772205694,
+    "planner_ticks": 3978,
+    "planner_rss_kib": 57284,
+    "available_kib": 5585368,
+    "pressure": {
+      "cpu": "some avg10=79.77 avg60=67.26 avg300=41.90 total=927626462\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3096788502418,
+    "planner_ticks": 4018,
+    "planner_rss_kib": 57284,
+    "available_kib": 5585084,
+    "pressure": {
+      "cpu": "some avg10=77.81 avg60=67.32 avg300=42.09 total=929056585\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3098790996265,
+    "planner_ticks": 4053,
+    "planner_rss_kib": 57284,
+    "available_kib": 5595780,
+    "pressure": {
+      "cpu": "some avg10=76.04 avg60=67.34 avg300=42.26 total=930425942\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3100798183655,
+    "planner_ticks": 4097,
+    "planner_rss_kib": 57284,
+    "available_kib": 5595780,
+    "pressure": {
+      "cpu": "some avg10=74.58 avg60=67.36 avg300=42.44 total=931818825\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3102799707543,
+    "planner_ticks": 4136,
+    "planner_rss_kib": 57288,
+    "available_kib": 5595540,
+    "pressure": {
+      "cpu": "some avg10=74.29 avg60=67.55 avg300=42.65 total=933242407\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3104801510198,
+    "planner_ticks": 4178,
+    "planner_rss_kib": 57288,
+    "available_kib": 5586756,
+    "pressure": {
+      "cpu": "some avg10=73.15 avg60=67.56 avg300=42.82 total=934637815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3106804572361,
+    "planner_ticks": 4220,
+    "planner_rss_kib": 57288,
+    "available_kib": 5546704,
+    "pressure": {
+      "cpu": "some avg10=72.22 avg60=67.58 avg300=43.00 total=935998610\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3108809585745,
+    "planner_ticks": 4260,
+    "planner_rss_kib": 57288,
+    "available_kib": 5546324,
+    "pressure": {
+      "cpu": "some avg10=72.00 avg60=67.69 avg300=43.19 total=937405796\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3110811023329,
+    "planner_ticks": 4300,
+    "planner_rss_kib": 57292,
+    "available_kib": 5545792,
+    "pressure": {
+      "cpu": "some avg10=70.91 avg60=67.63 avg300=43.34 total=938759537\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3112816934788,
+    "planner_ticks": 4343,
+    "planner_rss_kib": 57292,
+    "available_kib": 5545424,
+    "pressure": {
+      "cpu": "some avg10=70.38 avg60=67.65 avg300=43.51 total=940139676\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3114818211493,
+    "planner_ticks": 4380,
+    "planner_rss_kib": 57292,
+    "available_kib": 5545492,
+    "pressure": {
+      "cpu": "some avg10=69.59 avg60=67.59 avg300=43.67 total=941430158\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3116820300686,
+    "planner_ticks": 4418,
+    "planner_rss_kib": 57292,
+    "available_kib": 5545492,
+    "pressure": {
+      "cpu": "some avg10=68.75 avg60=67.51 avg300=43.81 total=942742970\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3118827473985,
+    "planner_ticks": 4455,
+    "planner_rss_kib": 57292,
+    "available_kib": 5545512,
+    "pressure": {
+      "cpu": "some avg10=68.07 avg60=67.42 avg300=43.96 total=944050323\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3120832756209,
+    "planner_ticks": 4493,
+    "planner_rss_kib": 57296,
+    "available_kib": 5545332,
+    "pressure": {
+      "cpu": "some avg10=67.70 avg60=67.38 avg300=44.11 total=945409145\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3122834994187,
+    "planner_ticks": 4536,
+    "planner_rss_kib": 57296,
+    "available_kib": 5545336,
+    "pressure": {
+      "cpu": "some avg10=67.93 avg60=67.43 avg300=44.28 total=946811892\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3124837052625,
+    "planner_ticks": 4577,
+    "planner_rss_kib": 57296,
+    "available_kib": 5545356,
+    "pressure": {
+      "cpu": "some avg10=67.94 avg60=67.45 avg300=44.44 total=948193526\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3126838734172,
+    "planner_ticks": 4616,
+    "planner_rss_kib": 57300,
+    "available_kib": 5545372,
+    "pressure": {
+      "cpu": "some avg10=67.95 avg60=67.47 avg300=44.60 total=949566131\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3128842925612,
+    "planner_ticks": 4657,
+    "planner_rss_kib": 57300,
+    "available_kib": 5545156,
+    "pressure": {
+      "cpu": "some avg10=68.14 avg60=67.52 avg300=44.77 total=950964848\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3130843836019,
+    "planner_ticks": 4697,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545156,
+    "pressure": {
+      "cpu": "some avg10=68.12 avg60=67.53 avg300=44.93 total=952327888\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3132850940947,
+    "planner_ticks": 4737,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545160,
+    "pressure": {
+      "cpu": "some avg10=67.73 avg60=67.48 avg300=45.07 total=953700425\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3134853353532,
+    "planner_ticks": 4777,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545164,
+    "pressure": {
+      "cpu": "some avg10=68.50 avg60=67.63 avg300=45.26 total=955110618\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3136859173527,
+    "planner_ticks": 4815,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545192,
+    "pressure": {
+      "cpu": "some avg10=68.77 avg60=67.71 avg300=45.43 total=956533117\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3138862952382,
+    "planner_ticks": 4858,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545204,
+    "pressure": {
+      "cpu": "some avg10=68.81 avg60=67.75 avg300=45.59 total=957912723\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3140870043596,
+    "planner_ticks": 4903,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545232,
+    "pressure": {
+      "cpu": "some avg10=69.03 avg60=67.82 avg300=45.75 total=959319662\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3142877603236,
+    "planner_ticks": 4946,
+    "planner_rss_kib": 57304,
+    "available_kib": 5545232,
+    "pressure": {
+      "cpu": "some avg10=69.20 avg60=67.90 avg300=45.92 total=960743315\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3144882629844,
+    "planner_ticks": 4986,
+    "planner_rss_kib": 57308,
+    "available_kib": 5545288,
+    "pressure": {
+      "cpu": "some avg10=69.53 avg60=68.00 avg300=46.09 total=962157955\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3146885919526,
+    "planner_ticks": 5031,
+    "planner_rss_kib": 57312,
+    "available_kib": 5545396,
+    "pressure": {
+      "cpu": "some avg10=69.61 avg60=68.06 avg300=46.25 total=963639853\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3148890845031,
+    "planner_ticks": 5080,
+    "planner_rss_kib": 57320,
+    "available_kib": 5546704,
+    "pressure": {
+      "cpu": "some avg10=71.13 avg60=68.39 avg300=46.47 total=965149422\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3150894654826,
+    "planner_ticks": 5120,
+    "planner_rss_kib": 57320,
+    "available_kib": 5546512,
+    "pressure": {
+      "cpu": "some avg10=70.93 avg60=68.44 avg300=46.63 total=966557489\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3152895960375,
+    "planner_ticks": 5157,
+    "planner_rss_kib": 57320,
+    "available_kib": 5546368,
+    "pressure": {
+      "cpu": "some avg10=70.39 avg60=68.43 avg300=46.78 total=967910200\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3154902768211,
+    "planner_ticks": 5201,
+    "planner_rss_kib": 57320,
+    "available_kib": 5546320,
+    "pressure": {
+      "cpu": "some avg10=70.50 avg60=68.51 avg300=46.95 total=969348602\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3156906942541,
+    "planner_ticks": 5245,
+    "planner_rss_kib": 57320,
+    "available_kib": 5546332,
+    "pressure": {
+      "cpu": "some avg10=70.96 avg60=68.66 avg300=47.12 total=970840473\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3158910519592,
+    "planner_ticks": 5292,
+    "planner_rss_kib": 57320,
+    "available_kib": 5542252,
+    "pressure": {
+      "cpu": "some avg10=71.69 avg60=68.86 avg300=47.31 total=972370460\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3160924275432,
+    "planner_ticks": 5335,
+    "planner_rss_kib": 57324,
+    "available_kib": 5542264,
+    "pressure": {
+      "cpu": "some avg10=71.56 avg60=68.93 avg300=47.48 total=973736522\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3162925779307,
+    "planner_ticks": 5380,
+    "planner_rss_kib": 57332,
+    "available_kib": 5542284,
+    "pressure": {
+      "cpu": "some avg10=71.82 avg60=69.07 avg300=47.65 total=975282253\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3164931746532,
+    "planner_ticks": 5428,
+    "planner_rss_kib": 57344,
+    "available_kib": 5542292,
+    "pressure": {
+      "cpu": "some avg10=72.94 avg60=69.36 avg300=47.86 total=976751729\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3166934689134,
+    "planner_ticks": 5469,
+    "planner_rss_kib": 57352,
+    "available_kib": 5542348,
+    "pressure": {
+      "cpu": "some avg10=71.68 avg60=69.25 avg300=47.98 total=978128116\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3168936201739,
+    "planner_ticks": 5513,
+    "planner_rss_kib": 57356,
+    "available_kib": 5542372,
+    "pressure": {
+      "cpu": "some avg10=71.20 avg60=69.24 avg300=48.13 total=979523197\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3170948143160,
+    "planner_ticks": 5557,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542396,
+    "pressure": {
+      "cpu": "some avg10=70.43 avg60=69.17 avg300=48.26 total=980907050\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3172957234704,
+    "planner_ticks": 5598,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542400,
+    "pressure": {
+      "cpu": "some avg10=70.35 avg60=69.19 avg300=48.41 total=982269417\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3174961138009,
+    "planner_ticks": 5638,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542532,
+    "pressure": {
+      "cpu": "some avg10=69.75 avg60=69.12 avg300=48.53 total=983666092\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3176963739158,
+    "planner_ticks": 5673,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542556,
+    "pressure": {
+      "cpu": "some avg10=69.25 avg60=69.05 avg300=48.66 total=984972682\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3178964856255,
+    "planner_ticks": 5726,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542576,
+    "pressure": {
+      "cpu": "some avg10=69.20 avg60=69.05 avg300=48.80 total=986456731\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3180966982285,
+    "planner_ticks": 5764,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542580,
+    "pressure": {
+      "cpu": "some avg10=69.71 avg60=69.15 avg300=48.96 total=987852354\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3182968417578,
+    "planner_ticks": 5799,
+    "planner_rss_kib": 57360,
+    "available_kib": 5542592,
+    "pressure": {
+      "cpu": "some avg10=68.85 avg60=69.01 avg300=49.07 total=989158021\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3184970248513,
+    "planner_ticks": 5844,
+    "planner_rss_kib": 57376,
+    "available_kib": 5542628,
+    "pressure": {
+      "cpu": "some avg10=69.06 avg60=69.04 avg300=49.21 total=990580426\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3186974886532,
+    "planner_ticks": 5881,
+    "planner_rss_kib": 57376,
+    "available_kib": 5542396,
+    "pressure": {
+      "cpu": "some avg10=69.05 avg60=69.04 avg300=49.35 total=991979504\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3188976510077,
+    "planner_ticks": 5921,
+    "planner_rss_kib": 57376,
+    "available_kib": 5542596,
+    "pressure": {
+      "cpu": "some avg10=68.86 avg60=69.01 avg300=49.47 total=993331818\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3190982823552,
+    "planner_ticks": 5963,
+    "planner_rss_kib": 57376,
+    "available_kib": 5549980,
+    "pressure": {
+      "cpu": "some avg10=69.06 avg60=69.04 avg300=49.61 total=994753603\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3192985272468,
+    "planner_ticks": 6007,
+    "planner_rss_kib": 57376,
+    "available_kib": 5550000,
+    "pressure": {
+      "cpu": "some avg10=68.87 avg60=69.01 avg300=49.74 total=996125457\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3194986113657,
+    "planner_ticks": 6048,
+    "planner_rss_kib": 57376,
+    "available_kib": 5549756,
+    "pressure": {
+      "cpu": "some avg10=68.71 avg60=68.97 avg300=49.87 total=997466939\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3196992662257,
+    "planner_ticks": 6087,
+    "planner_rss_kib": 57376,
+    "available_kib": 5549880,
+    "pressure": {
+      "cpu": "some avg10=68.76 avg60=68.97 avg300=50.00 total=998861070\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3198994949673,
+    "planner_ticks": 6127,
+    "planner_rss_kib": 57376,
+    "available_kib": 5549880,
+    "pressure": {
+      "cpu": "some avg10=68.26 avg60=68.88 avg300=50.11 total=1000195312\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3200996037879,
+    "planner_ticks": 6169,
+    "planner_rss_kib": 57376,
+    "available_kib": 5549880,
+    "pressure": {
+      "cpu": "some avg10=68.03 avg60=68.81 avg300=50.22 total=1001538560\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3202997431549,
+    "planner_ticks": 6213,
+    "planner_rss_kib": 57376,
+    "available_kib": 5550072,
+    "pressure": {
+      "cpu": "some avg10=68.39 avg60=68.85 avg300=50.36 total=1002954146\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3204999925058,
+    "planner_ticks": 6250,
+    "planner_rss_kib": 57384,
+    "available_kib": 5549964,
+    "pressure": {
+      "cpu": "some avg10=67.95 avg60=68.76 avg300=50.46 total=1004295589\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3207002429630,
+    "planner_ticks": 6295,
+    "planner_rss_kib": 57384,
+    "available_kib": 5550168,
+    "pressure": {
+      "cpu": "some avg10=68.69 avg60=68.87 avg300=50.61 total=1005742235\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3209006337550,
+    "planner_ticks": 6336,
+    "planner_rss_kib": 57384,
+    "available_kib": 5550168,
+    "pressure": {
+      "cpu": "some avg10=69.11 avg60=68.93 avg300=50.75 total=1007180760\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3211009099061,
+    "planner_ticks": 6377,
+    "planner_rss_kib": 57384,
+    "available_kib": 5550180,
+    "pressure": {
+      "cpu": "some avg10=69.45 avg60=69.00 avg300=50.89 total=1008547516\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3213011627890,
+    "planner_ticks": 6419,
+    "planner_rss_kib": 57384,
+    "available_kib": 5549820,
+    "pressure": {
+      "cpu": "some avg10=68.82 avg60=68.90 avg300=50.99 total=1009922829\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3215014930522,
+    "planner_ticks": 6461,
+    "planner_rss_kib": 57384,
+    "available_kib": 5549844,
+    "pressure": {
+      "cpu": "some avg10=68.49 avg60=68.84 avg300=51.10 total=1011239853\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3217018957440,
+    "planner_ticks": 6500,
+    "planner_rss_kib": 57400,
+    "available_kib": 5549700,
+    "pressure": {
+      "cpu": "some avg10=68.58 avg60=68.85 avg300=51.22 total=1012603392\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3219022551946,
+    "planner_ticks": 6538,
+    "planner_rss_kib": 57416,
+    "available_kib": 5549412,
+    "pressure": {
+      "cpu": "some avg10=67.93 avg60=68.72 avg300=51.32 total=1013944111\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3221028315427,
+    "planner_ticks": 6576,
+    "planner_rss_kib": 57440,
+    "available_kib": 5549416,
+    "pressure": {
+      "cpu": "some avg10=67.76 avg60=68.66 avg300=51.43 total=1015293792\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3223032577774,
+    "planner_ticks": 6614,
+    "planner_rss_kib": 57456,
+    "available_kib": 5549444,
+    "pressure": {
+      "cpu": "some avg10=67.26 avg60=68.54 avg300=51.52 total=1016635579\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3225033881998,
+    "planner_ticks": 6659,
+    "planner_rss_kib": 57468,
+    "available_kib": 5549452,
+    "pressure": {
+      "cpu": "some avg10=67.21 avg60=68.49 avg300=51.63 total=1017996766\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3227035818556,
+    "planner_ticks": 6703,
+    "planner_rss_kib": 57468,
+    "available_kib": 5549472,
+    "pressure": {
+      "cpu": "some avg10=68.44 avg60=68.67 avg300=51.78 total=1019507979\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3229036922833,
+    "planner_ticks": 6748,
+    "planner_rss_kib": 57468,
+    "available_kib": 5549472,
+    "pressure": {
+      "cpu": "some avg10=69.27 avg60=68.81 avg300=51.92 total=1020950057\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3231042424646,
+    "planner_ticks": 6794,
+    "planner_rss_kib": 57468,
+    "available_kib": 5549472,
+    "pressure": {
+      "cpu": "some avg10=68.86 avg60=68.76 avg300=52.03 total=1022326777\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3233043702727,
+    "planner_ticks": 6836,
+    "planner_rss_kib": 57468,
+    "available_kib": 5549472,
+    "pressure": {
+      "cpu": "some avg10=69.24 avg60=68.83 avg300=52.16 total=1023775900\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3235055324448,
+    "planner_ticks": 6878,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549656,
+    "pressure": {
+      "cpu": "some avg10=69.38 avg60=68.87 avg300=52.28 total=1025115356\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3237058814604,
+    "planner_ticks": 6920,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549664,
+    "pressure": {
+      "cpu": "some avg10=68.58 avg60=68.74 avg300=52.37 total=1026474354\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3239060752925,
+    "planner_ticks": 6960,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549680,
+    "pressure": {
+      "cpu": "some avg10=68.48 avg60=68.72 avg300=52.47 total=1027818478\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3241062459279,
+    "planner_ticks": 6999,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549520,
+    "pressure": {
+      "cpu": "some avg10=68.03 avg60=68.63 avg300=52.57 total=1029183684\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3243070244204,
+    "planner_ticks": 7040,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549468,
+    "pressure": {
+      "cpu": "some avg10=68.75 avg60=68.74 avg300=52.70 total=1030638571\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3245090547029,
+    "planner_ticks": 7080,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549468,
+    "pressure": {
+      "cpu": "some avg10=68.97 avg60=68.78 avg300=52.82 total=1032054152\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3247092624986,
+    "planner_ticks": 7121,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549480,
+    "pressure": {
+      "cpu": "some avg10=68.61 avg60=68.72 avg300=52.92 total=1033380246\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3249094455712,
+    "planner_ticks": 7161,
+    "planner_rss_kib": 57472,
+    "available_kib": 5549512,
+    "pressure": {
+      "cpu": "some avg10=67.96 avg60=68.60 avg300=53.00 total=1034700971\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3251098177384,
+    "planner_ticks": 7199,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549292,
+    "pressure": {
+      "cpu": "some avg10=67.78 avg60=68.55 avg300=53.09 total=1036081225\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3253100965808,
+    "planner_ticks": 7240,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549300,
+    "pressure": {
+      "cpu": "some avg10=68.37 avg60=68.63 avg300=53.22 total=1037495213\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3255103895055,
+    "planner_ticks": 7281,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549156,
+    "pressure": {
+      "cpu": "some avg10=68.12 avg60=68.57 avg300=53.31 total=1038853857\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3257107096285,
+    "planner_ticks": 7322,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548928,
+    "pressure": {
+      "cpu": "some avg10=68.28 avg60=68.59 avg300=53.42 total=1040220373\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3259111802289,
+    "planner_ticks": 7362,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548936,
+    "pressure": {
+      "cpu": "some avg10=68.41 avg60=68.60 avg300=53.53 total=1041650412\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3261114087061,
+    "planner_ticks": 7403,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548944,
+    "pressure": {
+      "cpu": "some avg10=69.24 avg60=68.74 avg300=53.66 total=1043108389\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3263119296060,
+    "planner_ticks": 7442,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548964,
+    "pressure": {
+      "cpu": "some avg10=69.01 avg60=68.72 avg300=53.76 total=1044494842\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3265120449679,
+    "planner_ticks": 7483,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548964,
+    "pressure": {
+      "cpu": "some avg10=68.83 avg60=68.70 avg300=53.85 total=1045829518\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3267124459053,
+    "planner_ticks": 7523,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549164,
+    "pressure": {
+      "cpu": "some avg10=68.50 avg60=68.64 avg300=53.94 total=1047220019\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3269127555204,
+    "planner_ticks": 7561,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549196,
+    "pressure": {
+      "cpu": "some avg10=68.41 avg60=68.62 avg300=54.04 total=1048548973\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3271129064598,
+    "planner_ticks": 7597,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549196,
+    "pressure": {
+      "cpu": "some avg10=67.79 avg60=68.50 avg300=54.12 total=1049902649\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3273142582369,
+    "planner_ticks": 7639,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549240,
+    "pressure": {
+      "cpu": "some avg10=68.37 avg60=68.58 avg300=54.23 total=1051322660\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3275146910973,
+    "planner_ticks": 7681,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549252,
+    "pressure": {
+      "cpu": "some avg10=68.30 avg60=68.56 avg300=54.33 total=1052717172\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3277154631078,
+    "planner_ticks": 7721,
+    "planner_rss_kib": 57492,
+    "available_kib": 5548820,
+    "pressure": {
+      "cpu": "some avg10=69.51 avg60=68.77 avg300=54.47 total=1054185657\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3279156727608,
+    "planner_ticks": 7765,
+    "planner_rss_kib": 57492,
+    "available_kib": 5549148,
+    "pressure": {
+      "cpu": "some avg10=69.24 avg60=68.75 avg300=54.56 total=1055612724\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3281158706484,
+    "planner_ticks": 7811,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544988,
+    "pressure": {
+      "cpu": "some avg10=70.46 avg60=68.98 avg300=54.71 total=1057121875\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3283166480369,
+    "planner_ticks": 7851,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544840,
+    "pressure": {
+      "cpu": "some avg10=70.56 avg60=69.05 avg300=54.82 total=1058556338\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3285170780610,
+    "planner_ticks": 7890,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544944,
+    "pressure": {
+      "cpu": "some avg10=70.64 avg60=69.11 avg300=54.93 total=1059972036\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3287175935204,
+    "planner_ticks": 7929,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544848,
+    "pressure": {
+      "cpu": "some avg10=69.80 avg60=69.01 avg300=55.01 total=1061278299\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3289181836367,
+    "planner_ticks": 7966,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544776,
+    "pressure": {
+      "cpu": "some avg10=68.93 avg60=68.88 avg300=55.07 total=1062624439\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3291185775301,
+    "planner_ticks": 8006,
+    "planner_rss_kib": 57492,
+    "available_kib": 5544784,
+    "pressure": {
+      "cpu": "some avg10=69.48 avg60=68.98 avg300=55.19 total=1064130397\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3293187622901,
+    "planner_ticks": 8046,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544784,
+    "pressure": {
+      "cpu": "some avg10=69.94 avg60=69.08 avg300=55.30 total=1065514151\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3295194925485,
+    "planner_ticks": 8088,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544808,
+    "pressure": {
+      "cpu": "some avg10=69.77 avg60=69.08 avg300=55.40 total=1066934059\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3297197943042,
+    "planner_ticks": 8130,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544872,
+    "pressure": {
+      "cpu": "some avg10=69.63 avg60=69.08 avg300=55.49 total=1068345869\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3299200334991,
+    "planner_ticks": 8172,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544888,
+    "pressure": {
+      "cpu": "some avg10=69.69 avg60=69.11 avg300=55.59 total=1069701113\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3301203210280,
+    "planner_ticks": 8211,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544888,
+    "pressure": {
+      "cpu": "some avg10=68.48 avg60=68.91 avg300=55.64 total=1070986710\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3303205957961,
+    "planner_ticks": 8250,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543484,
+    "pressure": {
+      "cpu": "some avg10=68.39 avg60=68.88 avg300=55.73 total=1072380622\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3305212993092,
+    "planner_ticks": 8290,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543504,
+    "pressure": {
+      "cpu": "some avg10=68.50 avg60=68.88 avg300=55.82 total=1073770331\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3307216863869,
+    "planner_ticks": 8327,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543508,
+    "pressure": {
+      "cpu": "some avg10=68.41 avg60=68.85 avg300=55.90 total=1075118957\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3309222461916,
+    "planner_ticks": 8369,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543512,
+    "pressure": {
+      "cpu": "some avg10=67.79 avg60=68.72 avg300=55.96 total=1076437698\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3311225546287,
+    "planner_ticks": 8409,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543516,
+    "pressure": {
+      "cpu": "some avg10=67.65 avg60=68.67 avg300=56.04 total=1077801938\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3313230904833,
+    "planner_ticks": 8449,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543516,
+    "pressure": {
+      "cpu": "some avg10=68.07 avg60=68.71 avg300=56.13 total=1079207934\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3315232535975,
+    "planner_ticks": 8494,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543552,
+    "pressure": {
+      "cpu": "some avg10=67.88 avg60=68.65 avg300=56.21 total=1080655021\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3317236862363,
+    "planner_ticks": 8538,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539456,
+    "pressure": {
+      "cpu": "some avg10=68.99 avg60=68.83 avg300=56.33 total=1082074849\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3319238946977,
+    "planner_ticks": 8580,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539464,
+    "pressure": {
+      "cpu": "some avg10=68.81 avg60=68.80 avg300=56.41 total=1083502258\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3321242055114,
+    "planner_ticks": 8624,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539516,
+    "pressure": {
+      "cpu": "some avg10=69.02 avg60=68.84 avg300=56.50 total=1084889537\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3323247709775,
+    "planner_ticks": 8662,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539516,
+    "pressure": {
+      "cpu": "some avg10=69.20 avg60=68.88 avg300=56.60 total=1086246547\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3325261967728,
+    "planner_ticks": 8699,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539584,
+    "pressure": {
+      "cpu": "some avg10=68.80 avg60=68.82 avg300=56.67 total=1087659543\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3327262940854,
+    "planner_ticks": 8737,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539588,
+    "pressure": {
+      "cpu": "some avg10=69.38 avg60=68.92 avg300=56.77 total=1089121325\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3329265322367,
+    "planner_ticks": 8778,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539680,
+    "pressure": {
+      "cpu": "some avg10=69.13 avg60=68.89 avg300=56.85 total=1090526077\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3331273419402,
+    "planner_ticks": 8816,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539680,
+    "pressure": {
+      "cpu": "some avg10=69.10 avg60=68.89 avg300=56.93 total=1091892945\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3333280060864,
+    "planner_ticks": 8856,
+    "planner_rss_kib": 57496,
+    "available_kib": 5539680,
+    "pressure": {
+      "cpu": "some avg10=69.45 avg60=68.96 avg300=57.03 total=1093343215\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3335284550155,
+    "planner_ticks": 8899,
+    "planner_rss_kib": 57496,
+    "available_kib": 5548728,
+    "pressure": {
+      "cpu": "some avg10=70.27 avg60=69.13 avg300=57.15 total=1094861869\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3337288192739,
+    "planner_ticks": 8937,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544632,
+    "pressure": {
+      "cpu": "some avg10=70.58 avg60=69.22 avg300=57.25 total=1096209092\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3339293270595,
+    "planner_ticks": 8974,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544188,
+    "pressure": {
+      "cpu": "some avg10=69.57 avg60=69.08 avg300=57.30 total=1097556480\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3341296565557,
+    "planner_ticks": 9020,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544188,
+    "pressure": {
+      "cpu": "some avg10=70.37 avg60=69.25 avg300=57.41 total=1099072463\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3343305669401,
+    "planner_ticks": 9059,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544200,
+    "pressure": {
+      "cpu": "some avg10=70.67 avg60=69.34 avg300=57.52 total=1100472812\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3345306739888,
+    "planner_ticks": 9102,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544204,
+    "pressure": {
+      "cpu": "some avg10=69.64 avg60=69.19 avg300=57.57 total=1101864280\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3347317881374,
+    "planner_ticks": 9136,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544080,
+    "pressure": {
+      "cpu": "some avg10=69.70 avg60=69.22 avg300=57.65 total=1103187372\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3349329383343,
+    "planner_ticks": 9178,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544080,
+    "pressure": {
+      "cpu": "some avg10=69.21 avg60=69.15 avg300=57.72 total=1104547270\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3351330311704,
+    "planner_ticks": 9217,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544196,
+    "pressure": {
+      "cpu": "some avg10=68.99 avg60=69.11 avg300=57.79 total=1105914924\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3353332708936,
+    "planner_ticks": 9251,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544196,
+    "pressure": {
+      "cpu": "some avg10=67.91 avg60=68.91 avg300=57.82 total=1107219375\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3355333902248,
+    "planner_ticks": 9295,
+    "planner_rss_kib": 57496,
+    "available_kib": 5544000,
+    "pressure": {
+      "cpu": "some avg10=68.47 avg60=68.98 avg300=57.91 total=1108614651\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3357336227237,
+    "planner_ticks": 9333,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543596,
+    "pressure": {
+      "cpu": "some avg10=68.38 avg60=68.94 avg300=57.98 total=1109965302\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3359337492540,
+    "planner_ticks": 9374,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543300,
+    "pressure": {
+      "cpu": "some avg10=68.13 avg60=68.88 avg300=58.04 total=1111309889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3361340931663,
+    "planner_ticks": 9412,
+    "planner_rss_kib": 57496,
+    "available_kib": 5543380,
+    "pressure": {
+      "cpu": "some avg10=68.10 avg60=68.85 avg300=58.11 total=1112772251\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3363342563966,
+    "planner_ticks": 9455,
+    "planner_rss_kib": 57496,
+    "available_kib": 5542180,
+    "pressure": {
+      "cpu": "some avg10=68.99 avg60=68.99 avg300=58.21 total=1114232023\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3365351724019,
+    "planner_ticks": 9490,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537256,
+    "pressure": {
+      "cpu": "some avg10=69.35 avg60=69.05 avg300=58.30 total=1115641346\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3367354870546,
+    "planner_ticks": 9532,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537260,
+    "pressure": {
+      "cpu": "some avg10=69.47 avg60=69.08 avg300=58.38 total=1117061910\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3369356758341,
+    "planner_ticks": 9570,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537260,
+    "pressure": {
+      "cpu": "some avg10=69.57 avg60=69.11 avg300=58.46 total=1118453096\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3371359952335,
+    "planner_ticks": 9614,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537328,
+    "pressure": {
+      "cpu": "some avg10=69.83 avg60=69.18 avg300=58.55 total=1119852776\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3373361370249,
+    "planner_ticks": 9653,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537336,
+    "pressure": {
+      "cpu": "some avg10=69.49 avg60=69.14 avg300=58.61 total=1121214859\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3375364732239,
+    "planner_ticks": 9694,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537140,
+    "pressure": {
+      "cpu": "some avg10=68.86 avg60=69.03 avg300=58.66 total=1122537174\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3377367518388,
+    "planner_ticks": 9734,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536900,
+    "pressure": {
+      "cpu": "some avg10=68.16 avg60=68.90 avg300=58.71 total=1123900712\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3379374022016,
+    "planner_ticks": 9777,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536744,
+    "pressure": {
+      "cpu": "some avg10=68.13 avg60=68.87 avg300=58.77 total=1125280768\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3381375779621,
+    "planner_ticks": 9821,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536788,
+    "pressure": {
+      "cpu": "some avg10=69.19 avg60=69.04 avg300=58.87 total=1126766019\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3383377795779,
+    "planner_ticks": 9858,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536804,
+    "pressure": {
+      "cpu": "some avg10=69.34 avg60=69.07 avg300=58.95 total=1128135822\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3385380295818,
+    "planner_ticks": 9895,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536840,
+    "pressure": {
+      "cpu": "some avg10=69.09 avg60=69.04 avg300=59.01 total=1129537895\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3387383732493,
+    "planner_ticks": 9930,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536840,
+    "pressure": {
+      "cpu": "some avg10=68.53 avg60=68.94 avg300=59.06 total=1130837759\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3389385556267,
+    "planner_ticks": 9973,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536844,
+    "pressure": {
+      "cpu": "some avg10=68.43 avg60=68.90 avg300=59.12 total=1132265232\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3391388128788,
+    "planner_ticks": 10015,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536872,
+    "pressure": {
+      "cpu": "some avg10=68.72 avg60=68.94 avg300=59.20 total=1133665958\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3393391425911,
+    "planner_ticks": 10056,
+    "planner_rss_kib": 57496,
+    "available_kib": 5536924,
+    "pressure": {
+      "cpu": "some avg10=68.22 avg60=68.84 avg300=59.24 total=1135013207\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3395395408084,
+    "planner_ticks": 10096,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537528,
+    "pressure": {
+      "cpu": "some avg10=68.91 avg60=68.95 avg300=59.33 total=1136416891\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3397402486565,
+    "planner_ticks": 10141,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537732,
+    "pressure": {
+      "cpu": "some avg10=69.65 avg60=69.08 avg300=59.42 total=1137887820\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3399404430020,
+    "planner_ticks": 10183,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537528,
+    "pressure": {
+      "cpu": "some avg10=69.71 avg60=69.11 avg300=59.50 total=1139284407\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3401406055581,
+    "planner_ticks": 10223,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537528,
+    "pressure": {
+      "cpu": "some avg10=69.40 avg60=69.07 avg300=59.56 total=1140672569\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3403410503508,
+    "planner_ticks": 10268,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537532,
+    "pressure": {
+      "cpu": "some avg10=69.15 avg60=69.04 avg300=59.61 total=1142067281\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3405416501138,
+    "planner_ticks": 10308,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537552,
+    "pressure": {
+      "cpu": "some avg10=69.30 avg60=69.07 avg300=59.68 total=1143439362\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3407419278432,
+    "planner_ticks": 10344,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537552,
+    "pressure": {
+      "cpu": "some avg10=68.70 avg60=68.97 avg300=59.73 total=1144784723\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3409423740495,
+    "planner_ticks": 10386,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537312,
+    "pressure": {
+      "cpu": "some avg10=68.75 avg60=68.97 avg300=59.79 total=1146211620\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3411432611708,
+    "planner_ticks": 10429,
+    "planner_rss_kib": 57496,
+    "available_kib": 5537356,
+    "pressure": {
+      "cpu": "some avg10=68.80 avg60=68.97 avg300=59.85 total=1147591102\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3413437719266,
+    "planner_ticks": 10472,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540708,
+    "pressure": {
+      "cpu": "some avg10=69.38 avg60=69.07 avg300=59.94 total=1149081565\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3415439614736,
+    "planner_ticks": 10512,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540640,
+    "pressure": {
+      "cpu": "some avg10=69.67 avg60=69.13 avg300=60.01 total=1150437611\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3417448862280,
+    "planner_ticks": 10550,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540672,
+    "pressure": {
+      "cpu": "some avg10=68.82 avg60=69.00 avg300=60.05 total=1151754097\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3419450898892,
+    "planner_ticks": 10592,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540680,
+    "pressure": {
+      "cpu": "some avg10=69.04 avg60=69.03 avg300=60.12 total=1153174115\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3421453062863,
+    "planner_ticks": 10629,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540452,
+    "pressure": {
+      "cpu": "some avg10=68.85 avg60=69.00 avg300=60.17 total=1154513290\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3423454812281,
+    "planner_ticks": 10667,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540452,
+    "pressure": {
+      "cpu": "some avg10=68.51 avg60=68.93 avg300=60.22 total=1155889994\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3425460021652,
+    "planner_ticks": 10709,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540540,
+    "pressure": {
+      "cpu": "some avg10=68.24 avg60=68.87 avg300=60.26 total=1157371430\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3427462020852,
+    "planner_ticks": 10753,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540576,
+    "pressure": {
+      "cpu": "some avg10=70.00 avg60=69.17 avg300=60.38 total=1158842536\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3429474554631,
+    "planner_ticks": 10795,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540576,
+    "pressure": {
+      "cpu": "some avg10=69.28 avg60=69.06 avg300=60.42 total=1160211712\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3431476182102,
+    "planner_ticks": 10833,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540604,
+    "pressure": {
+      "cpu": "some avg10=69.23 avg60=69.06 avg300=60.48 total=1161566554\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3433479338638,
+    "planner_ticks": 10872,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540364,
+    "pressure": {
+      "cpu": "some avg10=68.82 avg60=68.99 avg300=60.53 total=1162970609\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3435486122324,
+    "planner_ticks": 10916,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540148,
+    "pressure": {
+      "cpu": "some avg10=69.04 avg60=69.02 avg300=60.59 total=1164346124\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3437490728139,
+    "planner_ticks": 10959,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540168,
+    "pressure": {
+      "cpu": "some avg10=69.21 avg60=69.06 avg300=60.66 total=1165819827\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3439494558863,
+    "planner_ticks": 11001,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540292,
+    "pressure": {
+      "cpu": "some avg10=69.71 avg60=69.15 avg300=60.73 total=1167239985\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3441498432908,
+    "planner_ticks": 11037,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540320,
+    "pressure": {
+      "cpu": "some avg10=69.22 avg60=69.08 avg300=60.78 total=1168542238\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3443501280502,
+    "planner_ticks": 11077,
+    "planner_rss_kib": 57496,
+    "available_kib": 5540320,
+    "pressure": {
+      "cpu": "some avg10=68.64 avg60=68.98 avg300=60.81 total=1169895520\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3445503236579,
+    "planner_ticks": 11118,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540096,
+    "pressure": {
+      "cpu": "some avg10=68.34 avg60=68.92 avg300=60.86 total=1171249340\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3447505814899,
+    "planner_ticks": 11156,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540100,
+    "pressure": {
+      "cpu": "some avg10=67.73 avg60=68.79 avg300=60.88 total=1172534647\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3449506615977,
+    "planner_ticks": 11198,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540100,
+    "pressure": {
+      "cpu": "some avg10=67.60 avg60=68.73 avg300=60.93 total=1173956923\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3451508351312,
+    "planner_ticks": 11237,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540104,
+    "pressure": {
+      "cpu": "some avg10=68.21 avg60=68.80 avg300=61.00 total=1175339826\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3453511825259,
+    "planner_ticks": 11274,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540116,
+    "pressure": {
+      "cpu": "some avg10=67.99 avg60=68.74 avg300=61.04 total=1176696725\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3455517521506,
+    "planner_ticks": 11314,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540176,
+    "pressure": {
+      "cpu": "some avg10=67.99 avg60=68.72 avg300=61.08 total=1178121161\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3457518825040,
+    "planner_ticks": 11354,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540268,
+    "pressure": {
+      "cpu": "some avg10=68.18 avg60=68.73 avg300=61.14 total=1179431105\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3459521347371,
+    "planner_ticks": 11394,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540268,
+    "pressure": {
+      "cpu": "some avg10=67.78 avg60=68.64 avg300=61.17 total=1180797915\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3461527024406,
+    "planner_ticks": 11431,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540324,
+    "pressure": {
+      "cpu": "some avg10=67.82 avg60=68.62 avg300=61.22 total=1182122046\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3463528294506,
+    "planner_ticks": 11466,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540348,
+    "pressure": {
+      "cpu": "some avg10=67.13 avg60=68.46 avg300=61.24 total=1183458827\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3465530636694,
+    "planner_ticks": 11505,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540348,
+    "pressure": {
+      "cpu": "some avg10=67.83 avg60=68.55 avg300=61.30 total=1184897121\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3467535668251,
+    "planner_ticks": 11549,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540384,
+    "pressure": {
+      "cpu": "some avg10=68.40 avg60=68.63 avg300=61.37 total=1186336994\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3469541886637,
+    "planner_ticks": 11590,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540236,
+    "pressure": {
+      "cpu": "some avg10=68.51 avg60=68.64 avg300=61.42 total=1187735694\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3471543813750,
+    "planner_ticks": 11625,
+    "planner_rss_kib": 57500,
+    "available_kib": 5539988,
+    "pressure": {
+      "cpu": "some avg10=68.24 avg60=68.59 avg300=61.46 total=1189029864\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3473546138055,
+    "planner_ticks": 11664,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540064,
+    "pressure": {
+      "cpu": "some avg10=67.83 avg60=68.50 avg300=61.49 total=1190399829\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3475555038857,
+    "planner_ticks": 11706,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540296,
+    "pressure": {
+      "cpu": "some avg10=67.68 avg60=68.45 avg300=61.53 total=1191747773\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3477561446218,
+    "planner_ticks": 11747,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540352,
+    "pressure": {
+      "cpu": "some avg10=68.28 avg60=68.53 avg300=61.60 total=1193159707\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3479564668605,
+    "planner_ticks": 11790,
+    "planner_rss_kib": 57500,
+    "available_kib": 5540380,
+    "pressure": {
+      "cpu": "some avg10=68.23 avg60=68.52 avg300=61.64 total=1194580060\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3481566690614,
+    "planner_ticks": 11832,
+    "planner_rss_kib": 57500,
+    "available_kib": 5541916,
+    "pressure": {
+      "cpu": "some avg10=69.45 avg60=68.73 avg300=61.73 total=1196104691\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3483571814111,
+    "planner_ticks": 11870,
+    "planner_rss_kib": 57500,
+    "available_kib": 5536084,
+    "pressure": {
+      "cpu": "some avg10=69.91 avg60=68.84 avg300=61.80 total=1197472274\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3485573536619,
+    "planner_ticks": 11915,
+    "planner_rss_kib": 57500,
+    "available_kib": 5536152,
+    "pressure": {
+      "cpu": "some avg10=69.57 avg60=68.81 avg300=61.84 total=1198937577\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3487579320952,
+    "planner_ticks": 11958,
+    "planner_rss_kib": 57500,
+    "available_kib": 5536156,
+    "pressure": {
+      "cpu": "some avg10=69.28 avg60=68.78 avg300=61.89 total=1200250354\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3489583073535,
+    "planner_ticks": 11997,
+    "planner_rss_kib": 57512,
+    "available_kib": 5536164,
+    "pressure": {
+      "cpu": "some avg10=68.87 avg60=68.72 avg300=61.92 total=1201545498\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3491588339530,
+    "planner_ticks": 12037,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535984,
+    "pressure": {
+      "cpu": "some avg10=67.80 avg60=68.54 avg300=61.93 total=1202885662\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3493590599551,
+    "planner_ticks": 12078,
+    "planner_rss_kib": 57512,
+    "available_kib": 5536020,
+    "pressure": {
+      "cpu": "some avg10=67.66 avg60=68.48 avg300=61.96 total=1204244480\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3495591832953,
+    "planner_ticks": 12119,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535792,
+    "pressure": {
+      "cpu": "some avg10=67.36 avg60=68.40 avg300=61.99 total=1205568594\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3497595705377,
+    "planner_ticks": 12157,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535792,
+    "pressure": {
+      "cpu": "some avg10=67.65 avg60=68.42 avg300=62.04 total=1206978088\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3499601362586,
+    "planner_ticks": 12202,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535792,
+    "pressure": {
+      "cpu": "some avg10=68.26 avg60=68.51 avg300=62.10 total=1208386806\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3501606587686,
+    "planner_ticks": 12246,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535800,
+    "pressure": {
+      "cpu": "some avg10=68.03 avg60=68.46 avg300=62.14 total=1209802275\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3503608520765,
+    "planner_ticks": 12291,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535808,
+    "pressure": {
+      "cpu": "some avg10=68.39 avg60=68.51 avg300=62.19 total=1211207256\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3505614882648,
+    "planner_ticks": 12337,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535812,
+    "pressure": {
+      "cpu": "some avg10=68.86 avg60=68.59 avg300=62.25 total=1212609477\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3507623149468,
+    "planner_ticks": 12374,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535896,
+    "pressure": {
+      "cpu": "some avg10=68.34 avg60=68.50 avg300=62.28 total=1213928847\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3509624240456,
+    "planner_ticks": 12414,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535908,
+    "pressure": {
+      "cpu": "some avg10=68.10 avg60=68.45 avg300=62.31 total=1215343711\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3511628015537,
+    "planner_ticks": 12455,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535916,
+    "pressure": {
+      "cpu": "some avg10=68.44 avg60=68.51 avg300=62.36 total=1216739664\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3513631400207,
+    "planner_ticks": 12497,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535984,
+    "pressure": {
+      "cpu": "some avg10=68.36 avg60=68.49 avg300=62.40 total=1218114387\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3515633006729,
+    "planner_ticks": 12539,
+    "planner_rss_kib": 57512,
+    "available_kib": 5535992,
+    "pressure": {
+      "cpu": "some avg10=68.84 avg60=68.57 avg300=62.46 total=1219522351\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3517634076719,
+    "planner_ticks": 12578,
+    "planner_rss_kib": 57512,
+    "available_kib": 5536000,
+    "pressure": {
+      "cpu": "some avg10=68.50 avg60=68.52 avg300=62.49 total=1220873456\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  },
+  {
+    "monotonic_ns": 3519635358474,
+    "planner_ticks": 12602,
+    "planner_rss_kib": 57356,
+    "available_kib": 5586424,
+    "pressure": {
+      "cpu": "some avg10=68.23 avg60=68.47 avg300=62.52 total=1222185452\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=94\n"
+    }
+  }
+]

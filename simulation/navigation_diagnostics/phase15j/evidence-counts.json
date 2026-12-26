@@ -1,0 +1,9 @@
+{
+  "/plan": 467,
+  "/map": 119,
+  "/global_costmap/costmap": 128,
+  "/global_costmap/costmap_updates": 74,
+  "/scan": 1112,
+  "/tf": 45172,
+  "/tf_static": 1
+}
