@@ -6,10 +6,10 @@ motor_bridge:
     rate_hz: 20.0
     cmd_timeout: 0.5          # s; komut gelmezse 0 V
     track_width: 1.1          # m; ETKIN aciklik (skid-steer). 22 Ara rotate testi: sol 0.78, sag 0.92 rad/s @0.7 komut
-    max_wheel_speed: 0.63     # m/s; 6 V hiz. 22 Ara: 4 noktali yer testi (V->hiz dogrusu)
+    max_wheel_speed: 0.45     # m/s; speed assumed at 6 V. Was 0.63 (22 Dec floor test); 26 Dec: robot got stuck turning at 4.5 V, 0.45 gives 5.5 V at 0.71 rad/s
     deadband_v: 2.13          # V; yerde motorlarin donmeye basladigi gerilim (22 Ara olcum)
-    min_drive_v: 3.3          # V; sifir olmayan her komut en az bu voltaj (22 Ara: 2.74 V kalkmadi, 3.3 V kalkti). En dusuk hiz ~0.19 m/s
-    zero_speed: 0.03          # m/s; bundan kucuk teker hizi -> 0 V (donerken ic tekere 3.3 V gitmesin)
+    min_drive_v: 4.2          # V; minimum for every non-zero command. Was 3.3 (22 Dec: 2.74 V did not start, 3.3 V did); 26 Dec: 3.3 V no longer moved the robot
+    zero_speed: 0.03          # m/s; bundan kucuk teker hizi -> 0 V (donerken ic tekere min_drive_v gitmesin)
     kick_v: 0.0               # V; kalkis tekmesi (kapali)
     kick_time: 0.3            # s
     v_max: 6.0

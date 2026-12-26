@@ -156,8 +156,8 @@ global_costmap:
           raytrace_max_range: 5.0
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
-        inflation_radius: 0.30   # 23 Ara: dar gecitler acik kalsin
-        cost_scaling_factor: 6.0
+        inflation_radius: 0.325   # midpoint: 0.25 passed too close, 0.40 left too little room
+        cost_scaling_factor: 7.5   # midpoint of 10.0 and 5.0
 
 local_costmap:
   local_costmap:
@@ -190,8 +190,8 @@ local_costmap:
           raytrace_max_range: 3.5
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
-        inflation_radius: 0.30   # 23 Ara
-        cost_scaling_factor: 6.0
+        inflation_radius: 0.325   # midpoint: 0.25 passed too close, 0.40 left too little room
+        cost_scaling_factor: 7.5   # midpoint of 10.0 and 5.0
 
 collision_monitor:
   ros__parameters:
